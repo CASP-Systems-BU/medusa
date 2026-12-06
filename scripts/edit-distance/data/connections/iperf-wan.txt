@@ -1,0 +1,10 @@
+# 2026-11-09T15:16:34-05:00 iperf3 node -> node, netem 12Gbit 6.5ms on both bond0
+rtt min/avg/max/mdev = 13.162/13.327/13.463/0.124 ms
+net.ipv4.tcp_wmem = 4096	16384	4194304
+net.ipv4.tcp_rmem = 4096	131072	33554432
+## streams=1
+[  5]   0.00-15.00  sec  3.21 GBytes  1837 Mbits/sec    0             sender
+[  5]   0.00-15.01  sec  3.21 GBytes  1837 Mbits/sec                  receiver
+## streams=16
+[SUM]   0.00-15.00  sec  20.0 GBytes  11475 Mbits/sec    0             sender
+[SUM]   0.00-15.04  sec  20.1 GBytes  11477 Mbits/sec                  receiver

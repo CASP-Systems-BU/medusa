@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-11-07T18:25:43.336110+00:00",
+  "results": [
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        5.06134,
+        4.169318,
+        4.800723
+      ],
+      "time_seconds": {
+        "mean": 4.677127,
+        "median": 4.800723,
+        "min": 4.169318,
+        "max": 5.06134,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        25.962521,
+        23.794329,
+        25.96077
+      ],
+      "time_seconds": {
+        "mean": 25.239206666666668,
+        "median": 25.96077,
+        "min": 23.794329,
+        "max": 25.962521,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "all-off (Yao)",
+      "category": "C",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 1 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 0,
+      "samples": [
+        8.62728,
+        8.382703,
+        9.810579
+      ],
+      "time_seconds": {
+        "mean": 8.940187333333334,
+        "median": 8.62728,
+        "min": 8.382703,
+        "max": 9.810579,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        128.828384,
+        128.743027,
+        128.752502
+      ],
+      "time_seconds": {
+        "mean": 128.77463766666668,
+        "median": 128.752502,
+        "min": 128.743027,
+        "max": 128.828384,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        52.816547,
+        49.893593,
+        50.081459
+      ],
+      "time_seconds": {
+        "mean": 50.930533000000004,
+        "median": 50.081459,
+        "min": 49.893593,
+        "max": 52.816547,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "all-off (Yao)",
+      "category": "C",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 1 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 0,
+      "samples": [
+        288.145966,
+        288.274506,
+        288.049377
+      ],
+      "time_seconds": {
+        "mean": 288.1566163333333,
+        "median": 288.145966,
+        "min": 288.049377,
+        "max": 288.274506,
+        "count": 3
+      }
+    }
+  ]
+}

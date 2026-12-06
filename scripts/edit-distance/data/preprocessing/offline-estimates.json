@@ -1,0 +1,593 @@
+{
+ "unit_costs_bytes": {
+  "semi2k_ring_triple_64": 2048,
+  "semi2k_bit_triple": 32.0,
+  "ot": 64,
+  "spdz2k_triple": 33792,
+  "spdz2k_random": 2048,
+  "spdz2k_mask": 1024,
+  "spdz2k_bit": 33792,
+  "mascot_gf2_128_triple": 38912,
+  "bmr_per_and": 387072,
+  "fpre_per_and": {
+   "5rho+1 bits (rho=40)": 25.125,
+   "2 bits": 0.25
+  }
+ },
+ "per_experiment": [
+  {
+   "experiment": "main/ed_idash",
+   "security": "semihonest",
+   "counts": {
+    "gc_and_gates": 142907676
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "main/ed_pgp",
+   "security": "semihonest",
+   "counts": {
+    "gc_and_gates": 3296706261
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "main/ed_openml",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 17474816,
+    "arith_triples": 861009,
+    "arith_triple_bits": 27552288,
+    "ot_chosen": 12288000,
+    "perms": 35,
+    "perm_elems": 35000,
+    "gc_and_gates": 479208000
+   },
+   "offline_GB_mpspdz_model": 2.007,
+   "breakdown_GB": {
+    "bit triples": 0.559,
+    "ring triples": 0.661,
+    "OTs": 0.786
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 35000
+  },
+  {
+   "experiment": "main/ed_valentine",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 9392192,
+    "arith_triples": 16384,
+    "arith_triple_bits": 1048576,
+    "gc_and_gates": 301211406
+   },
+   "offline_GB_mpspdz_model": 0.334,
+   "breakdown_GB": {
+    "bit triples": 0.301,
+    "ring triples": 0.034
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/1000",
+   "security": "semihonest",
+   "counts": {
+    "gc_and_gates": 12117720
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/2000",
+   "security": "semihonest",
+   "counts": {
+    "gc_and_gates": 48059440
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/3000",
+   "security": "semihonest",
+   "counts": {
+    "gc_and_gates": 108383880
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/4000",
+   "security": "semihonest",
+   "counts": {
+    "gc_and_gates": 192118880
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "imputation/125",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 2184352,
+    "arith_triples": 107280,
+    "arith_triple_bits": 3432960,
+    "ot_chosen": 1536000,
+    "perms": 35,
+    "perm_elems": 4375,
+    "gc_and_gates": 59901000
+   },
+   "offline_GB_mpspdz_model": 0.251,
+   "breakdown_GB": {
+    "bit triples": 0.07,
+    "ring triples": 0.082,
+    "OTs": 0.098
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 4375
+  },
+  {
+   "experiment": "imputation/250",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 578844608,
+    "arith_triples": 214777,
+    "arith_triple_bits": 6872864,
+    "perms": 35,
+    "perm_elems": 8750
+   },
+   "offline_GB_mpspdz_model": 18.688,
+   "breakdown_GB": {
+    "bit triples": 18.523,
+    "ring triples": 0.165
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 8750
+  },
+  {
+   "experiment": "imputation/500",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 1157677312,
+    "arith_triples": 430021,
+    "arith_triple_bits": 13760672,
+    "perms": 35,
+    "perm_elems": 17500
+   },
+   "offline_GB_mpspdz_model": 37.376,
+   "breakdown_GB": {
+    "bit triples": 37.046,
+    "ring triples": 0.33
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 17500
+  },
+  {
+   "experiment": "imputation/1000",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 2315342720,
+    "arith_triples": 861009,
+    "arith_triple_bits": 27552288,
+    "perms": 35,
+    "perm_elems": 35000
+   },
+   "offline_GB_mpspdz_model": 74.752,
+   "breakdown_GB": {
+    "bit triples": 74.091,
+    "ring triples": 0.661
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 35000
+  },
+  {
+   "experiment": "schema/chothia-table",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 159841984,
+    "arith_triples": 25600,
+    "arith_triple_bits": 851968,
+    "perms": 109,
+    "perm_elems": 149504,
+    "gc_and_gates": 118585344
+   },
+   "offline_GB_mpspdz_model": 5.135,
+   "breakdown_GB": {
+    "bit triples": 5.115,
+    "ring triples": 0.02
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 149504
+  },
+  {
+   "experiment": "schema/chothia-vector",
+   "security": "semihonest",
+   "counts": {
+    "bool_triple_bits": 2341056,
+    "arith_triples": 4096,
+    "arith_triple_bits": 262144,
+    "gc_and_gates": 118585344
+   },
+   "offline_GB_mpspdz_model": 0.083,
+   "breakdown_GB": {
+    "bit triples": 0.075,
+    "ring triples": 0.008
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "main/ed_idash",
+   "security": "malicious",
+   "counts": {
+    "gc_and_gates": 142907676,
+    "gc_auth_bits": 285925560
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": {
+    "5rho+1 bits (rho=40)": 3.591,
+    "2 bits": 0.036
+   },
+   "perm_elems": 0
+  },
+  {
+   "experiment": "main/ed_pgp",
+   "security": "malicious",
+   "counts": {
+    "auth_randoms": 2,
+    "auth_masks": 2,
+    "gc_and_gates": 3296706261,
+    "gc_auth_bits": 6593942810
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {
+    "SPDZ2k randoms": 0.0,
+    "SPDZ2k input masks": 0.0
+   },
+   "fpre_GB_range": {
+    "5rho+1 bits (rho=40)": 82.83,
+    "2 bits": 0.824
+   },
+   "perm_elems": 0
+  },
+  {
+   "experiment": "main/ed_openml",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 1088860897,
+    "auth_randoms": 24764674,
+    "auth_masks": 418050,
+    "edabits": 24764640,
+    "edabit_bits": 792468480
+   },
+   "offline_GB_mpspdz_model": 63625.028,
+   "breakdown_GB": {
+    "SPDZ2k triples": 36794.787,
+    "SPDZ2k randoms": 50.718,
+    "SPDZ2k input masks": 0.428,
+    "edaBit bits": 26779.095
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "main/ed_valentine",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 854349705,
+    "auth_randoms": 11050975,
+    "auth_masks": 4590,
+    "edabits": 11050872,
+    "edabit_bits": 707255808
+   },
+   "offline_GB_mpspdz_model": 52792.411,
+   "breakdown_GB": {
+    "SPDZ2k triples": 28870.185,
+    "SPDZ2k randoms": 22.632,
+    "SPDZ2k input masks": 0.005,
+    "edaBit bits": 23899.588
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/1000",
+   "security": "malicious",
+   "counts": {
+    "gc_and_gates": 12117720,
+    "gc_auth_bits": 24267440
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": {
+    "5rho+1 bits (rho=40)": 0.304,
+    "2 bits": 0.003
+   },
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/2000",
+   "security": "malicious",
+   "counts": {
+    "gc_and_gates": 48059440,
+    "gc_auth_bits": 96182880
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": {
+    "5rho+1 bits (rho=40)": 1.207,
+    "2 bits": 0.012
+   },
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/3000",
+   "security": "malicious",
+   "counts": {
+    "gc_and_gates": 108383880,
+    "gc_auth_bits": 216863760
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": {
+    "5rho+1 bits (rho=40)": 2.723,
+    "2 bits": 0.027
+   },
+   "perm_elems": 0
+  },
+  {
+   "experiment": "vector/4000",
+   "security": "malicious",
+   "counts": {
+    "gc_and_gates": 192118880,
+    "gc_auth_bits": 384365760
+   },
+   "offline_GB_mpspdz_model": 0.0,
+   "breakdown_GB": {},
+   "fpre_GB_range": {
+    "5rho+1 bits (rho=40)": 4.827,
+    "2 bits": 0.048
+   },
+   "perm_elems": 0
+  },
+  {
+   "experiment": "imputation/125",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 135873977,
+    "auth_randoms": 3088702,
+    "auth_masks": 52258,
+    "edabits": 3088668,
+    "edabit_bits": 98837376
+   },
+   "offline_GB_mpspdz_model": 7937.745,
+   "breakdown_GB": {
+    "SPDZ2k triples": 4591.453,
+    "SPDZ2k randoms": 6.326,
+    "SPDZ2k input masks": 0.054,
+    "edaBit bits": 3339.913
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "imputation/250",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 271886417,
+    "auth_randoms": 6181466,
+    "auth_masks": 104514,
+    "edabits": 6181432,
+    "edabit_bits": 197805824
+   },
+   "offline_GB_mpspdz_model": 15884.607,
+   "breakdown_GB": {
+    "SPDZ2k triples": 9187.586,
+    "SPDZ2k randoms": 12.66,
+    "SPDZ2k input masks": 0.107,
+    "edaBit bits": 6684.254
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "imputation/500",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 544084353,
+    "auth_randoms": 12372114,
+    "auth_masks": 209026,
+    "edabits": 12372080,
+    "edabit_bits": 395906560
+   },
+   "offline_GB_mpspdz_model": 31789.725,
+   "breakdown_GB": {
+    "SPDZ2k triples": 18385.698,
+    "SPDZ2k randoms": 25.338,
+    "SPDZ2k input masks": 0.214,
+    "edaBit bits": 13378.474
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "imputation/1000",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 1088860897,
+    "auth_randoms": 24764674,
+    "auth_masks": 418050,
+    "edabits": 24764640,
+    "edabit_bits": 792468480
+   },
+   "offline_GB_mpspdz_model": 63625.028,
+   "breakdown_GB": {
+    "SPDZ2k triples": 36794.787,
+    "SPDZ2k randoms": 50.718,
+    "SPDZ2k input masks": 0.428,
+    "edaBit bits": 26779.095
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "schema/chothia-table",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 364996477,
+    "auth_randoms": 4786239,
+    "auth_masks": 2880,
+    "edabits": 4786174,
+    "edabit_bits": 306315136
+   },
+   "offline_GB_mpspdz_model": 22694.767,
+   "breakdown_GB": {
+    "SPDZ2k triples": 12333.961,
+    "SPDZ2k randoms": 9.802,
+    "SPDZ2k input masks": 0.003,
+    "edaBit bits": 10351.001
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  },
+  {
+   "experiment": "schema/chothia-vector",
+   "security": "malicious",
+   "counts": {
+    "auth_triples": 335885121,
+    "auth_randoms": 4343619,
+    "auth_masks": 2880,
+    "edabits": 4343554,
+    "edabit_bits": 277987456
+   },
+   "offline_GB_mpspdz_model": 20752.881,
+   "breakdown_GB": {
+    "SPDZ2k triples": 11350.23,
+    "SPDZ2k randoms": 8.896,
+    "SPDZ2k input masks": 0.003,
+    "edaBit bits": 9393.752
+   },
+   "fpre_GB_range": null,
+   "perm_elems": 0
+  }
+ ],
+ "viper_vs_secured": [
+  {
+   "n": 1000,
+   "ours_and_gates": 12117720,
+   "secured_and_gates": 11733654,
+   "ours_offline_GB": {
+    "5rho+1 bits (rho=40)": 0.304,
+    "2 bits": 0.003
+   },
+   "secured_bmr_offline_GB": 4541.933,
+   "ratio_secured_over_ours": {
+    "5rho+1 bits (rho=40)": 14918,
+    "2 bits": 1499270
+   },
+   "semihonest": "both ~0: half-gates Yao (ours) and yao-party.x (SecurED) garble online; SecurED adds one OT per evaluator input bit online"
+  },
+  {
+   "n": 2000,
+   "ours_and_gates": 48059440,
+   "secured_and_gates": 32171128,
+   "ours_offline_GB": {
+    "5rho+1 bits (rho=40)": 1.207,
+    "2 bits": 0.012
+   },
+   "secured_bmr_offline_GB": 12452.871,
+   "ratio_secured_over_ours": {
+    "5rho+1 bits (rho=40)": 10313,
+    "2 bits": 1036456
+   },
+   "semihonest": "both ~0: half-gates Yao (ours) and yao-party.x (SecurED) garble online; SecurED adds one OT per evaluator input bit online"
+  },
+  {
+   "n": 3000,
+   "ours_and_gates": 108383880,
+   "secured_and_gates": 60397464,
+   "ours_offline_GB": {
+    "5rho+1 bits (rho=40)": 2.723,
+    "2 bits": 0.027
+   },
+   "secured_bmr_offline_GB": 23378.659,
+   "ratio_secured_over_ours": {
+    "5rho+1 bits (rho=40)": 8585,
+    "2 bits": 862809
+   },
+   "semihonest": "both ~0: half-gates Yao (ours) and yao-party.x (SecurED) garble online; SecurED adds one OT per evaluator input bit online"
+  },
+  {
+   "n": 4000,
+   "ours_and_gates": 192118880,
+   "secured_and_gates": 94034209,
+   "ours_offline_GB": {
+    "5rho+1 bits (rho=40)": 4.827,
+    "2 bits": 0.048
+   },
+   "secured_bmr_offline_GB": 36398.665,
+   "ratio_secured_over_ours": {
+    "5rho+1 bits (rho=40)": 7541,
+    "2 bits": 757836
+   },
+   "semihonest": "both ~0: half-gates Yao (ours) and yao-party.x (SecurED) garble online; SecurED adds one OT per evaluator input bit online"
+  }
+ ],
+ "schema_matching": [
+  {
+   "approach": "ours",
+   "security": "semihonest",
+   "matching_share_of_bytes": 0.0004,
+   "offline_GB_whole_run": 0.083,
+   "offline_GB_matching_only_est": 0.0
+  },
+  {
+   "approach": "Chothia et al.",
+   "security": "semihonest",
+   "matching_share_of_bytes": 0.0256,
+   "offline_GB_whole_run": 5.135,
+   "offline_GB_matching_only_est": 0.131
+  },
+  {
+   "approach": "Mondal et al. (lookup.mpc, MP-SPDZ model)",
+   "security": "semihonest",
+   "offline_GB_matching_only_est": 4.621,
+   "offline_GB_worst_case": 74.072
+  },
+  {
+   "approach": "ours",
+   "security": "malicious",
+   "matching_share_of_bytes": 0.0024,
+   "offline_GB_whole_run": 20752.881,
+   "offline_GB_matching_only_est": 48.98
+  },
+  {
+   "approach": "Chothia et al.",
+   "security": "malicious",
+   "matching_share_of_bytes": 0.082,
+   "offline_GB_whole_run": 22694.767,
+   "offline_GB_matching_only_est": 1861.667
+  },
+  {
+   "approach": "Mondal et al. (lookup.mpc, MP-SPDZ model)",
+   "security": "malicious",
+   "offline_GB_matching_only_est": 181.935,
+   "offline_GB_worst_case": 2916.478
+  }
+ ]
+}

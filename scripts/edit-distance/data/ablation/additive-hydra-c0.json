@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-11-07T20:56:12.645137+00:00",
+  "results": [
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "id": "C0",
+      "name": "Hydra kernel, no optimizations",
+      "args": "-A 2 -B 1 -R 100 -C 8 -E 8 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        0.136231,
+        0.13514,
+        0.164996
+      ],
+      "time_seconds": {
+        "mean": 0.14545566666666668,
+        "median": 0.136231,
+        "min": 0.13514,
+        "max": 0.164996,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "id": "C0",
+      "name": "Hydra kernel, no optimizations",
+      "args": "-A 2 -B 1 -R 100 -C 8 -E 8 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        4.243762,
+        6.030836,
+        5.51734
+      ],
+      "time_seconds": {
+        "mean": 5.263979333333333,
+        "median": 5.51734,
+        "min": 4.243762,
+        "max": 6.030836,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "id": "C0",
+      "name": "Hydra kernel, no optimizations",
+      "args": "-B 1 -R 100 -C 8 -E 8 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        0.291757,
+        0.355336,
+        0.270795
+      ],
+      "time_seconds": {
+        "mean": 0.30596266666666666,
+        "median": 0.291757,
+        "min": 0.270795,
+        "max": 0.355336,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "id": "C0",
+      "name": "Hydra kernel, no optimizations",
+      "args": "-B 1 -R 100 -C 8 -E 8 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        12.312328,
+        12.585818,
+        12.02182
+      ],
+      "time_seconds": {
+        "mean": 12.306655333333334,
+        "median": 12.312328,
+        "min": 12.02182,
+        "max": 12.585818,
+        "count": 3
+      }
+    }
+  ]
+}

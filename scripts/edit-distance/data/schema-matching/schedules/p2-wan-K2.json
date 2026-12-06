@@ -1,0 +1,4613 @@
+{
+  "config": {
+    "exp_name": "ed_valentine",
+    "protocol": 2,
+    "num_parties": 2,
+    "setting": "wan",
+    "communicator": "nocopy",
+    "comm_cmake_arg": "NOCOPY",
+    "triples_type": "ZERO",
+    "batch_size": -1,
+    "input_size": 1048576,
+    "threads": 16,
+    "num_engines": 1,
+    "node_prefix": "aux0-",
+    "num_comm_threads": -1,
+    "scale_factor": null,
+    "cmake_args": [
+      "-DEXTRA="
+    ],
+    "exp_args": [
+      "-A",
+      "2",
+      "-N",
+      "32",
+      "-L",
+      "45",
+      "-P",
+      "0",
+      "-K",
+      "2"
+    ],
+    "iface": "bond0",
+    "subnet": "192.168.100.87/24"
+  },
+  "raw_data": [
+    {
+      "Addition": 0.008325,
+      "Bit shift": 0.021873,
+      "Edit Distance": 0.016806,
+      "Equality": 0.013274,
+      "Extract Matching": 0.612822,
+      "Flush": 8.676561,
+      "Initialization": 0.000517,
+      "Iteration 0": 0.145604,
+      "Iteration 1": 1.895626,
+      "Iteration 10": 1.715561,
+      "Iteration 100": 2.104128,
+      "Iteration 101": 2.099689,
+      "Iteration 102": 1.440552,
+      "Iteration 103": 1.78052,
+      "Iteration 104": 1.75225,
+      "Iteration 105": 2.020015,
+      "Iteration 106": 1.552517,
+      "Iteration 107": 2.101122,
+      "Iteration 108": 2.112336,
+      "Iteration 109": 1.575886,
+      "Iteration 11": 1.75423,
+      "Iteration 110": 1.681902,
+      "Iteration 111": 1.749134,
+      "Iteration 112": 1.456581,
+      "Iteration 113": 2.101444,
+      "Iteration 114": 2.086991,
+      "Iteration 115": 1.859424,
+      "Iteration 116": 1.536289,
+      "Iteration 117": 1.496782,
+      "Iteration 118": 1.46927,
+      "Iteration 119": 1.770391,
+      "Iteration 12": 1.803779,
+      "Iteration 120": 1.817883,
+      "Iteration 121": 1.467933,
+      "Iteration 122": 1.440598,
+      "Iteration 123": 2.105676,
+      "Iteration 124": 1.896621,
+      "Iteration 125": 1.578504,
+      "Iteration 126": 1.563774,
+      "Iteration 127": 1.494395,
+      "Iteration 128": 1.754472,
+      "Iteration 129": 1.53566,
+      "Iteration 13": 1.443497,
+      "Iteration 130": 1.753472,
+      "Iteration 131": 1.450209,
+      "Iteration 132": 1.629987,
+      "Iteration 133": 2.094663,
+      "Iteration 134": 1.534727,
+      "Iteration 135": 1.549268,
+      "Iteration 136": 1.414916,
+      "Iteration 137": 1.816912,
+      "Iteration 138": 1.782329,
+      "Iteration 139": 1.422129,
+      "Iteration 14": 1.55143,
+      "Iteration 140": 1.509606,
+      "Iteration 141": 1.779164,
+      "Iteration 142": 2.008143,
+      "Iteration 143": 2.092841,
+      "Iteration 144": 2.09908,
+      "Iteration 145": 1.890596,
+      "Iteration 146": 1.775702,
+      "Iteration 147": 1.775617,
+      "Iteration 148": 1.45532,
+      "Iteration 149": 1.927099,
+      "Iteration 15": 1.375418,
+      "Iteration 150": 1.841493,
+      "Iteration 151": 1.453595,
+      "Iteration 152": 1.738101,
+      "Iteration 153": 1.4154,
+      "Iteration 154": 2.049347,
+      "Iteration 155": 1.549536,
+      "Iteration 156": 1.860316,
+      "Iteration 157": 1.427642,
+      "Iteration 158": 1.888059,
+      "Iteration 159": 2.157553,
+      "Iteration 16": 1.388817,
+      "Iteration 160": 1.942171,
+      "Iteration 161": 2.145887,
+      "Iteration 162": 2.110859,
+      "Iteration 163": 2.097558,
+      "Iteration 164": 2.092617,
+      "Iteration 165": 2.100466,
+      "Iteration 166": 2.091578,
+      "Iteration 167": 2.099978,
+      "Iteration 168": 2.10134,
+      "Iteration 169": 2.099709,
+      "Iteration 17": 1.850792,
+      "Iteration 170": 2.100953,
+      "Iteration 171": 1.748217,
+      "Iteration 172": 1.752722,
+      "Iteration 173": 1.752377,
+      "Iteration 174": 1.386367,
+      "Iteration 175": 1.749271,
+      "Iteration 176": 1.481898,
+      "Iteration 177": 1.748111,
+      "Iteration 178": 1.494085,
+      "Iteration 179": 1.78438,
+      "Iteration 18": 1.575365,
+      "Iteration 180": 2.100179,
+      "Iteration 181": 1.818741,
+      "Iteration 182": 2.098661,
+      "Iteration 183": 2.100402,
+      "Iteration 184": 1.779983,
+      "Iteration 185": 1.466599,
+      "Iteration 186": 1.890029,
+      "Iteration 187": 1.904293,
+      "Iteration 188": 1.890003,
+      "Iteration 189": 1.752163,
+      "Iteration 19": 1.767605,
+      "Iteration 190": 1.779421,
+      "Iteration 191": 1.400443,
+      "Iteration 192": 1.822077,
+      "Iteration 193": 1.938607,
+      "Iteration 194": 1.428518,
+      "Iteration 195": 1.700678,
+      "Iteration 196": 1.740737,
+      "Iteration 197": 1.506537,
+      "Iteration 198": 1.524245,
+      "Iteration 199": 2.113521,
+      "Iteration 2": 1.744303,
+      "Iteration 20": 1.98099,
+      "Iteration 200": 1.859408,
+      "Iteration 201": 1.428511,
+      "Iteration 202": 2.115184,
+      "Iteration 203": 1.776423,
+      "Iteration 204": 1.739575,
+      "Iteration 205": 2.098999,
+      "Iteration 206": 2.099622,
+      "Iteration 207": 2.098418,
+      "Iteration 208": 2.095942,
+      "Iteration 209": 2.102589,
+      "Iteration 21": 1.70995,
+      "Iteration 210": 2.098058,
+      "Iteration 211": 1.819266,
+      "Iteration 212": 2.095141,
+      "Iteration 213": 1.544793,
+      "Iteration 214": 1.604724,
+      "Iteration 215": 1.807126,
+      "Iteration 216": 1.697804,
+      "Iteration 217": 1.41362,
+      "Iteration 218": 1.779291,
+      "Iteration 219": 1.948483,
+      "Iteration 22": 1.739056,
+      "Iteration 220": 2.098154,
+      "Iteration 221": 1.534062,
+      "Iteration 222": 2.093529,
+      "Iteration 223": 1.61386,
+      "Iteration 224": 1.401095,
+      "Iteration 225": 1.768495,
+      "Iteration 226": 1.522431,
+      "Iteration 227": 1.859759,
+      "Iteration 228": 1.90276,
+      "Iteration 229": 2.095909,
+      "Iteration 23": 1.751617,
+      "Iteration 230": 1.414129,
+      "Iteration 231": 1.788491,
+      "Iteration 232": 1.82744,
+      "Iteration 233": 2.061744,
+      "Iteration 234": 1.481656,
+      "Iteration 235": 1.46827,
+      "Iteration 236": 1.698661,
+      "Iteration 237": 1.941647,
+      "Iteration 238": 1.605263,
+      "Iteration 239": 2.052442,
+      "Iteration 24": 1.427709,
+      "Iteration 240": 2.091679,
+      "Iteration 241": 1.697408,
+      "Iteration 242": 1.576707,
+      "Iteration 243": 1.98255,
+      "Iteration 244": 1.415016,
+      "Iteration 245": 1.74079,
+      "Iteration 246": 1.753064,
+      "Iteration 247": 1.847253,
+      "Iteration 248": 1.739734,
+      "Iteration 249": 1.903606,
+      "Iteration 25": 1.427746,
+      "Iteration 250": 1.699883,
+      "Iteration 251": 1.507302,
+      "Iteration 252": 1.631195,
+      "Iteration 253": 1.508716,
+      "Iteration 254": 1.414039,
+      "Iteration 255": 1.805189,
+      "Iteration 256": 1.709099,
+      "Iteration 257": 1.727014,
+      "Iteration 258": 1.494479,
+      "Iteration 259": 1.468045,
+      "Iteration 26": 1.537515,
+      "Iteration 260": 1.427662,
+      "Iteration 261": 2.049254,
+      "Iteration 262": 1.749683,
+      "Iteration 263": 1.615919,
+      "Iteration 264": 1.75456,
+      "Iteration 265": 1.546984,
+      "Iteration 266": 1.43014,
+      "Iteration 267": 1.425753,
+      "Iteration 268": 1.749928,
+      "Iteration 269": 1.428712,
+      "Iteration 27": 1.737948,
+      "Iteration 270": 1.753444,
+      "Iteration 271": 1.46614,
+      "Iteration 272": 1.386995,
+      "Iteration 273": 1.739912,
+      "Iteration 274": 1.417105,
+      "Iteration 275": 1.38609,
+      "Iteration 276": 1.425138,
+      "Iteration 277": 1.61618,
+      "Iteration 278": 2.094754,
+      "Iteration 279": 2.097242,
+      "Iteration 28": 1.413602,
+      "Iteration 280": 1.428404,
+      "Iteration 281": 1.401487,
+      "Iteration 282": 1.429964,
+      "Iteration 283": 1.384487,
+      "Iteration 284": 1.444918,
+      "Iteration 285": 2.101198,
+      "Iteration 286": 2.099913,
+      "Iteration 287": 2.102556,
+      "Iteration 288": 2.099872,
+      "Iteration 289": 2.100989,
+      "Iteration 29": 1.748636,
+      "Iteration 290": 1.734137,
+      "Iteration 291": 2.112861,
+      "Iteration 292": 2.100492,
+      "Iteration 293": 1.711972,
+      "Iteration 294": 1.538633,
+      "Iteration 295": 1.619628,
+      "Iteration 296": 1.523812,
+      "Iteration 297": 1.78042,
+      "Iteration 298": 1.750452,
+      "Iteration 299": 2.062683,
+      "Iteration 3": 1.745698,
+      "Iteration 30": 1.658049,
+      "Iteration 300": 1.566352,
+      "Iteration 301": 2.113659,
+      "Iteration 302": 2.102015,
+      "Iteration 303": 1.804428,
+      "Iteration 304": 1.982662,
+      "Iteration 305": 1.562145,
+      "Iteration 306": 1.861358,
+      "Iteration 307": 1.427729,
+      "Iteration 308": 2.100553,
+      "Iteration 309": 1.90376,
+      "Iteration 31": 1.66087,
+      "Iteration 310": 1.74341,
+      "Iteration 311": 1.409994,
+      "Iteration 312": 1.77873,
+      "Iteration 313": 2.102236,
+      "Iteration 314": 2.107835,
+      "Iteration 315": 2.098912,
+      "Iteration 316": 1.775046,
+      "Iteration 317": 1.861739,
+      "Iteration 318": 2.112008,
+      "Iteration 319": 1.454838,
+      "Iteration 32": 1.750846,
+      "Iteration 320": 2.091502,
+      "Iteration 321": 1.454523,
+      "Iteration 322": 1.969423,
+      "Iteration 323": 1.983986,
+      "Iteration 324": 1.795004,
+      "Iteration 325": 2.108779,
+      "Iteration 326": 1.451885,
+      "Iteration 327": 1.767722,
+      "Iteration 328": 1.456095,
+      "Iteration 329": 1.524623,
+      "Iteration 33": 1.549701,
+      "Iteration 330": 1.537321,
+      "Iteration 331": 1.763033,
+      "Iteration 332": 1.790758,
+      "Iteration 333": 1.763887,
+      "Iteration 334": 1.615849,
+      "Iteration 335": 1.479044,
+      "Iteration 336": 1.453886,
+      "Iteration 337": 1.507557,
+      "Iteration 338": 1.76575,
+      "Iteration 339": 1.426473,
+      "Iteration 34": 1.440699,
+      "Iteration 340": 1.763513,
+      "Iteration 341": 1.604893,
+      "Iteration 342": 2.11601,
+      "Iteration 343": 2.109434,
+      "Iteration 344": 2.098197,
+      "Iteration 345": 2.100077,
+      "Iteration 346": 1.786412,
+      "Iteration 347": 1.858475,
+      "Iteration 348": 2.100886,
+      "Iteration 349": 1.478082,
+      "Iteration 35": 1.466969,
+      "Iteration 350": 1.792371,
+      "Iteration 351": 1.778859,
+      "Iteration 352": 1.779804,
+      "Iteration 353": 1.780421,
+      "Iteration 354": 1.539225,
+      "Iteration 355": 1.386845,
+      "Iteration 356": 1.818786,
+      "Iteration 357": 2.087161,
+      "Iteration 358": 1.537393,
+      "Iteration 359": 1.442974,
+      "Iteration 36": 1.818083,
+      "Iteration 360": 1.855612,
+      "Iteration 361": 2.101662,
+      "Iteration 362": 1.4626,
+      "Iteration 363": 1.887108,
+      "Iteration 364": 1.56408,
+      "Iteration 365": 1.414459,
+      "Iteration 366": 1.736083,
+      "Iteration 367": 1.629247,
+      "Iteration 368": 1.969352,
+      "Iteration 369": 1.752246,
+      "Iteration 37": 1.482593,
+      "Iteration 370": 1.387012,
+      "Iteration 371": 1.41454,
+      "Iteration 372": 1.400144,
+      "Iteration 373": 1.46686,
+      "Iteration 374": 1.738448,
+      "Iteration 375": 1.778099,
+      "Iteration 376": 1.773936,
+      "Iteration 377": 1.520112,
+      "Iteration 378": 1.858769,
+      "Iteration 379": 1.767174,
+      "Iteration 38": 1.454824,
+      "Iteration 380": 1.618392,
+      "Iteration 381": 2.022755,
+      "Iteration 382": 1.492565,
+      "Iteration 383": 1.793293,
+      "Iteration 384": 1.79039,
+      "Iteration 385": 1.481796,
+      "Iteration 386": 2.113757,
+      "Iteration 387": 1.740965,
+      "Iteration 388": 1.494409,
+      "Iteration 389": 2.09863,
+      "Iteration 39": 1.38752,
+      "Iteration 390": 2.100662,
+      "Iteration 391": 2.099909,
+      "Iteration 392": 2.104098,
+      "Iteration 393": 2.103358,
+      "Iteration 394": 2.100671,
+      "Iteration 395": 2.098995,
+      "Iteration 396": 1.776876,
+      "Iteration 397": 1.846465,
+      "Iteration 398": 1.652916,
+      "Iteration 399": 2.102037,
+      "Iteration 4": 1.90309,
+      "Iteration 40": 1.739272,
+      "Iteration 400": 1.628504,
+      "Iteration 401": 1.766576,
+      "Iteration 402": 1.761728,
+      "Iteration 403": 1.778589,
+      "Iteration 404": 1.428096,
+      "Iteration 405": 2.100131,
+      "Iteration 406": 1.873332,
+      "Iteration 407": 2.105549,
+      "Iteration 408": 1.771703,
+      "Iteration 409": 1.723551,
+      "Iteration 41": 1.388087,
+      "Iteration 410": 1.777306,
+      "Iteration 411": 1.778374,
+      "Iteration 412": 1.535526,
+      "Iteration 413": 1.750203,
+      "Iteration 414": 2.09688,
+      "Iteration 415": 2.102966,
+      "Iteration 416": 1.574672,
+      "Iteration 417": 1.454665,
+      "Iteration 418": 1.696959,
+      "Iteration 419": 1.414004,
+      "Iteration 42": 1.400537,
+      "Iteration 420": 2.092777,
+      "Iteration 421": 1.397682,
+      "Iteration 422": 2.088892,
+      "Iteration 423": 2.098972,
+      "Iteration 424": 1.928212,
+      "Iteration 425": 1.605441,
+      "Iteration 426": 1.441927,
+      "Iteration 427": 1.535466,
+      "Iteration 428": 1.824481,
+      "Iteration 429": 1.449926,
+      "Iteration 43": 1.388256,
+      "Iteration 430": 1.455221,
+      "Iteration 431": 1.574884,
+      "Iteration 432": 1.779281,
+      "Iteration 433": 1.549091,
+      "Iteration 434": 1.453615,
+      "Iteration 435": 1.69668,
+      "Iteration 436": 1.452459,
+      "Iteration 437": 1.399175,
+      "Iteration 438": 1.654071,
+      "Iteration 439": 1.577774,
+      "Iteration 44": 1.577197,
+      "Iteration 440": 1.781823,
+      "Iteration 441": 1.73402,
+      "Iteration 442": 1.584447,
+      "Iteration 443": 1.427047,
+      "Iteration 444": 1.413407,
+      "Iteration 445": 2.116071,
+      "Iteration 446": 1.53685,
+      "Iteration 447": 1.778439,
+      "Iteration 448": 1.615356,
+      "Iteration 449": 2.104296,
+      "Iteration 45": 1.768665,
+      "Iteration 450": 1.814801,
+      "Iteration 451": 2.021212,
+      "Iteration 452": 1.808027,
+      "Iteration 453": 1.869162,
+      "Iteration 454": 1.616432,
+      "Iteration 455": 1.932193,
+      "Iteration 456": 1.776651,
+      "Iteration 457": 1.817487,
+      "Iteration 458": 2.100999,
+      "Iteration 459": 1.776745,
+      "Iteration 46": 1.751586,
+      "Iteration 460": 1.749702,
+      "Iteration 461": 1.886677,
+      "Iteration 462": 1.861217,
+      "Iteration 463": 2.100593,
+      "Iteration 464": 1.817964,
+      "Iteration 465": 1.613245,
+      "Iteration 466": 1.898442,
+      "Iteration 467": 2.089312,
+      "Iteration 468": 1.398524,
+      "Iteration 469": 1.790115,
+      "Iteration 47": 1.424468,
+      "Iteration 470": 1.414022,
+      "Iteration 471": 2.08941,
+      "Iteration 472": 1.427377,
+      "Iteration 473": 1.388264,
+      "Iteration 474": 1.777586,
+      "Iteration 475": 1.427111,
+      "Iteration 476": 1.454708,
+      "Iteration 477": 1.387042,
+      "Iteration 478": 1.54915,
+      "Iteration 479": 1.789667,
+      "Iteration 48": 1.980266,
+      "Iteration 480": 2.092964,
+      "Iteration 481": 2.094015,
+      "Iteration 482": 2.109054,
+      "Iteration 483": 2.105019,
+      "Iteration 484": 1.383802,
+      "Iteration 485": 1.753243,
+      "Iteration 486": 1.77588,
+      "Iteration 487": 2.107637,
+      "Iteration 488": 2.098307,
+      "Iteration 489": 2.097991,
+      "Iteration 49": 1.415296,
+      "Iteration 490": 2.097986,
+      "Iteration 491": 1.50544,
+      "Iteration 492": 1.394519,
+      "Iteration 493": 1.762892,
+      "Iteration 494": 1.437292,
+      "Iteration 495": 1.859912,
+      "Iteration 496": 1.750539,
+      "Iteration 5": 2.107524,
+      "Iteration 50": 1.454952,
+      "Iteration 51": 1.98876,
+      "Iteration 52": 1.738534,
+      "Iteration 53": 2.063396,
+      "Iteration 54": 1.631905,
+      "Iteration 55": 1.779464,
+      "Iteration 56": 1.738286,
+      "Iteration 57": 1.428178,
+      "Iteration 58": 1.57821,
+      "Iteration 59": 1.751484,
+      "Iteration 6": 2.102302,
+      "Iteration 60": 1.737308,
+      "Iteration 61": 1.498051,
+      "Iteration 62": 1.442733,
+      "Iteration 63": 2.105074,
+      "Iteration 64": 1.424024,
+      "Iteration 65": 1.859923,
+      "Iteration 66": 1.453036,
+      "Iteration 67": 1.468623,
+      "Iteration 68": 1.65905,
+      "Iteration 69": 1.777488,
+      "Iteration 7": 2.098056,
+      "Iteration 70": 1.779793,
+      "Iteration 71": 1.791322,
+      "Iteration 72": 1.848657,
+      "Iteration 73": 1.468781,
+      "Iteration 74": 1.41759,
+      "Iteration 75": 1.848756,
+      "Iteration 76": 1.657119,
+      "Iteration 77": 1.780829,
+      "Iteration 78": 1.425358,
+      "Iteration 79": 1.821171,
+      "Iteration 8": 2.094581,
+      "Iteration 80": 1.537653,
+      "Iteration 81": 2.090853,
+      "Iteration 82": 1.507059,
+      "Iteration 83": 1.629897,
+      "Iteration 84": 1.777849,
+      "Iteration 85": 1.778033,
+      "Iteration 86": 1.563134,
+      "Iteration 87": 1.750784,
+      "Iteration 88": 2.105241,
+      "Iteration 89": 1.85594,
+      "Iteration 9": 1.615956,
+      "Iteration 90": 2.010291,
+      "Iteration 91": 1.735767,
+      "Iteration 92": 2.102912,
+      "Iteration 93": 1.737184,
+      "Iteration 94": 1.441957,
+      "Iteration 95": 1.483528,
+      "Iteration 96": 1.835254,
+      "Iteration 97": 1.772711,
+      "Iteration 98": 2.102058,
+      "Iteration 99": 2.099118,
+      "Overall": 880.178467,
+      "Stable Matching": 2.2e-05,
+      "Stable Matching Loop": 1.547967,
+      "Sum": 0.003637
+    }
+  ],
+  "aggregated_data": {
+    "Addition": {
+      "mean": 0.008325,
+      "min": 0.008325,
+      "max": 0.008325,
+      "median": 0.008325,
+      "stdev": null,
+      "count": 1
+    },
+    "Bit shift": {
+      "mean": 0.021873,
+      "min": 0.021873,
+      "max": 0.021873,
+      "median": 0.021873,
+      "stdev": null,
+      "count": 1
+    },
+    "Edit Distance": {
+      "mean": 0.016806,
+      "min": 0.016806,
+      "max": 0.016806,
+      "median": 0.016806,
+      "stdev": null,
+      "count": 1
+    },
+    "Equality": {
+      "mean": 0.013274,
+      "min": 0.013274,
+      "max": 0.013274,
+      "median": 0.013274,
+      "stdev": null,
+      "count": 1
+    },
+    "Extract Matching": {
+      "mean": 0.612822,
+      "min": 0.612822,
+      "max": 0.612822,
+      "median": 0.612822,
+      "stdev": null,
+      "count": 1
+    },
+    "Flush": {
+      "mean": 8.676561,
+      "min": 8.676561,
+      "max": 8.676561,
+      "median": 8.676561,
+      "stdev": null,
+      "count": 1
+    },
+    "Initialization": {
+      "mean": 0.000517,
+      "min": 0.000517,
+      "max": 0.000517,
+      "median": 0.000517,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 0": {
+      "mean": 0.145604,
+      "min": 0.145604,
+      "max": 0.145604,
+      "median": 0.145604,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 1": {
+      "mean": 1.895626,
+      "min": 1.895626,
+      "max": 1.895626,
+      "median": 1.895626,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 10": {
+      "mean": 1.715561,
+      "min": 1.715561,
+      "max": 1.715561,
+      "median": 1.715561,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 100": {
+      "mean": 2.104128,
+      "min": 2.104128,
+      "max": 2.104128,
+      "median": 2.104128,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 101": {
+      "mean": 2.099689,
+      "min": 2.099689,
+      "max": 2.099689,
+      "median": 2.099689,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 102": {
+      "mean": 1.440552,
+      "min": 1.440552,
+      "max": 1.440552,
+      "median": 1.440552,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 103": {
+      "mean": 1.78052,
+      "min": 1.78052,
+      "max": 1.78052,
+      "median": 1.78052,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 104": {
+      "mean": 1.75225,
+      "min": 1.75225,
+      "max": 1.75225,
+      "median": 1.75225,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 105": {
+      "mean": 2.020015,
+      "min": 2.020015,
+      "max": 2.020015,
+      "median": 2.020015,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 106": {
+      "mean": 1.552517,
+      "min": 1.552517,
+      "max": 1.552517,
+      "median": 1.552517,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 107": {
+      "mean": 2.101122,
+      "min": 2.101122,
+      "max": 2.101122,
+      "median": 2.101122,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 108": {
+      "mean": 2.112336,
+      "min": 2.112336,
+      "max": 2.112336,
+      "median": 2.112336,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 109": {
+      "mean": 1.575886,
+      "min": 1.575886,
+      "max": 1.575886,
+      "median": 1.575886,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 11": {
+      "mean": 1.75423,
+      "min": 1.75423,
+      "max": 1.75423,
+      "median": 1.75423,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 110": {
+      "mean": 1.681902,
+      "min": 1.681902,
+      "max": 1.681902,
+      "median": 1.681902,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 111": {
+      "mean": 1.749134,
+      "min": 1.749134,
+      "max": 1.749134,
+      "median": 1.749134,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 112": {
+      "mean": 1.456581,
+      "min": 1.456581,
+      "max": 1.456581,
+      "median": 1.456581,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 113": {
+      "mean": 2.101444,
+      "min": 2.101444,
+      "max": 2.101444,
+      "median": 2.101444,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 114": {
+      "mean": 2.086991,
+      "min": 2.086991,
+      "max": 2.086991,
+      "median": 2.086991,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 115": {
+      "mean": 1.859424,
+      "min": 1.859424,
+      "max": 1.859424,
+      "median": 1.859424,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 116": {
+      "mean": 1.536289,
+      "min": 1.536289,
+      "max": 1.536289,
+      "median": 1.536289,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 117": {
+      "mean": 1.496782,
+      "min": 1.496782,
+      "max": 1.496782,
+      "median": 1.496782,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 118": {
+      "mean": 1.46927,
+      "min": 1.46927,
+      "max": 1.46927,
+      "median": 1.46927,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 119": {
+      "mean": 1.770391,
+      "min": 1.770391,
+      "max": 1.770391,
+      "median": 1.770391,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 12": {
+      "mean": 1.803779,
+      "min": 1.803779,
+      "max": 1.803779,
+      "median": 1.803779,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 120": {
+      "mean": 1.817883,
+      "min": 1.817883,
+      "max": 1.817883,
+      "median": 1.817883,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 121": {
+      "mean": 1.467933,
+      "min": 1.467933,
+      "max": 1.467933,
+      "median": 1.467933,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 122": {
+      "mean": 1.440598,
+      "min": 1.440598,
+      "max": 1.440598,
+      "median": 1.440598,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 123": {
+      "mean": 2.105676,
+      "min": 2.105676,
+      "max": 2.105676,
+      "median": 2.105676,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 124": {
+      "mean": 1.896621,
+      "min": 1.896621,
+      "max": 1.896621,
+      "median": 1.896621,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 125": {
+      "mean": 1.578504,
+      "min": 1.578504,
+      "max": 1.578504,
+      "median": 1.578504,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 126": {
+      "mean": 1.563774,
+      "min": 1.563774,
+      "max": 1.563774,
+      "median": 1.563774,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 127": {
+      "mean": 1.494395,
+      "min": 1.494395,
+      "max": 1.494395,
+      "median": 1.494395,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 128": {
+      "mean": 1.754472,
+      "min": 1.754472,
+      "max": 1.754472,
+      "median": 1.754472,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 129": {
+      "mean": 1.53566,
+      "min": 1.53566,
+      "max": 1.53566,
+      "median": 1.53566,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 13": {
+      "mean": 1.443497,
+      "min": 1.443497,
+      "max": 1.443497,
+      "median": 1.443497,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 130": {
+      "mean": 1.753472,
+      "min": 1.753472,
+      "max": 1.753472,
+      "median": 1.753472,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 131": {
+      "mean": 1.450209,
+      "min": 1.450209,
+      "max": 1.450209,
+      "median": 1.450209,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 132": {
+      "mean": 1.629987,
+      "min": 1.629987,
+      "max": 1.629987,
+      "median": 1.629987,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 133": {
+      "mean": 2.094663,
+      "min": 2.094663,
+      "max": 2.094663,
+      "median": 2.094663,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 134": {
+      "mean": 1.534727,
+      "min": 1.534727,
+      "max": 1.534727,
+      "median": 1.534727,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 135": {
+      "mean": 1.549268,
+      "min": 1.549268,
+      "max": 1.549268,
+      "median": 1.549268,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 136": {
+      "mean": 1.414916,
+      "min": 1.414916,
+      "max": 1.414916,
+      "median": 1.414916,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 137": {
+      "mean": 1.816912,
+      "min": 1.816912,
+      "max": 1.816912,
+      "median": 1.816912,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 138": {
+      "mean": 1.782329,
+      "min": 1.782329,
+      "max": 1.782329,
+      "median": 1.782329,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 139": {
+      "mean": 1.422129,
+      "min": 1.422129,
+      "max": 1.422129,
+      "median": 1.422129,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 14": {
+      "mean": 1.55143,
+      "min": 1.55143,
+      "max": 1.55143,
+      "median": 1.55143,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 140": {
+      "mean": 1.509606,
+      "min": 1.509606,
+      "max": 1.509606,
+      "median": 1.509606,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 141": {
+      "mean": 1.779164,
+      "min": 1.779164,
+      "max": 1.779164,
+      "median": 1.779164,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 142": {
+      "mean": 2.008143,
+      "min": 2.008143,
+      "max": 2.008143,
+      "median": 2.008143,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 143": {
+      "mean": 2.092841,
+      "min": 2.092841,
+      "max": 2.092841,
+      "median": 2.092841,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 144": {
+      "mean": 2.09908,
+      "min": 2.09908,
+      "max": 2.09908,
+      "median": 2.09908,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 145": {
+      "mean": 1.890596,
+      "min": 1.890596,
+      "max": 1.890596,
+      "median": 1.890596,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 146": {
+      "mean": 1.775702,
+      "min": 1.775702,
+      "max": 1.775702,
+      "median": 1.775702,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 147": {
+      "mean": 1.775617,
+      "min": 1.775617,
+      "max": 1.775617,
+      "median": 1.775617,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 148": {
+      "mean": 1.45532,
+      "min": 1.45532,
+      "max": 1.45532,
+      "median": 1.45532,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 149": {
+      "mean": 1.927099,
+      "min": 1.927099,
+      "max": 1.927099,
+      "median": 1.927099,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 15": {
+      "mean": 1.375418,
+      "min": 1.375418,
+      "max": 1.375418,
+      "median": 1.375418,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 150": {
+      "mean": 1.841493,
+      "min": 1.841493,
+      "max": 1.841493,
+      "median": 1.841493,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 151": {
+      "mean": 1.453595,
+      "min": 1.453595,
+      "max": 1.453595,
+      "median": 1.453595,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 152": {
+      "mean": 1.738101,
+      "min": 1.738101,
+      "max": 1.738101,
+      "median": 1.738101,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 153": {
+      "mean": 1.4154,
+      "min": 1.4154,
+      "max": 1.4154,
+      "median": 1.4154,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 154": {
+      "mean": 2.049347,
+      "min": 2.049347,
+      "max": 2.049347,
+      "median": 2.049347,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 155": {
+      "mean": 1.549536,
+      "min": 1.549536,
+      "max": 1.549536,
+      "median": 1.549536,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 156": {
+      "mean": 1.860316,
+      "min": 1.860316,
+      "max": 1.860316,
+      "median": 1.860316,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 157": {
+      "mean": 1.427642,
+      "min": 1.427642,
+      "max": 1.427642,
+      "median": 1.427642,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 158": {
+      "mean": 1.888059,
+      "min": 1.888059,
+      "max": 1.888059,
+      "median": 1.888059,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 159": {
+      "mean": 2.157553,
+      "min": 2.157553,
+      "max": 2.157553,
+      "median": 2.157553,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 16": {
+      "mean": 1.388817,
+      "min": 1.388817,
+      "max": 1.388817,
+      "median": 1.388817,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 160": {
+      "mean": 1.942171,
+      "min": 1.942171,
+      "max": 1.942171,
+      "median": 1.942171,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 161": {
+      "mean": 2.145887,
+      "min": 2.145887,
+      "max": 2.145887,
+      "median": 2.145887,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 162": {
+      "mean": 2.110859,
+      "min": 2.110859,
+      "max": 2.110859,
+      "median": 2.110859,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 163": {
+      "mean": 2.097558,
+      "min": 2.097558,
+      "max": 2.097558,
+      "median": 2.097558,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 164": {
+      "mean": 2.092617,
+      "min": 2.092617,
+      "max": 2.092617,
+      "median": 2.092617,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 165": {
+      "mean": 2.100466,
+      "min": 2.100466,
+      "max": 2.100466,
+      "median": 2.100466,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 166": {
+      "mean": 2.091578,
+      "min": 2.091578,
+      "max": 2.091578,
+      "median": 2.091578,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 167": {
+      "mean": 2.099978,
+      "min": 2.099978,
+      "max": 2.099978,
+      "median": 2.099978,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 168": {
+      "mean": 2.10134,
+      "min": 2.10134,
+      "max": 2.10134,
+      "median": 2.10134,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 169": {
+      "mean": 2.099709,
+      "min": 2.099709,
+      "max": 2.099709,
+      "median": 2.099709,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 17": {
+      "mean": 1.850792,
+      "min": 1.850792,
+      "max": 1.850792,
+      "median": 1.850792,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 170": {
+      "mean": 2.100953,
+      "min": 2.100953,
+      "max": 2.100953,
+      "median": 2.100953,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 171": {
+      "mean": 1.748217,
+      "min": 1.748217,
+      "max": 1.748217,
+      "median": 1.748217,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 172": {
+      "mean": 1.752722,
+      "min": 1.752722,
+      "max": 1.752722,
+      "median": 1.752722,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 173": {
+      "mean": 1.752377,
+      "min": 1.752377,
+      "max": 1.752377,
+      "median": 1.752377,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 174": {
+      "mean": 1.386367,
+      "min": 1.386367,
+      "max": 1.386367,
+      "median": 1.386367,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 175": {
+      "mean": 1.749271,
+      "min": 1.749271,
+      "max": 1.749271,
+      "median": 1.749271,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 176": {
+      "mean": 1.481898,
+      "min": 1.481898,
+      "max": 1.481898,
+      "median": 1.481898,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 177": {
+      "mean": 1.748111,
+      "min": 1.748111,
+      "max": 1.748111,
+      "median": 1.748111,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 178": {
+      "mean": 1.494085,
+      "min": 1.494085,
+      "max": 1.494085,
+      "median": 1.494085,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 179": {
+      "mean": 1.78438,
+      "min": 1.78438,
+      "max": 1.78438,
+      "median": 1.78438,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 18": {
+      "mean": 1.575365,
+      "min": 1.575365,
+      "max": 1.575365,
+      "median": 1.575365,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 180": {
+      "mean": 2.100179,
+      "min": 2.100179,
+      "max": 2.100179,
+      "median": 2.100179,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 181": {
+      "mean": 1.818741,
+      "min": 1.818741,
+      "max": 1.818741,
+      "median": 1.818741,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 182": {
+      "mean": 2.098661,
+      "min": 2.098661,
+      "max": 2.098661,
+      "median": 2.098661,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 183": {
+      "mean": 2.100402,
+      "min": 2.100402,
+      "max": 2.100402,
+      "median": 2.100402,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 184": {
+      "mean": 1.779983,
+      "min": 1.779983,
+      "max": 1.779983,
+      "median": 1.779983,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 185": {
+      "mean": 1.466599,
+      "min": 1.466599,
+      "max": 1.466599,
+      "median": 1.466599,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 186": {
+      "mean": 1.890029,
+      "min": 1.890029,
+      "max": 1.890029,
+      "median": 1.890029,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 187": {
+      "mean": 1.904293,
+      "min": 1.904293,
+      "max": 1.904293,
+      "median": 1.904293,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 188": {
+      "mean": 1.890003,
+      "min": 1.890003,
+      "max": 1.890003,
+      "median": 1.890003,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 189": {
+      "mean": 1.752163,
+      "min": 1.752163,
+      "max": 1.752163,
+      "median": 1.752163,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 19": {
+      "mean": 1.767605,
+      "min": 1.767605,
+      "max": 1.767605,
+      "median": 1.767605,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 190": {
+      "mean": 1.779421,
+      "min": 1.779421,
+      "max": 1.779421,
+      "median": 1.779421,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 191": {
+      "mean": 1.400443,
+      "min": 1.400443,
+      "max": 1.400443,
+      "median": 1.400443,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 192": {
+      "mean": 1.822077,
+      "min": 1.822077,
+      "max": 1.822077,
+      "median": 1.822077,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 193": {
+      "mean": 1.938607,
+      "min": 1.938607,
+      "max": 1.938607,
+      "median": 1.938607,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 194": {
+      "mean": 1.428518,
+      "min": 1.428518,
+      "max": 1.428518,
+      "median": 1.428518,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 195": {
+      "mean": 1.700678,
+      "min": 1.700678,
+      "max": 1.700678,
+      "median": 1.700678,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 196": {
+      "mean": 1.740737,
+      "min": 1.740737,
+      "max": 1.740737,
+      "median": 1.740737,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 197": {
+      "mean": 1.506537,
+      "min": 1.506537,
+      "max": 1.506537,
+      "median": 1.506537,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 198": {
+      "mean": 1.524245,
+      "min": 1.524245,
+      "max": 1.524245,
+      "median": 1.524245,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 199": {
+      "mean": 2.113521,
+      "min": 2.113521,
+      "max": 2.113521,
+      "median": 2.113521,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 2": {
+      "mean": 1.744303,
+      "min": 1.744303,
+      "max": 1.744303,
+      "median": 1.744303,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 20": {
+      "mean": 1.98099,
+      "min": 1.98099,
+      "max": 1.98099,
+      "median": 1.98099,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 200": {
+      "mean": 1.859408,
+      "min": 1.859408,
+      "max": 1.859408,
+      "median": 1.859408,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 201": {
+      "mean": 1.428511,
+      "min": 1.428511,
+      "max": 1.428511,
+      "median": 1.428511,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 202": {
+      "mean": 2.115184,
+      "min": 2.115184,
+      "max": 2.115184,
+      "median": 2.115184,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 203": {
+      "mean": 1.776423,
+      "min": 1.776423,
+      "max": 1.776423,
+      "median": 1.776423,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 204": {
+      "mean": 1.739575,
+      "min": 1.739575,
+      "max": 1.739575,
+      "median": 1.739575,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 205": {
+      "mean": 2.098999,
+      "min": 2.098999,
+      "max": 2.098999,
+      "median": 2.098999,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 206": {
+      "mean": 2.099622,
+      "min": 2.099622,
+      "max": 2.099622,
+      "median": 2.099622,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 207": {
+      "mean": 2.098418,
+      "min": 2.098418,
+      "max": 2.098418,
+      "median": 2.098418,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 208": {
+      "mean": 2.095942,
+      "min": 2.095942,
+      "max": 2.095942,
+      "median": 2.095942,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 209": {
+      "mean": 2.102589,
+      "min": 2.102589,
+      "max": 2.102589,
+      "median": 2.102589,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 21": {
+      "mean": 1.70995,
+      "min": 1.70995,
+      "max": 1.70995,
+      "median": 1.70995,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 210": {
+      "mean": 2.098058,
+      "min": 2.098058,
+      "max": 2.098058,
+      "median": 2.098058,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 211": {
+      "mean": 1.819266,
+      "min": 1.819266,
+      "max": 1.819266,
+      "median": 1.819266,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 212": {
+      "mean": 2.095141,
+      "min": 2.095141,
+      "max": 2.095141,
+      "median": 2.095141,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 213": {
+      "mean": 1.544793,
+      "min": 1.544793,
+      "max": 1.544793,
+      "median": 1.544793,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 214": {
+      "mean": 1.604724,
+      "min": 1.604724,
+      "max": 1.604724,
+      "median": 1.604724,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 215": {
+      "mean": 1.807126,
+      "min": 1.807126,
+      "max": 1.807126,
+      "median": 1.807126,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 216": {
+      "mean": 1.697804,
+      "min": 1.697804,
+      "max": 1.697804,
+      "median": 1.697804,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 217": {
+      "mean": 1.41362,
+      "min": 1.41362,
+      "max": 1.41362,
+      "median": 1.41362,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 218": {
+      "mean": 1.779291,
+      "min": 1.779291,
+      "max": 1.779291,
+      "median": 1.779291,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 219": {
+      "mean": 1.948483,
+      "min": 1.948483,
+      "max": 1.948483,
+      "median": 1.948483,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 22": {
+      "mean": 1.739056,
+      "min": 1.739056,
+      "max": 1.739056,
+      "median": 1.739056,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 220": {
+      "mean": 2.098154,
+      "min": 2.098154,
+      "max": 2.098154,
+      "median": 2.098154,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 221": {
+      "mean": 1.534062,
+      "min": 1.534062,
+      "max": 1.534062,
+      "median": 1.534062,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 222": {
+      "mean": 2.093529,
+      "min": 2.093529,
+      "max": 2.093529,
+      "median": 2.093529,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 223": {
+      "mean": 1.61386,
+      "min": 1.61386,
+      "max": 1.61386,
+      "median": 1.61386,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 224": {
+      "mean": 1.401095,
+      "min": 1.401095,
+      "max": 1.401095,
+      "median": 1.401095,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 225": {
+      "mean": 1.768495,
+      "min": 1.768495,
+      "max": 1.768495,
+      "median": 1.768495,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 226": {
+      "mean": 1.522431,
+      "min": 1.522431,
+      "max": 1.522431,
+      "median": 1.522431,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 227": {
+      "mean": 1.859759,
+      "min": 1.859759,
+      "max": 1.859759,
+      "median": 1.859759,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 228": {
+      "mean": 1.90276,
+      "min": 1.90276,
+      "max": 1.90276,
+      "median": 1.90276,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 229": {
+      "mean": 2.095909,
+      "min": 2.095909,
+      "max": 2.095909,
+      "median": 2.095909,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 23": {
+      "mean": 1.751617,
+      "min": 1.751617,
+      "max": 1.751617,
+      "median": 1.751617,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 230": {
+      "mean": 1.414129,
+      "min": 1.414129,
+      "max": 1.414129,
+      "median": 1.414129,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 231": {
+      "mean": 1.788491,
+      "min": 1.788491,
+      "max": 1.788491,
+      "median": 1.788491,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 232": {
+      "mean": 1.82744,
+      "min": 1.82744,
+      "max": 1.82744,
+      "median": 1.82744,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 233": {
+      "mean": 2.061744,
+      "min": 2.061744,
+      "max": 2.061744,
+      "median": 2.061744,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 234": {
+      "mean": 1.481656,
+      "min": 1.481656,
+      "max": 1.481656,
+      "median": 1.481656,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 235": {
+      "mean": 1.46827,
+      "min": 1.46827,
+      "max": 1.46827,
+      "median": 1.46827,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 236": {
+      "mean": 1.698661,
+      "min": 1.698661,
+      "max": 1.698661,
+      "median": 1.698661,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 237": {
+      "mean": 1.941647,
+      "min": 1.941647,
+      "max": 1.941647,
+      "median": 1.941647,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 238": {
+      "mean": 1.605263,
+      "min": 1.605263,
+      "max": 1.605263,
+      "median": 1.605263,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 239": {
+      "mean": 2.052442,
+      "min": 2.052442,
+      "max": 2.052442,
+      "median": 2.052442,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 24": {
+      "mean": 1.427709,
+      "min": 1.427709,
+      "max": 1.427709,
+      "median": 1.427709,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 240": {
+      "mean": 2.091679,
+      "min": 2.091679,
+      "max": 2.091679,
+      "median": 2.091679,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 241": {
+      "mean": 1.697408,
+      "min": 1.697408,
+      "max": 1.697408,
+      "median": 1.697408,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 242": {
+      "mean": 1.576707,
+      "min": 1.576707,
+      "max": 1.576707,
+      "median": 1.576707,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 243": {
+      "mean": 1.98255,
+      "min": 1.98255,
+      "max": 1.98255,
+      "median": 1.98255,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 244": {
+      "mean": 1.415016,
+      "min": 1.415016,
+      "max": 1.415016,
+      "median": 1.415016,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 245": {
+      "mean": 1.74079,
+      "min": 1.74079,
+      "max": 1.74079,
+      "median": 1.74079,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 246": {
+      "mean": 1.753064,
+      "min": 1.753064,
+      "max": 1.753064,
+      "median": 1.753064,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 247": {
+      "mean": 1.847253,
+      "min": 1.847253,
+      "max": 1.847253,
+      "median": 1.847253,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 248": {
+      "mean": 1.739734,
+      "min": 1.739734,
+      "max": 1.739734,
+      "median": 1.739734,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 249": {
+      "mean": 1.903606,
+      "min": 1.903606,
+      "max": 1.903606,
+      "median": 1.903606,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 25": {
+      "mean": 1.427746,
+      "min": 1.427746,
+      "max": 1.427746,
+      "median": 1.427746,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 250": {
+      "mean": 1.699883,
+      "min": 1.699883,
+      "max": 1.699883,
+      "median": 1.699883,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 251": {
+      "mean": 1.507302,
+      "min": 1.507302,
+      "max": 1.507302,
+      "median": 1.507302,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 252": {
+      "mean": 1.631195,
+      "min": 1.631195,
+      "max": 1.631195,
+      "median": 1.631195,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 253": {
+      "mean": 1.508716,
+      "min": 1.508716,
+      "max": 1.508716,
+      "median": 1.508716,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 254": {
+      "mean": 1.414039,
+      "min": 1.414039,
+      "max": 1.414039,
+      "median": 1.414039,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 255": {
+      "mean": 1.805189,
+      "min": 1.805189,
+      "max": 1.805189,
+      "median": 1.805189,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 256": {
+      "mean": 1.709099,
+      "min": 1.709099,
+      "max": 1.709099,
+      "median": 1.709099,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 257": {
+      "mean": 1.727014,
+      "min": 1.727014,
+      "max": 1.727014,
+      "median": 1.727014,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 258": {
+      "mean": 1.494479,
+      "min": 1.494479,
+      "max": 1.494479,
+      "median": 1.494479,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 259": {
+      "mean": 1.468045,
+      "min": 1.468045,
+      "max": 1.468045,
+      "median": 1.468045,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 26": {
+      "mean": 1.537515,
+      "min": 1.537515,
+      "max": 1.537515,
+      "median": 1.537515,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 260": {
+      "mean": 1.427662,
+      "min": 1.427662,
+      "max": 1.427662,
+      "median": 1.427662,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 261": {
+      "mean": 2.049254,
+      "min": 2.049254,
+      "max": 2.049254,
+      "median": 2.049254,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 262": {
+      "mean": 1.749683,
+      "min": 1.749683,
+      "max": 1.749683,
+      "median": 1.749683,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 263": {
+      "mean": 1.615919,
+      "min": 1.615919,
+      "max": 1.615919,
+      "median": 1.615919,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 264": {
+      "mean": 1.75456,
+      "min": 1.75456,
+      "max": 1.75456,
+      "median": 1.75456,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 265": {
+      "mean": 1.546984,
+      "min": 1.546984,
+      "max": 1.546984,
+      "median": 1.546984,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 266": {
+      "mean": 1.43014,
+      "min": 1.43014,
+      "max": 1.43014,
+      "median": 1.43014,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 267": {
+      "mean": 1.425753,
+      "min": 1.425753,
+      "max": 1.425753,
+      "median": 1.425753,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 268": {
+      "mean": 1.749928,
+      "min": 1.749928,
+      "max": 1.749928,
+      "median": 1.749928,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 269": {
+      "mean": 1.428712,
+      "min": 1.428712,
+      "max": 1.428712,
+      "median": 1.428712,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 27": {
+      "mean": 1.737948,
+      "min": 1.737948,
+      "max": 1.737948,
+      "median": 1.737948,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 270": {
+      "mean": 1.753444,
+      "min": 1.753444,
+      "max": 1.753444,
+      "median": 1.753444,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 271": {
+      "mean": 1.46614,
+      "min": 1.46614,
+      "max": 1.46614,
+      "median": 1.46614,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 272": {
+      "mean": 1.386995,
+      "min": 1.386995,
+      "max": 1.386995,
+      "median": 1.386995,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 273": {
+      "mean": 1.739912,
+      "min": 1.739912,
+      "max": 1.739912,
+      "median": 1.739912,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 274": {
+      "mean": 1.417105,
+      "min": 1.417105,
+      "max": 1.417105,
+      "median": 1.417105,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 275": {
+      "mean": 1.38609,
+      "min": 1.38609,
+      "max": 1.38609,
+      "median": 1.38609,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 276": {
+      "mean": 1.425138,
+      "min": 1.425138,
+      "max": 1.425138,
+      "median": 1.425138,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 277": {
+      "mean": 1.61618,
+      "min": 1.61618,
+      "max": 1.61618,
+      "median": 1.61618,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 278": {
+      "mean": 2.094754,
+      "min": 2.094754,
+      "max": 2.094754,
+      "median": 2.094754,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 279": {
+      "mean": 2.097242,
+      "min": 2.097242,
+      "max": 2.097242,
+      "median": 2.097242,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 28": {
+      "mean": 1.413602,
+      "min": 1.413602,
+      "max": 1.413602,
+      "median": 1.413602,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 280": {
+      "mean": 1.428404,
+      "min": 1.428404,
+      "max": 1.428404,
+      "median": 1.428404,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 281": {
+      "mean": 1.401487,
+      "min": 1.401487,
+      "max": 1.401487,
+      "median": 1.401487,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 282": {
+      "mean": 1.429964,
+      "min": 1.429964,
+      "max": 1.429964,
+      "median": 1.429964,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 283": {
+      "mean": 1.384487,
+      "min": 1.384487,
+      "max": 1.384487,
+      "median": 1.384487,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 284": {
+      "mean": 1.444918,
+      "min": 1.444918,
+      "max": 1.444918,
+      "median": 1.444918,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 285": {
+      "mean": 2.101198,
+      "min": 2.101198,
+      "max": 2.101198,
+      "median": 2.101198,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 286": {
+      "mean": 2.099913,
+      "min": 2.099913,
+      "max": 2.099913,
+      "median": 2.099913,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 287": {
+      "mean": 2.102556,
+      "min": 2.102556,
+      "max": 2.102556,
+      "median": 2.102556,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 288": {
+      "mean": 2.099872,
+      "min": 2.099872,
+      "max": 2.099872,
+      "median": 2.099872,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 289": {
+      "mean": 2.100989,
+      "min": 2.100989,
+      "max": 2.100989,
+      "median": 2.100989,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 29": {
+      "mean": 1.748636,
+      "min": 1.748636,
+      "max": 1.748636,
+      "median": 1.748636,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 290": {
+      "mean": 1.734137,
+      "min": 1.734137,
+      "max": 1.734137,
+      "median": 1.734137,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 291": {
+      "mean": 2.112861,
+      "min": 2.112861,
+      "max": 2.112861,
+      "median": 2.112861,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 292": {
+      "mean": 2.100492,
+      "min": 2.100492,
+      "max": 2.100492,
+      "median": 2.100492,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 293": {
+      "mean": 1.711972,
+      "min": 1.711972,
+      "max": 1.711972,
+      "median": 1.711972,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 294": {
+      "mean": 1.538633,
+      "min": 1.538633,
+      "max": 1.538633,
+      "median": 1.538633,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 295": {
+      "mean": 1.619628,
+      "min": 1.619628,
+      "max": 1.619628,
+      "median": 1.619628,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 296": {
+      "mean": 1.523812,
+      "min": 1.523812,
+      "max": 1.523812,
+      "median": 1.523812,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 297": {
+      "mean": 1.78042,
+      "min": 1.78042,
+      "max": 1.78042,
+      "median": 1.78042,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 298": {
+      "mean": 1.750452,
+      "min": 1.750452,
+      "max": 1.750452,
+      "median": 1.750452,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 299": {
+      "mean": 2.062683,
+      "min": 2.062683,
+      "max": 2.062683,
+      "median": 2.062683,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 3": {
+      "mean": 1.745698,
+      "min": 1.745698,
+      "max": 1.745698,
+      "median": 1.745698,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 30": {
+      "mean": 1.658049,
+      "min": 1.658049,
+      "max": 1.658049,
+      "median": 1.658049,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 300": {
+      "mean": 1.566352,
+      "min": 1.566352,
+      "max": 1.566352,
+      "median": 1.566352,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 301": {
+      "mean": 2.113659,
+      "min": 2.113659,
+      "max": 2.113659,
+      "median": 2.113659,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 302": {
+      "mean": 2.102015,
+      "min": 2.102015,
+      "max": 2.102015,
+      "median": 2.102015,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 303": {
+      "mean": 1.804428,
+      "min": 1.804428,
+      "max": 1.804428,
+      "median": 1.804428,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 304": {
+      "mean": 1.982662,
+      "min": 1.982662,
+      "max": 1.982662,
+      "median": 1.982662,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 305": {
+      "mean": 1.562145,
+      "min": 1.562145,
+      "max": 1.562145,
+      "median": 1.562145,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 306": {
+      "mean": 1.861358,
+      "min": 1.861358,
+      "max": 1.861358,
+      "median": 1.861358,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 307": {
+      "mean": 1.427729,
+      "min": 1.427729,
+      "max": 1.427729,
+      "median": 1.427729,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 308": {
+      "mean": 2.100553,
+      "min": 2.100553,
+      "max": 2.100553,
+      "median": 2.100553,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 309": {
+      "mean": 1.90376,
+      "min": 1.90376,
+      "max": 1.90376,
+      "median": 1.90376,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 31": {
+      "mean": 1.66087,
+      "min": 1.66087,
+      "max": 1.66087,
+      "median": 1.66087,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 310": {
+      "mean": 1.74341,
+      "min": 1.74341,
+      "max": 1.74341,
+      "median": 1.74341,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 311": {
+      "mean": 1.409994,
+      "min": 1.409994,
+      "max": 1.409994,
+      "median": 1.409994,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 312": {
+      "mean": 1.77873,
+      "min": 1.77873,
+      "max": 1.77873,
+      "median": 1.77873,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 313": {
+      "mean": 2.102236,
+      "min": 2.102236,
+      "max": 2.102236,
+      "median": 2.102236,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 314": {
+      "mean": 2.107835,
+      "min": 2.107835,
+      "max": 2.107835,
+      "median": 2.107835,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 315": {
+      "mean": 2.098912,
+      "min": 2.098912,
+      "max": 2.098912,
+      "median": 2.098912,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 316": {
+      "mean": 1.775046,
+      "min": 1.775046,
+      "max": 1.775046,
+      "median": 1.775046,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 317": {
+      "mean": 1.861739,
+      "min": 1.861739,
+      "max": 1.861739,
+      "median": 1.861739,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 318": {
+      "mean": 2.112008,
+      "min": 2.112008,
+      "max": 2.112008,
+      "median": 2.112008,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 319": {
+      "mean": 1.454838,
+      "min": 1.454838,
+      "max": 1.454838,
+      "median": 1.454838,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 32": {
+      "mean": 1.750846,
+      "min": 1.750846,
+      "max": 1.750846,
+      "median": 1.750846,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 320": {
+      "mean": 2.091502,
+      "min": 2.091502,
+      "max": 2.091502,
+      "median": 2.091502,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 321": {
+      "mean": 1.454523,
+      "min": 1.454523,
+      "max": 1.454523,
+      "median": 1.454523,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 322": {
+      "mean": 1.969423,
+      "min": 1.969423,
+      "max": 1.969423,
+      "median": 1.969423,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 323": {
+      "mean": 1.983986,
+      "min": 1.983986,
+      "max": 1.983986,
+      "median": 1.983986,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 324": {
+      "mean": 1.795004,
+      "min": 1.795004,
+      "max": 1.795004,
+      "median": 1.795004,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 325": {
+      "mean": 2.108779,
+      "min": 2.108779,
+      "max": 2.108779,
+      "median": 2.108779,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 326": {
+      "mean": 1.451885,
+      "min": 1.451885,
+      "max": 1.451885,
+      "median": 1.451885,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 327": {
+      "mean": 1.767722,
+      "min": 1.767722,
+      "max": 1.767722,
+      "median": 1.767722,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 328": {
+      "mean": 1.456095,
+      "min": 1.456095,
+      "max": 1.456095,
+      "median": 1.456095,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 329": {
+      "mean": 1.524623,
+      "min": 1.524623,
+      "max": 1.524623,
+      "median": 1.524623,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 33": {
+      "mean": 1.549701,
+      "min": 1.549701,
+      "max": 1.549701,
+      "median": 1.549701,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 330": {
+      "mean": 1.537321,
+      "min": 1.537321,
+      "max": 1.537321,
+      "median": 1.537321,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 331": {
+      "mean": 1.763033,
+      "min": 1.763033,
+      "max": 1.763033,
+      "median": 1.763033,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 332": {
+      "mean": 1.790758,
+      "min": 1.790758,
+      "max": 1.790758,
+      "median": 1.790758,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 333": {
+      "mean": 1.763887,
+      "min": 1.763887,
+      "max": 1.763887,
+      "median": 1.763887,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 334": {
+      "mean": 1.615849,
+      "min": 1.615849,
+      "max": 1.615849,
+      "median": 1.615849,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 335": {
+      "mean": 1.479044,
+      "min": 1.479044,
+      "max": 1.479044,
+      "median": 1.479044,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 336": {
+      "mean": 1.453886,
+      "min": 1.453886,
+      "max": 1.453886,
+      "median": 1.453886,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 337": {
+      "mean": 1.507557,
+      "min": 1.507557,
+      "max": 1.507557,
+      "median": 1.507557,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 338": {
+      "mean": 1.76575,
+      "min": 1.76575,
+      "max": 1.76575,
+      "median": 1.76575,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 339": {
+      "mean": 1.426473,
+      "min": 1.426473,
+      "max": 1.426473,
+      "median": 1.426473,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 34": {
+      "mean": 1.440699,
+      "min": 1.440699,
+      "max": 1.440699,
+      "median": 1.440699,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 340": {
+      "mean": 1.763513,
+      "min": 1.763513,
+      "max": 1.763513,
+      "median": 1.763513,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 341": {
+      "mean": 1.604893,
+      "min": 1.604893,
+      "max": 1.604893,
+      "median": 1.604893,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 342": {
+      "mean": 2.11601,
+      "min": 2.11601,
+      "max": 2.11601,
+      "median": 2.11601,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 343": {
+      "mean": 2.109434,
+      "min": 2.109434,
+      "max": 2.109434,
+      "median": 2.109434,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 344": {
+      "mean": 2.098197,
+      "min": 2.098197,
+      "max": 2.098197,
+      "median": 2.098197,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 345": {
+      "mean": 2.100077,
+      "min": 2.100077,
+      "max": 2.100077,
+      "median": 2.100077,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 346": {
+      "mean": 1.786412,
+      "min": 1.786412,
+      "max": 1.786412,
+      "median": 1.786412,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 347": {
+      "mean": 1.858475,
+      "min": 1.858475,
+      "max": 1.858475,
+      "median": 1.858475,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 348": {
+      "mean": 2.100886,
+      "min": 2.100886,
+      "max": 2.100886,
+      "median": 2.100886,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 349": {
+      "mean": 1.478082,
+      "min": 1.478082,
+      "max": 1.478082,
+      "median": 1.478082,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 35": {
+      "mean": 1.466969,
+      "min": 1.466969,
+      "max": 1.466969,
+      "median": 1.466969,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 350": {
+      "mean": 1.792371,
+      "min": 1.792371,
+      "max": 1.792371,
+      "median": 1.792371,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 351": {
+      "mean": 1.778859,
+      "min": 1.778859,
+      "max": 1.778859,
+      "median": 1.778859,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 352": {
+      "mean": 1.779804,
+      "min": 1.779804,
+      "max": 1.779804,
+      "median": 1.779804,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 353": {
+      "mean": 1.780421,
+      "min": 1.780421,
+      "max": 1.780421,
+      "median": 1.780421,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 354": {
+      "mean": 1.539225,
+      "min": 1.539225,
+      "max": 1.539225,
+      "median": 1.539225,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 355": {
+      "mean": 1.386845,
+      "min": 1.386845,
+      "max": 1.386845,
+      "median": 1.386845,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 356": {
+      "mean": 1.818786,
+      "min": 1.818786,
+      "max": 1.818786,
+      "median": 1.818786,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 357": {
+      "mean": 2.087161,
+      "min": 2.087161,
+      "max": 2.087161,
+      "median": 2.087161,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 358": {
+      "mean": 1.537393,
+      "min": 1.537393,
+      "max": 1.537393,
+      "median": 1.537393,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 359": {
+      "mean": 1.442974,
+      "min": 1.442974,
+      "max": 1.442974,
+      "median": 1.442974,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 36": {
+      "mean": 1.818083,
+      "min": 1.818083,
+      "max": 1.818083,
+      "median": 1.818083,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 360": {
+      "mean": 1.855612,
+      "min": 1.855612,
+      "max": 1.855612,
+      "median": 1.855612,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 361": {
+      "mean": 2.101662,
+      "min": 2.101662,
+      "max": 2.101662,
+      "median": 2.101662,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 362": {
+      "mean": 1.4626,
+      "min": 1.4626,
+      "max": 1.4626,
+      "median": 1.4626,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 363": {
+      "mean": 1.887108,
+      "min": 1.887108,
+      "max": 1.887108,
+      "median": 1.887108,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 364": {
+      "mean": 1.56408,
+      "min": 1.56408,
+      "max": 1.56408,
+      "median": 1.56408,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 365": {
+      "mean": 1.414459,
+      "min": 1.414459,
+      "max": 1.414459,
+      "median": 1.414459,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 366": {
+      "mean": 1.736083,
+      "min": 1.736083,
+      "max": 1.736083,
+      "median": 1.736083,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 367": {
+      "mean": 1.629247,
+      "min": 1.629247,
+      "max": 1.629247,
+      "median": 1.629247,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 368": {
+      "mean": 1.969352,
+      "min": 1.969352,
+      "max": 1.969352,
+      "median": 1.969352,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 369": {
+      "mean": 1.752246,
+      "min": 1.752246,
+      "max": 1.752246,
+      "median": 1.752246,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 37": {
+      "mean": 1.482593,
+      "min": 1.482593,
+      "max": 1.482593,
+      "median": 1.482593,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 370": {
+      "mean": 1.387012,
+      "min": 1.387012,
+      "max": 1.387012,
+      "median": 1.387012,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 371": {
+      "mean": 1.41454,
+      "min": 1.41454,
+      "max": 1.41454,
+      "median": 1.41454,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 372": {
+      "mean": 1.400144,
+      "min": 1.400144,
+      "max": 1.400144,
+      "median": 1.400144,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 373": {
+      "mean": 1.46686,
+      "min": 1.46686,
+      "max": 1.46686,
+      "median": 1.46686,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 374": {
+      "mean": 1.738448,
+      "min": 1.738448,
+      "max": 1.738448,
+      "median": 1.738448,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 375": {
+      "mean": 1.778099,
+      "min": 1.778099,
+      "max": 1.778099,
+      "median": 1.778099,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 376": {
+      "mean": 1.773936,
+      "min": 1.773936,
+      "max": 1.773936,
+      "median": 1.773936,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 377": {
+      "mean": 1.520112,
+      "min": 1.520112,
+      "max": 1.520112,
+      "median": 1.520112,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 378": {
+      "mean": 1.858769,
+      "min": 1.858769,
+      "max": 1.858769,
+      "median": 1.858769,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 379": {
+      "mean": 1.767174,
+      "min": 1.767174,
+      "max": 1.767174,
+      "median": 1.767174,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 38": {
+      "mean": 1.454824,
+      "min": 1.454824,
+      "max": 1.454824,
+      "median": 1.454824,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 380": {
+      "mean": 1.618392,
+      "min": 1.618392,
+      "max": 1.618392,
+      "median": 1.618392,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 381": {
+      "mean": 2.022755,
+      "min": 2.022755,
+      "max": 2.022755,
+      "median": 2.022755,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 382": {
+      "mean": 1.492565,
+      "min": 1.492565,
+      "max": 1.492565,
+      "median": 1.492565,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 383": {
+      "mean": 1.793293,
+      "min": 1.793293,
+      "max": 1.793293,
+      "median": 1.793293,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 384": {
+      "mean": 1.79039,
+      "min": 1.79039,
+      "max": 1.79039,
+      "median": 1.79039,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 385": {
+      "mean": 1.481796,
+      "min": 1.481796,
+      "max": 1.481796,
+      "median": 1.481796,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 386": {
+      "mean": 2.113757,
+      "min": 2.113757,
+      "max": 2.113757,
+      "median": 2.113757,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 387": {
+      "mean": 1.740965,
+      "min": 1.740965,
+      "max": 1.740965,
+      "median": 1.740965,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 388": {
+      "mean": 1.494409,
+      "min": 1.494409,
+      "max": 1.494409,
+      "median": 1.494409,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 389": {
+      "mean": 2.09863,
+      "min": 2.09863,
+      "max": 2.09863,
+      "median": 2.09863,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 39": {
+      "mean": 1.38752,
+      "min": 1.38752,
+      "max": 1.38752,
+      "median": 1.38752,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 390": {
+      "mean": 2.100662,
+      "min": 2.100662,
+      "max": 2.100662,
+      "median": 2.100662,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 391": {
+      "mean": 2.099909,
+      "min": 2.099909,
+      "max": 2.099909,
+      "median": 2.099909,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 392": {
+      "mean": 2.104098,
+      "min": 2.104098,
+      "max": 2.104098,
+      "median": 2.104098,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 393": {
+      "mean": 2.103358,
+      "min": 2.103358,
+      "max": 2.103358,
+      "median": 2.103358,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 394": {
+      "mean": 2.100671,
+      "min": 2.100671,
+      "max": 2.100671,
+      "median": 2.100671,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 395": {
+      "mean": 2.098995,
+      "min": 2.098995,
+      "max": 2.098995,
+      "median": 2.098995,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 396": {
+      "mean": 1.776876,
+      "min": 1.776876,
+      "max": 1.776876,
+      "median": 1.776876,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 397": {
+      "mean": 1.846465,
+      "min": 1.846465,
+      "max": 1.846465,
+      "median": 1.846465,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 398": {
+      "mean": 1.652916,
+      "min": 1.652916,
+      "max": 1.652916,
+      "median": 1.652916,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 399": {
+      "mean": 2.102037,
+      "min": 2.102037,
+      "max": 2.102037,
+      "median": 2.102037,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 4": {
+      "mean": 1.90309,
+      "min": 1.90309,
+      "max": 1.90309,
+      "median": 1.90309,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 40": {
+      "mean": 1.739272,
+      "min": 1.739272,
+      "max": 1.739272,
+      "median": 1.739272,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 400": {
+      "mean": 1.628504,
+      "min": 1.628504,
+      "max": 1.628504,
+      "median": 1.628504,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 401": {
+      "mean": 1.766576,
+      "min": 1.766576,
+      "max": 1.766576,
+      "median": 1.766576,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 402": {
+      "mean": 1.761728,
+      "min": 1.761728,
+      "max": 1.761728,
+      "median": 1.761728,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 403": {
+      "mean": 1.778589,
+      "min": 1.778589,
+      "max": 1.778589,
+      "median": 1.778589,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 404": {
+      "mean": 1.428096,
+      "min": 1.428096,
+      "max": 1.428096,
+      "median": 1.428096,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 405": {
+      "mean": 2.100131,
+      "min": 2.100131,
+      "max": 2.100131,
+      "median": 2.100131,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 406": {
+      "mean": 1.873332,
+      "min": 1.873332,
+      "max": 1.873332,
+      "median": 1.873332,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 407": {
+      "mean": 2.105549,
+      "min": 2.105549,
+      "max": 2.105549,
+      "median": 2.105549,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 408": {
+      "mean": 1.771703,
+      "min": 1.771703,
+      "max": 1.771703,
+      "median": 1.771703,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 409": {
+      "mean": 1.723551,
+      "min": 1.723551,
+      "max": 1.723551,
+      "median": 1.723551,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 41": {
+      "mean": 1.388087,
+      "min": 1.388087,
+      "max": 1.388087,
+      "median": 1.388087,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 410": {
+      "mean": 1.777306,
+      "min": 1.777306,
+      "max": 1.777306,
+      "median": 1.777306,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 411": {
+      "mean": 1.778374,
+      "min": 1.778374,
+      "max": 1.778374,
+      "median": 1.778374,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 412": {
+      "mean": 1.535526,
+      "min": 1.535526,
+      "max": 1.535526,
+      "median": 1.535526,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 413": {
+      "mean": 1.750203,
+      "min": 1.750203,
+      "max": 1.750203,
+      "median": 1.750203,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 414": {
+      "mean": 2.09688,
+      "min": 2.09688,
+      "max": 2.09688,
+      "median": 2.09688,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 415": {
+      "mean": 2.102966,
+      "min": 2.102966,
+      "max": 2.102966,
+      "median": 2.102966,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 416": {
+      "mean": 1.574672,
+      "min": 1.574672,
+      "max": 1.574672,
+      "median": 1.574672,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 417": {
+      "mean": 1.454665,
+      "min": 1.454665,
+      "max": 1.454665,
+      "median": 1.454665,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 418": {
+      "mean": 1.696959,
+      "min": 1.696959,
+      "max": 1.696959,
+      "median": 1.696959,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 419": {
+      "mean": 1.414004,
+      "min": 1.414004,
+      "max": 1.414004,
+      "median": 1.414004,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 42": {
+      "mean": 1.400537,
+      "min": 1.400537,
+      "max": 1.400537,
+      "median": 1.400537,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 420": {
+      "mean": 2.092777,
+      "min": 2.092777,
+      "max": 2.092777,
+      "median": 2.092777,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 421": {
+      "mean": 1.397682,
+      "min": 1.397682,
+      "max": 1.397682,
+      "median": 1.397682,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 422": {
+      "mean": 2.088892,
+      "min": 2.088892,
+      "max": 2.088892,
+      "median": 2.088892,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 423": {
+      "mean": 2.098972,
+      "min": 2.098972,
+      "max": 2.098972,
+      "median": 2.098972,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 424": {
+      "mean": 1.928212,
+      "min": 1.928212,
+      "max": 1.928212,
+      "median": 1.928212,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 425": {
+      "mean": 1.605441,
+      "min": 1.605441,
+      "max": 1.605441,
+      "median": 1.605441,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 426": {
+      "mean": 1.441927,
+      "min": 1.441927,
+      "max": 1.441927,
+      "median": 1.441927,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 427": {
+      "mean": 1.535466,
+      "min": 1.535466,
+      "max": 1.535466,
+      "median": 1.535466,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 428": {
+      "mean": 1.824481,
+      "min": 1.824481,
+      "max": 1.824481,
+      "median": 1.824481,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 429": {
+      "mean": 1.449926,
+      "min": 1.449926,
+      "max": 1.449926,
+      "median": 1.449926,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 43": {
+      "mean": 1.388256,
+      "min": 1.388256,
+      "max": 1.388256,
+      "median": 1.388256,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 430": {
+      "mean": 1.455221,
+      "min": 1.455221,
+      "max": 1.455221,
+      "median": 1.455221,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 431": {
+      "mean": 1.574884,
+      "min": 1.574884,
+      "max": 1.574884,
+      "median": 1.574884,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 432": {
+      "mean": 1.779281,
+      "min": 1.779281,
+      "max": 1.779281,
+      "median": 1.779281,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 433": {
+      "mean": 1.549091,
+      "min": 1.549091,
+      "max": 1.549091,
+      "median": 1.549091,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 434": {
+      "mean": 1.453615,
+      "min": 1.453615,
+      "max": 1.453615,
+      "median": 1.453615,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 435": {
+      "mean": 1.69668,
+      "min": 1.69668,
+      "max": 1.69668,
+      "median": 1.69668,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 436": {
+      "mean": 1.452459,
+      "min": 1.452459,
+      "max": 1.452459,
+      "median": 1.452459,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 437": {
+      "mean": 1.399175,
+      "min": 1.399175,
+      "max": 1.399175,
+      "median": 1.399175,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 438": {
+      "mean": 1.654071,
+      "min": 1.654071,
+      "max": 1.654071,
+      "median": 1.654071,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 439": {
+      "mean": 1.577774,
+      "min": 1.577774,
+      "max": 1.577774,
+      "median": 1.577774,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 44": {
+      "mean": 1.577197,
+      "min": 1.577197,
+      "max": 1.577197,
+      "median": 1.577197,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 440": {
+      "mean": 1.781823,
+      "min": 1.781823,
+      "max": 1.781823,
+      "median": 1.781823,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 441": {
+      "mean": 1.73402,
+      "min": 1.73402,
+      "max": 1.73402,
+      "median": 1.73402,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 442": {
+      "mean": 1.584447,
+      "min": 1.584447,
+      "max": 1.584447,
+      "median": 1.584447,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 443": {
+      "mean": 1.427047,
+      "min": 1.427047,
+      "max": 1.427047,
+      "median": 1.427047,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 444": {
+      "mean": 1.413407,
+      "min": 1.413407,
+      "max": 1.413407,
+      "median": 1.413407,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 445": {
+      "mean": 2.116071,
+      "min": 2.116071,
+      "max": 2.116071,
+      "median": 2.116071,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 446": {
+      "mean": 1.53685,
+      "min": 1.53685,
+      "max": 1.53685,
+      "median": 1.53685,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 447": {
+      "mean": 1.778439,
+      "min": 1.778439,
+      "max": 1.778439,
+      "median": 1.778439,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 448": {
+      "mean": 1.615356,
+      "min": 1.615356,
+      "max": 1.615356,
+      "median": 1.615356,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 449": {
+      "mean": 2.104296,
+      "min": 2.104296,
+      "max": 2.104296,
+      "median": 2.104296,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 45": {
+      "mean": 1.768665,
+      "min": 1.768665,
+      "max": 1.768665,
+      "median": 1.768665,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 450": {
+      "mean": 1.814801,
+      "min": 1.814801,
+      "max": 1.814801,
+      "median": 1.814801,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 451": {
+      "mean": 2.021212,
+      "min": 2.021212,
+      "max": 2.021212,
+      "median": 2.021212,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 452": {
+      "mean": 1.808027,
+      "min": 1.808027,
+      "max": 1.808027,
+      "median": 1.808027,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 453": {
+      "mean": 1.869162,
+      "min": 1.869162,
+      "max": 1.869162,
+      "median": 1.869162,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 454": {
+      "mean": 1.616432,
+      "min": 1.616432,
+      "max": 1.616432,
+      "median": 1.616432,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 455": {
+      "mean": 1.932193,
+      "min": 1.932193,
+      "max": 1.932193,
+      "median": 1.932193,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 456": {
+      "mean": 1.776651,
+      "min": 1.776651,
+      "max": 1.776651,
+      "median": 1.776651,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 457": {
+      "mean": 1.817487,
+      "min": 1.817487,
+      "max": 1.817487,
+      "median": 1.817487,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 458": {
+      "mean": 2.100999,
+      "min": 2.100999,
+      "max": 2.100999,
+      "median": 2.100999,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 459": {
+      "mean": 1.776745,
+      "min": 1.776745,
+      "max": 1.776745,
+      "median": 1.776745,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 46": {
+      "mean": 1.751586,
+      "min": 1.751586,
+      "max": 1.751586,
+      "median": 1.751586,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 460": {
+      "mean": 1.749702,
+      "min": 1.749702,
+      "max": 1.749702,
+      "median": 1.749702,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 461": {
+      "mean": 1.886677,
+      "min": 1.886677,
+      "max": 1.886677,
+      "median": 1.886677,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 462": {
+      "mean": 1.861217,
+      "min": 1.861217,
+      "max": 1.861217,
+      "median": 1.861217,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 463": {
+      "mean": 2.100593,
+      "min": 2.100593,
+      "max": 2.100593,
+      "median": 2.100593,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 464": {
+      "mean": 1.817964,
+      "min": 1.817964,
+      "max": 1.817964,
+      "median": 1.817964,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 465": {
+      "mean": 1.613245,
+      "min": 1.613245,
+      "max": 1.613245,
+      "median": 1.613245,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 466": {
+      "mean": 1.898442,
+      "min": 1.898442,
+      "max": 1.898442,
+      "median": 1.898442,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 467": {
+      "mean": 2.089312,
+      "min": 2.089312,
+      "max": 2.089312,
+      "median": 2.089312,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 468": {
+      "mean": 1.398524,
+      "min": 1.398524,
+      "max": 1.398524,
+      "median": 1.398524,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 469": {
+      "mean": 1.790115,
+      "min": 1.790115,
+      "max": 1.790115,
+      "median": 1.790115,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 47": {
+      "mean": 1.424468,
+      "min": 1.424468,
+      "max": 1.424468,
+      "median": 1.424468,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 470": {
+      "mean": 1.414022,
+      "min": 1.414022,
+      "max": 1.414022,
+      "median": 1.414022,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 471": {
+      "mean": 2.08941,
+      "min": 2.08941,
+      "max": 2.08941,
+      "median": 2.08941,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 472": {
+      "mean": 1.427377,
+      "min": 1.427377,
+      "max": 1.427377,
+      "median": 1.427377,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 473": {
+      "mean": 1.388264,
+      "min": 1.388264,
+      "max": 1.388264,
+      "median": 1.388264,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 474": {
+      "mean": 1.777586,
+      "min": 1.777586,
+      "max": 1.777586,
+      "median": 1.777586,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 475": {
+      "mean": 1.427111,
+      "min": 1.427111,
+      "max": 1.427111,
+      "median": 1.427111,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 476": {
+      "mean": 1.454708,
+      "min": 1.454708,
+      "max": 1.454708,
+      "median": 1.454708,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 477": {
+      "mean": 1.387042,
+      "min": 1.387042,
+      "max": 1.387042,
+      "median": 1.387042,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 478": {
+      "mean": 1.54915,
+      "min": 1.54915,
+      "max": 1.54915,
+      "median": 1.54915,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 479": {
+      "mean": 1.789667,
+      "min": 1.789667,
+      "max": 1.789667,
+      "median": 1.789667,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 48": {
+      "mean": 1.980266,
+      "min": 1.980266,
+      "max": 1.980266,
+      "median": 1.980266,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 480": {
+      "mean": 2.092964,
+      "min": 2.092964,
+      "max": 2.092964,
+      "median": 2.092964,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 481": {
+      "mean": 2.094015,
+      "min": 2.094015,
+      "max": 2.094015,
+      "median": 2.094015,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 482": {
+      "mean": 2.109054,
+      "min": 2.109054,
+      "max": 2.109054,
+      "median": 2.109054,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 483": {
+      "mean": 2.105019,
+      "min": 2.105019,
+      "max": 2.105019,
+      "median": 2.105019,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 484": {
+      "mean": 1.383802,
+      "min": 1.383802,
+      "max": 1.383802,
+      "median": 1.383802,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 485": {
+      "mean": 1.753243,
+      "min": 1.753243,
+      "max": 1.753243,
+      "median": 1.753243,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 486": {
+      "mean": 1.77588,
+      "min": 1.77588,
+      "max": 1.77588,
+      "median": 1.77588,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 487": {
+      "mean": 2.107637,
+      "min": 2.107637,
+      "max": 2.107637,
+      "median": 2.107637,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 488": {
+      "mean": 2.098307,
+      "min": 2.098307,
+      "max": 2.098307,
+      "median": 2.098307,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 489": {
+      "mean": 2.097991,
+      "min": 2.097991,
+      "max": 2.097991,
+      "median": 2.097991,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 49": {
+      "mean": 1.415296,
+      "min": 1.415296,
+      "max": 1.415296,
+      "median": 1.415296,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 490": {
+      "mean": 2.097986,
+      "min": 2.097986,
+      "max": 2.097986,
+      "median": 2.097986,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 491": {
+      "mean": 1.50544,
+      "min": 1.50544,
+      "max": 1.50544,
+      "median": 1.50544,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 492": {
+      "mean": 1.394519,
+      "min": 1.394519,
+      "max": 1.394519,
+      "median": 1.394519,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 493": {
+      "mean": 1.762892,
+      "min": 1.762892,
+      "max": 1.762892,
+      "median": 1.762892,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 494": {
+      "mean": 1.437292,
+      "min": 1.437292,
+      "max": 1.437292,
+      "median": 1.437292,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 495": {
+      "mean": 1.859912,
+      "min": 1.859912,
+      "max": 1.859912,
+      "median": 1.859912,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 496": {
+      "mean": 1.750539,
+      "min": 1.750539,
+      "max": 1.750539,
+      "median": 1.750539,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 5": {
+      "mean": 2.107524,
+      "min": 2.107524,
+      "max": 2.107524,
+      "median": 2.107524,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 50": {
+      "mean": 1.454952,
+      "min": 1.454952,
+      "max": 1.454952,
+      "median": 1.454952,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 51": {
+      "mean": 1.98876,
+      "min": 1.98876,
+      "max": 1.98876,
+      "median": 1.98876,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 52": {
+      "mean": 1.738534,
+      "min": 1.738534,
+      "max": 1.738534,
+      "median": 1.738534,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 53": {
+      "mean": 2.063396,
+      "min": 2.063396,
+      "max": 2.063396,
+      "median": 2.063396,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 54": {
+      "mean": 1.631905,
+      "min": 1.631905,
+      "max": 1.631905,
+      "median": 1.631905,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 55": {
+      "mean": 1.779464,
+      "min": 1.779464,
+      "max": 1.779464,
+      "median": 1.779464,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 56": {
+      "mean": 1.738286,
+      "min": 1.738286,
+      "max": 1.738286,
+      "median": 1.738286,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 57": {
+      "mean": 1.428178,
+      "min": 1.428178,
+      "max": 1.428178,
+      "median": 1.428178,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 58": {
+      "mean": 1.57821,
+      "min": 1.57821,
+      "max": 1.57821,
+      "median": 1.57821,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 59": {
+      "mean": 1.751484,
+      "min": 1.751484,
+      "max": 1.751484,
+      "median": 1.751484,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 6": {
+      "mean": 2.102302,
+      "min": 2.102302,
+      "max": 2.102302,
+      "median": 2.102302,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 60": {
+      "mean": 1.737308,
+      "min": 1.737308,
+      "max": 1.737308,
+      "median": 1.737308,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 61": {
+      "mean": 1.498051,
+      "min": 1.498051,
+      "max": 1.498051,
+      "median": 1.498051,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 62": {
+      "mean": 1.442733,
+      "min": 1.442733,
+      "max": 1.442733,
+      "median": 1.442733,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 63": {
+      "mean": 2.105074,
+      "min": 2.105074,
+      "max": 2.105074,
+      "median": 2.105074,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 64": {
+      "mean": 1.424024,
+      "min": 1.424024,
+      "max": 1.424024,
+      "median": 1.424024,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 65": {
+      "mean": 1.859923,
+      "min": 1.859923,
+      "max": 1.859923,
+      "median": 1.859923,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 66": {
+      "mean": 1.453036,
+      "min": 1.453036,
+      "max": 1.453036,
+      "median": 1.453036,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 67": {
+      "mean": 1.468623,
+      "min": 1.468623,
+      "max": 1.468623,
+      "median": 1.468623,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 68": {
+      "mean": 1.65905,
+      "min": 1.65905,
+      "max": 1.65905,
+      "median": 1.65905,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 69": {
+      "mean": 1.777488,
+      "min": 1.777488,
+      "max": 1.777488,
+      "median": 1.777488,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 7": {
+      "mean": 2.098056,
+      "min": 2.098056,
+      "max": 2.098056,
+      "median": 2.098056,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 70": {
+      "mean": 1.779793,
+      "min": 1.779793,
+      "max": 1.779793,
+      "median": 1.779793,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 71": {
+      "mean": 1.791322,
+      "min": 1.791322,
+      "max": 1.791322,
+      "median": 1.791322,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 72": {
+      "mean": 1.848657,
+      "min": 1.848657,
+      "max": 1.848657,
+      "median": 1.848657,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 73": {
+      "mean": 1.468781,
+      "min": 1.468781,
+      "max": 1.468781,
+      "median": 1.468781,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 74": {
+      "mean": 1.41759,
+      "min": 1.41759,
+      "max": 1.41759,
+      "median": 1.41759,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 75": {
+      "mean": 1.848756,
+      "min": 1.848756,
+      "max": 1.848756,
+      "median": 1.848756,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 76": {
+      "mean": 1.657119,
+      "min": 1.657119,
+      "max": 1.657119,
+      "median": 1.657119,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 77": {
+      "mean": 1.780829,
+      "min": 1.780829,
+      "max": 1.780829,
+      "median": 1.780829,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 78": {
+      "mean": 1.425358,
+      "min": 1.425358,
+      "max": 1.425358,
+      "median": 1.425358,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 79": {
+      "mean": 1.821171,
+      "min": 1.821171,
+      "max": 1.821171,
+      "median": 1.821171,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 8": {
+      "mean": 2.094581,
+      "min": 2.094581,
+      "max": 2.094581,
+      "median": 2.094581,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 80": {
+      "mean": 1.537653,
+      "min": 1.537653,
+      "max": 1.537653,
+      "median": 1.537653,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 81": {
+      "mean": 2.090853,
+      "min": 2.090853,
+      "max": 2.090853,
+      "median": 2.090853,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 82": {
+      "mean": 1.507059,
+      "min": 1.507059,
+      "max": 1.507059,
+      "median": 1.507059,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 83": {
+      "mean": 1.629897,
+      "min": 1.629897,
+      "max": 1.629897,
+      "median": 1.629897,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 84": {
+      "mean": 1.777849,
+      "min": 1.777849,
+      "max": 1.777849,
+      "median": 1.777849,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 85": {
+      "mean": 1.778033,
+      "min": 1.778033,
+      "max": 1.778033,
+      "median": 1.778033,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 86": {
+      "mean": 1.563134,
+      "min": 1.563134,
+      "max": 1.563134,
+      "median": 1.563134,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 87": {
+      "mean": 1.750784,
+      "min": 1.750784,
+      "max": 1.750784,
+      "median": 1.750784,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 88": {
+      "mean": 2.105241,
+      "min": 2.105241,
+      "max": 2.105241,
+      "median": 2.105241,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 89": {
+      "mean": 1.85594,
+      "min": 1.85594,
+      "max": 1.85594,
+      "median": 1.85594,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 9": {
+      "mean": 1.615956,
+      "min": 1.615956,
+      "max": 1.615956,
+      "median": 1.615956,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 90": {
+      "mean": 2.010291,
+      "min": 2.010291,
+      "max": 2.010291,
+      "median": 2.010291,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 91": {
+      "mean": 1.735767,
+      "min": 1.735767,
+      "max": 1.735767,
+      "median": 1.735767,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 92": {
+      "mean": 2.102912,
+      "min": 2.102912,
+      "max": 2.102912,
+      "median": 2.102912,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 93": {
+      "mean": 1.737184,
+      "min": 1.737184,
+      "max": 1.737184,
+      "median": 1.737184,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 94": {
+      "mean": 1.441957,
+      "min": 1.441957,
+      "max": 1.441957,
+      "median": 1.441957,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 95": {
+      "mean": 1.483528,
+      "min": 1.483528,
+      "max": 1.483528,
+      "median": 1.483528,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 96": {
+      "mean": 1.835254,
+      "min": 1.835254,
+      "max": 1.835254,
+      "median": 1.835254,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 97": {
+      "mean": 1.772711,
+      "min": 1.772711,
+      "max": 1.772711,
+      "median": 1.772711,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 98": {
+      "mean": 2.102058,
+      "min": 2.102058,
+      "max": 2.102058,
+      "median": 2.102058,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 99": {
+      "mean": 2.099118,
+      "min": 2.099118,
+      "max": 2.099118,
+      "median": 2.099118,
+      "stdev": null,
+      "count": 1
+    },
+    "Overall": {
+      "mean": 880.178467,
+      "min": 880.178467,
+      "max": 880.178467,
+      "median": 880.178467,
+      "stdev": null,
+      "count": 1
+    },
+    "Stable Matching": {
+      "mean": 2.2e-05,
+      "min": 2.2e-05,
+      "max": 2.2e-05,
+      "median": 2.2e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Stable Matching Loop": {
+      "mean": 1.547967,
+      "min": 1.547967,
+      "max": 1.547967,
+      "median": 1.547967,
+      "stdev": null,
+      "count": 1
+    },
+    "Sum": {
+      "mean": 0.003637,
+      "min": 0.003637,
+      "max": 0.003637,
+      "median": 0.003637,
+      "stdev": null,
+      "count": 1
+    }
+  }
+}

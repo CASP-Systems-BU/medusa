@@ -1,0 +1,67 @@
+{
+  "system": "vector-comparison-bandwidth",
+  "security": "semihonest",
+  "note": "Total megabytes on the wire across both parties; independent of the network.",
+  "results": [
+    {
+      "category": "GC",
+      "m": 1000,
+      "bandwidth_mb": 376.767
+    },
+    {
+      "category": "GC",
+      "m": 2000,
+      "bandwidth_mb": 1032.05
+    },
+    {
+      "category": "GC",
+      "m": 3000,
+      "bandwidth_mb": 1936.57
+    },
+    {
+      "category": "GC",
+      "m": 4000,
+      "bandwidth_mb": 3014.23
+    },
+    {
+      "category": "SS",
+      "m": 1000,
+      "bandwidth_mb": 1095.48
+    },
+    {
+      "category": "SS",
+      "m": 2000,
+      "bandwidth_mb": 2319.97
+    },
+    {
+      "category": "SS",
+      "m": 3000,
+      "bandwidth_mb": 3663.01
+    },
+    {
+      "category": "SS",
+      "m": 4000,
+      "bandwidth_mb": 5027.22
+    },
+    {
+      "category": "ours",
+      "m": 1000,
+      "bandwidth_mb": 559.35
+    },
+    {
+      "category": "ours",
+      "m": 2000,
+      "bandwidth_mb": 2198.502
+    },
+    {
+      "category": "ours",
+      "m": 3000,
+      "bandwidth_mb": 4919.493
+    },
+    {
+      "category": "ours",
+      "m": 4000,
+      "bandwidth_mb": 6156.099
+    }
+  ]
+}

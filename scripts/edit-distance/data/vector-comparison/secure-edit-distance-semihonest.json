@@ -1,0 +1,126 @@
+{
+  "system": "secure-edit-distance",
+  "generated_at": "2026-08-24T22:56:02.028259+00:00",
+  "results": [
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 1000,
+      "n": 1000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.347671,
+        "median": 0.345388,
+        "min": 0.341788,
+        "max": 0.35438,
+        "stdev": 0.005765,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 2000,
+      "n": 2000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1.316319,
+        "median": 1.307572,
+        "min": 1.30038,
+        "max": 1.347408,
+        "stdev": 0.018871,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 3000,
+      "n": 3000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 3.926728,
+        "median": 3.859243,
+        "min": 3.828034,
+        "max": 4.086491,
+        "stdev": 0.114005,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 4000,
+      "n": 4000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 6.387211,
+        "median": 6.396654,
+        "min": 6.270706,
+        "max": 6.438552,
+        "stdev": 0.068744,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 1000,
+      "n": 1000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.896648,
+        "median": 0.489458,
+        "min": 0.48218,
+        "max": 2.523891,
+        "stdev": 0.909704,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 2000,
+      "n": 2000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1.623127,
+        "median": 1.624533,
+        "min": 1.601589,
+        "max": 1.640084,
+        "stdev": 0.014492,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 3000,
+      "n": 3000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 3.896447,
+        "median": 3.874042,
+        "min": 3.856513,
+        "max": 4.006088,
+        "stdev": 0.061987,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 4000,
+      "n": 4000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 6.57502,
+        "median": 6.517495,
+        "min": 6.384675,
+        "max": 6.877123,
+        "stdev": 0.185985,
+        "count": 5
+      }
+    }
+  ]
+}

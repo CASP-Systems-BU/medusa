@@ -1,0 +1,471 @@
+{
+  "generated_at": "2026-12-06T14:54:51.274481+00:00",
+  "kernel": "hydra",
+  "results": [
+    {
+      "security": "semihonest",
+      "network": null,
+      "id": "R4",
+      "name": "+ Yao sharing",
+      "args": null,
+      "threads": 1,
+      "extra": "",
+      "na": "Hydra is the secret-sharing primitive",
+      "comm_only": false
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "id": "R5",
+      "name": "+ system optimizations",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        0.552577,
+        0.515489,
+        0.548562
+      ],
+      "time_seconds": {
+        "mean": 0.538876,
+        "median": 0.548562,
+        "min": 0.515489,
+        "max": 0.552577,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "id": "R0",
+      "name": "Boolean baseline",
+      "args": "-A 1 -B 1 -R 1000 -C 32 -E 8 -W 32",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        1.887989,
+        2.210669,
+        1.995015
+      ],
+      "time_seconds": {
+        "mean": 2.0312243333333333,
+        "median": 1.995015,
+        "min": 1.887989,
+        "max": 2.210669,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "id": "R1",
+      "name": "+ O1",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        0.437919,
+        0.380939,
+        0.44241
+      ],
+      "time_seconds": {
+        "mean": 0.42042266666666667,
+        "median": 0.437919,
+        "min": 0.380939,
+        "max": 0.44241,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "id": "R2",
+      "name": "+ O2 (with batched B2A)",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 19",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        0.336805,
+        0.489109,
+        0.345055
+      ],
+      "time_seconds": {
+        "mean": 0.39032300000000003,
+        "median": 0.345055,
+        "min": 0.336805,
+        "max": 0.489109,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "id": "R3",
+      "name": "+ O3",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        0.358149,
+        0.39988,
+        0.345183
+      ],
+      "time_seconds": {
+        "mean": 0.36773733333333336,
+        "median": 0.358149,
+        "min": 0.345183,
+        "max": 0.39988,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "id": "R5",
+      "name": "+ system optimizations",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        12.744204,
+        12.421588,
+        12.387938
+      ],
+      "time_seconds": {
+        "mean": 12.51791,
+        "median": 12.421588,
+        "min": 12.387938,
+        "max": 12.744204,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "id": "R0",
+      "name": "Boolean baseline",
+      "args": "-A 1 -B 1 -R 1000 -C 32 -E 8 -W 32",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        101.835365,
+        101.82061,
+        101.792419
+      ],
+      "time_seconds": {
+        "mean": 101.81613133333333,
+        "median": 101.82061,
+        "min": 101.792419,
+        "max": 101.835365,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "id": "R1",
+      "name": "+ O1",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        13.573552,
+        13.592687,
+        13.593693
+      ],
+      "time_seconds": {
+        "mean": 13.586644,
+        "median": 13.592687,
+        "min": 13.573552,
+        "max": 13.593693,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "id": "R2",
+      "name": "+ O2 (with batched B2A)",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 19",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        11.957815,
+        11.934581,
+        11.933141
+      ],
+      "time_seconds": {
+        "mean": 11.941845666666667,
+        "median": 11.934581,
+        "min": 11.933141,
+        "max": 11.957815,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "id": "R3",
+      "name": "+ O3",
+      "args": "-A 2 -B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        10.252998,
+        10.231718,
+        10.301414
+      ],
+      "time_seconds": {
+        "mean": 10.262043333333333,
+        "median": 10.252998,
+        "min": 10.231718,
+        "max": 10.301414,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": null,
+      "id": "R2",
+      "name": "+ O2",
+      "args": null,
+      "threads": 1,
+      "extra": "",
+      "na": "inherent: the edaBit kernel's score bits are already arithmetic shares, so every update is local",
+      "comm_only": false
+    },
+    {
+      "security": "malicious",
+      "network": null,
+      "id": "R4",
+      "name": "+ Yao sharing",
+      "args": null,
+      "threads": 1,
+      "extra": "",
+      "na": "Hydra is the secret-sharing primitive",
+      "comm_only": false
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "id": "R5",
+      "name": "+ system optimizations",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        2.333659,
+        2.960713,
+        2.131961
+      ],
+      "time_seconds": {
+        "mean": 2.4754443333333334,
+        "median": 2.333659,
+        "min": 2.131961,
+        "max": 2.960713,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "id": "R0",
+      "name": "Boolean baseline (SPDZ2k bit shares)",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        14.868566,
+        14.480414,
+        14.718524
+      ],
+      "time_seconds": {
+        "mean": 14.689168,
+        "median": 14.718524,
+        "min": 14.480414,
+        "max": 14.868566,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "id": "R1",
+      "name": "+ O1",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        13.322429,
+        13.018748,
+        13.076912
+      ],
+      "time_seconds": {
+        "mean": 13.139363,
+        "median": 13.076912,
+        "min": 13.018748,
+        "max": 13.322429,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "id": "R3",
+      "name": "+ O3 (Hyyro carry only)",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        13.1394,
+        12.979592,
+        12.860933
+      ],
+      "time_seconds": {
+        "mean": 12.993308333333333,
+        "median": 12.979592,
+        "min": 12.860933,
+        "max": 13.1394,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "id": "R5",
+      "name": "+ system optimizations",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        21.306044,
+        21.391106,
+        21.351595
+      ],
+      "time_seconds": {
+        "mean": 21.349581666666666,
+        "median": 21.351595,
+        "min": 21.306044,
+        "max": 21.391106,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "id": "R0",
+      "name": "Boolean baseline (SPDZ2k bit shares)",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        93.474899,
+        93.754028,
+        93.514587
+      ],
+      "time_seconds": {
+        "mean": 93.58117133333333,
+        "median": 93.514587,
+        "min": 93.474899,
+        "max": 93.754028,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "id": "R1",
+      "name": "+ O1",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        38.627708,
+        38.637493,
+        38.659721
+      ],
+      "time_seconds": {
+        "mean": 38.64164066666667,
+        "median": 38.637493,
+        "min": 38.627708,
+        "max": 38.659721,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "id": "R3",
+      "name": "+ O3 (Hyyro carry only)",
+      "args": "-B 1 -R 1000 -C 32 -E 8 -W 32 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "na": null,
+      "comm_only": false,
+      "returncode": 0,
+      "samples": [
+        36.7976,
+        36.792747,
+        36.807076
+      ],
+      "time_seconds": {
+        "mean": 36.799141,
+        "median": 36.7976,
+        "min": 36.792747,
+        "max": 36.807076,
+        "count": 3
+      }
+    }
+  ]
+}

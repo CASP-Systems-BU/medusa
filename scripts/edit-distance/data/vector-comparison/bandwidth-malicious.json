@@ -1,0 +1,47 @@
+{
+  "system": "vector-comparison-bandwidth",
+  "security": "malicious",
+  "note": "Total megabytes on the wire across both parties; independent of the network.",
+  "results": [
+    {
+      "category": "GC",
+      "m": 1000,
+      "bandwidth_mb": 13145.6
+    },
+    {
+      "category": "GC",
+      "m": 2000,
+      "bandwidth_mb": 36039.6
+    },
+    {
+      "category": "GC",
+      "m": 3000,
+      "bandwidth_mb": 67657.1
+    },
+    {
+      "category": "GC",
+      "m": 4000,
+      "bandwidth_mb": 105334.0
+    },
+    {
+      "category": "ours",
+      "m": 1000,
+      "bandwidth_mb": 4053.493
+    },
+    {
+      "category": "ours",
+      "m": 2000,
+      "bandwidth_mb": 15936.402
+    },
+    {
+      "category": "ours",
+      "m": 3000,
+      "bandwidth_mb": 35663.593
+    },
+    {
+      "category": "ours",
+      "m": 4000,
+      "bandwidth_mb": 44626.646
+    }
+  ]
+}

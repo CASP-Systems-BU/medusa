@@ -1,0 +1,33 @@
+{
+  "title": "Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes (artifact)",
+  "upload_type": "software",
+  "description": "<p>Artifact for the USENIX Security 2027 paper <em>Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes</em>. It contains the implementation of the Medusa-Viper and Medusa-Hydra private edit distance protocols, the cost model that selects between them, and the private data imputation and schema matching protocols, built on the CryptDough MPC framework. It also includes the scripts, measurement data, and plotting code for every figure and table in the paper, and the full security proofs (proofs.pdf).</p>",
+  "creators": [
+    {
+      "name": "Godel, Adam",
+      "affiliation": "Boston University"
+    },
+    {
+      "name": "Kalavri, Vasiliki",
+      "affiliation": "Boston University"
+    },
+    {
+      "name": "Varia, Mayank",
+      "affiliation": "Boston University"
+    },
+    {
+      "name": "Liagouris, John",
+      "affiliation": "Boston University"
+    }
+  ],
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "secure multiparty computation",
+    "edit distance",
+    "garbled circuits",
+    "data cleaning",
+    "USENIX Security 2027 artifact"
+  ],
+  "related_identifiers": [],
+  "access_right": "open"
+}

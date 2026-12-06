@@ -1,0 +1,320 @@
+{
+  "generated_at": "2026-11-07T19:40:39.882586+00:00",
+  "size": 100,
+  "results": [
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "row": "R0 Boolean-shared Myers (baseline)",
+      "exp_args": "-A 1 -B 0 -M 100 -N 100",
+      "threads": 1,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        0.73048,
+        0.773892,
+        0.742625,
+        0.773456,
+        0.754832
+      ],
+      "time_seconds": {
+        "mean": 0.755057,
+        "median": 0.754832,
+        "min": 0.73048,
+        "max": 0.773892,
+        "count": 5
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "row": "R5 + system optimizations",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31 -G -16 -S 16",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        0.006781,
+        0.006934,
+        0.007369,
+        0.007099,
+        0.006945
+      ],
+      "time_seconds": {
+        "mean": 0.0070256,
+        "median": 0.006945,
+        "min": 0.006781,
+        "max": 0.007369,
+        "count": 5
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "row": "R1 Yao-shared Myers",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "row": "R2 + O1",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "row": "R3 + O2",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 3",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "row": "R4 + O3",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "row": "R0 Boolean-shared Myers (baseline)",
+      "exp_args": "-A 1 -B 0 -M 100 -N 100",
+      "threads": 1,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        80.312492,
+        80.392494,
+        80.349304,
+        80.265083,
+        80.395287
+      ],
+      "time_seconds": {
+        "mean": 80.342932,
+        "median": 80.349304,
+        "min": 80.265083,
+        "max": 80.395287,
+        "count": 5
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "row": "R5 + system optimizations",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31 -G -16 -S 16",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        0.029462,
+        0.029603,
+        0.029089,
+        0.029233,
+        0.039679
+      ],
+      "time_seconds": {
+        "mean": 0.0314132,
+        "median": 0.029462,
+        "min": 0.029089,
+        "max": 0.039679,
+        "count": 5
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "row": "R1 Yao-shared Myers",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "row": "R2 + O1",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "row": "R3 + O2",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 3",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "row": "R4 + O3",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "row": "R5 + system optimizations",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31 -G -16 -S 16",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        0.727415,
+        0.723899,
+        0.735221,
+        0.727281,
+        0.734408
+      ],
+      "time_seconds": {
+        "mean": 0.7296448,
+        "median": 0.727415,
+        "min": 0.723899,
+        "max": 0.735221,
+        "count": 5
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "row": "R1 Yao-shared Myers",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "row": "R2 + O1",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "row": "R3 + O2",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 3",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "row": "R4 + O3",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "row": "R5 + system optimizations",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31 -G -16 -S 16",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        1.731033,
+        1.700622,
+        1.67793,
+        1.667544,
+        1.715015
+      ],
+      "time_seconds": {
+        "mean": 1.6984288,
+        "median": 1.700622,
+        "min": 1.667544,
+        "max": 1.731033,
+        "count": 5
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "row": "R1 Yao-shared Myers",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "row": "R2 + O1",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "row": "R3 + O2",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 3",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "row": "R4 + O3",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    }
+  ]
+}

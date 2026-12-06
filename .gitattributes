@@ -1,0 +1,7 @@
+# Paths marked export-ignore stay in this (private) repository but are left out
+# of the public release, which is produced with `git archive` by
+# scripts/release/make_snapshot.sh.
+
+# Editor and OS cruft.
+.claude/**                                 export-ignore
+.DS_Store                                  export-ignore

@@ -1,0 +1,115 @@
+{
+  "size": 100,
+  "results": [
+    {
+      "security": "semihonest",
+      "row": "R0 Boolean-shared Myers (baseline)",
+      "exp_args": "-A 1 -B 0 -M 100 -N 100",
+      "threads": 1,
+      "extra": "",
+      "rounds": 26003,
+      "rounds_max": 26003,
+      "mb": 5.0389
+    },
+    {
+      "security": "semihonest",
+      "row": "R5 + system optimizations",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31 -G -16 -S 16",
+      "threads": 16,
+      "extra": "",
+      "rounds": 495,
+      "rounds_max": 53,
+      "mb": 4.4384
+    },
+    {
+      "security": "semihonest",
+      "row": "R1 Yao-shared Myers",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "rounds": 36,
+      "rounds_max": 36,
+      "mb": 4.0493
+    },
+    {
+      "security": "semihonest",
+      "row": "R2 + O1",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "rounds": 36,
+      "rounds_max": 36,
+      "mb": 4.0493
+    },
+    {
+      "security": "semihonest",
+      "row": "R3 + O2",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 3",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "rounds": 36,
+      "rounds_max": 36,
+      "mb": 4.0752
+    },
+    {
+      "security": "semihonest",
+      "row": "R4 + O3",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "rounds": 38,
+      "rounds_max": 38,
+      "mb": 4.4337
+    },
+    {
+      "security": "malicious",
+      "row": "R5 + system optimizations",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31 -G -16 -S 16",
+      "threads": 16,
+      "extra": "",
+      "rounds": 1307,
+      "rounds_max": 294,
+      "mb": 32.7514
+    },
+    {
+      "security": "malicious",
+      "row": "R1 Yao-shared Myers",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "rounds": 208,
+      "rounds_max": 208,
+      "mb": 29.921
+    },
+    {
+      "security": "malicious",
+      "row": "R2 + O1",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 1",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "rounds": 209,
+      "rounds_max": 209,
+      "mb": 30.1235
+    },
+    {
+      "security": "malicious",
+      "row": "R3 + O2",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 3",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "rounds": 209,
+      "rounds_max": 209,
+      "mb": 30.2207
+    },
+    {
+      "security": "malicious",
+      "row": "R4 + O3",
+      "exp_args": "-A 2 -B 0 -M 100 -N 100 -Q 31",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "rounds": 219,
+      "rounds_max": 219,
+      "mb": 32.4823
+    }
+  ]
+}

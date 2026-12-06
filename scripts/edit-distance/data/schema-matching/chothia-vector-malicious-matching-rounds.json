@@ -1,0 +1,16 @@
+{
+  "rounds": {
+    "avg": 3535,
+    "min": 3535,
+    "max": 3535,
+    "num_runs": 1
+  },
+  "rounds_total": {
+    "avg": 9153,
+    "min": 9153,
+    "max": 9153,
+    "num_runs": 1
+  },
+  "threads": 16,
+  "phase": "stable matching only (excludes the distance kernel), measured as a delta across the phase"
+}

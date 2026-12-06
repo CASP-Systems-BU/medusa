@@ -1,0 +1,5987 @@
+{
+  "generated_at": "2026-12-06T03:13:11.609348+00:00",
+  "fit_generated_at": "2026-12-06T03:13:05.598545+00:00",
+  "composition": "additive",
+  "compute_basis": "bytes",
+  "tie_band": 1.2,
+  "networks": {
+    "lan": {
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0
+    },
+    "wan": {
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0
+    }
+  },
+  "rows": [
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ],
+  "cols": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "summary": {
+    "overall": {
+      "n_cells": 140,
+      "n_scored": 140,
+      "n_ties": 5,
+      "n_unmeasured": 0,
+      "n_correct": 125,
+      "decision_accuracy": 0.8928571428571429,
+      "n_decisive": 135,
+      "n_correct_excluding_ties": 122,
+      "decision_accuracy_excluding_ties": 0.9037037037037037
+    },
+    "panels": {
+      "semihonest/lan": {
+        "n_cells": 35,
+        "n_scored": 35,
+        "n_ties": 1,
+        "n_unmeasured": 0,
+        "n_correct": 31,
+        "decision_accuracy": 0.8857142857142857,
+        "n_decisive": 34,
+        "n_correct_excluding_ties": 31,
+        "decision_accuracy_excluding_ties": 0.9117647058823529
+      },
+      "semihonest/wan": {
+        "n_cells": 35,
+        "n_scored": 35,
+        "n_ties": 1,
+        "n_unmeasured": 0,
+        "n_correct": 33,
+        "decision_accuracy": 0.9428571428571428,
+        "n_decisive": 34,
+        "n_correct_excluding_ties": 32,
+        "decision_accuracy_excluding_ties": 0.9411764705882353
+      },
+      "malicious/lan": {
+        "n_cells": 35,
+        "n_scored": 35,
+        "n_ties": 2,
+        "n_unmeasured": 0,
+        "n_correct": 32,
+        "decision_accuracy": 0.9142857142857143,
+        "n_decisive": 33,
+        "n_correct_excluding_ties": 30,
+        "decision_accuracy_excluding_ties": 0.9090909090909091
+      },
+      "malicious/wan": {
+        "n_cells": 35,
+        "n_scored": 35,
+        "n_ties": 1,
+        "n_unmeasured": 0,
+        "n_correct": 29,
+        "decision_accuracy": 0.8285714285714286,
+        "n_decisive": 34,
+        "n_correct_excluding_ties": 29,
+        "decision_accuracy_excluding_ties": 0.8529411764705882
+      }
+    },
+    "selection_error": {
+      "worst": 8.497471036207127,
+      "worst_cell": {
+        "security": "semihonest",
+        "network": "lan",
+        "rows": 10000,
+        "cols": 32
+      },
+      "p90": 1.0286047624308159,
+      "median_mispredicted": 1.5630025906570202,
+      "n_mispredicted_within_2x": 10,
+      "n_mispredicted_under_1s": 7
+    }
+  },
+  "results": [
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.09962681368107434,
+          "latency_s": 0.048432636791304995,
+          "bandwidth_s": 1.617667243573517e-06,
+          "compute_s": 2.4176889769354475e-05,
+          "depth": 119.40076726088859,
+          "bytes_mb": 0.0025276050680836204
+        },
+        "sysed_v": {
+          "seconds": 0.002569180861629944,
+          "latency_s": 0.000808489643540974,
+          "bandwidth_s": 5.369121808897013e-05,
+          "compute_s": 5.328779194067921e-05,
+          "depth": 0.1614964069994478,
+          "bytes_mb": 0.062722800464213
+        }
+      },
+      "predicted_ratio": 38.77765678896928,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.001707,
+        "sysed_t": 0.080136
+      },
+      "measured_ratio": 46.94551845342706,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.11153995517402299,
+          "latency_s": 0.06033835716775113,
+          "bandwidth_s": 2.1142115547477634e-06,
+          "compute_s": 3.15980062718685e-05,
+          "depth": 148.75188753680285,
+          "bytes_mb": 0.00330345555429338
+        },
+        "sysed_v": {
+          "seconds": 0.002733974590474768,
+          "latency_s": 0.0009428962392685056,
+          "bandwidth_s": 8.407835120626278e-05,
+          "compute_s": 8.344660160941833e-05,
+          "depth": 0.1883442243591808,
+          "bytes_mb": 0.09822145657659817
+        }
+      },
+      "predicted_ratio": 40.797729270283206,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.002409,
+        "sysed_t": 0.098482
+      },
+      "measured_ratio": 40.88086342880863,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.13537111076701755,
+          "latency_s": 0.08414980118765115,
+          "bandwidth_s": 3.4331060204340426e-06,
+          "compute_s": 5.1309579366387744e-05,
+          "depth": 207.45413614277132,
+          "bytes_mb": 0.005364228156928191
+        },
+        "sysed_v": {
+          "seconds": 0.003063562048164417,
+          "latency_s": 0.001211709430723569,
+          "bandwidth_s": 0.00014485261744084807,
+          "compute_s": 0.0001437642209468966,
+          "depth": 0.2420398590786468,
+          "bytes_mb": 0.16921876880136855
+        }
+      },
+      "predicted_ratio": 44.18748784544036,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.003952,
+        "sysed_t": 0.095639
+      },
+      "measured_ratio": 24.20015182186235,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.18305291238139562,
+          "latency_s": 0.13177270229548224,
+          "bandwidth_s": 7.3741183251577494e-06,
+          "compute_s": 0.00011021008591339102,
+          "depth": 324.85866557126786,
+          "bytes_mb": 0.011522059883058983
+        },
+        "sysed_v": {
+          "seconds": 0.0037227369635437152,
+          "latency_s": 0.0017493358136336963,
+          "bandwidth_s": 0.0002664011499100187,
+          "compute_s": 0.0002643994596218531,
+          "depth": 0.34943112851757885,
+          "bytes_mb": 0.3112133932509093
+        }
+      },
+      "predicted_ratio": 49.17159449459075,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.003612,
+        "sysed_t": 0.124816
+      },
+      "measured_ratio": 34.555924695459574,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.27849447732370775,
+          "latency_s": 0.22701855678326846,
+          "bandwidth_s": 2.0469036428009755e-05,
+          "compute_s": 0.00030592054043925677,
+          "depth": 559.6678532944994,
+          "bytes_mb": 0.03198286941876524
+        },
+        "sysed_v": {
+          "seconds": 0.005041086794302311,
+          "latency_s": 0.0028245885794539504,
+          "bandwidth_s": 0.00050949821484836,
+          "compute_s": 0.0005056699369717663,
+          "depth": 0.5642136673954429,
+          "bytes_mb": 0.5952026421499909
+        }
+      },
+      "predicted_ratio": 55.24492806560605,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.002931,
+        "sysed_t": 0.219648
+      },
+      "measured_ratio": 74.9396110542477,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.46968945406255563,
+          "latency_s": 0.4175104748473372,
+          "bandwidth_s": 6.751044660733214e-05,
+          "compute_s": 0.001008979215218425,
+          "depth": 1029.2867442059162,
+          "bytes_mb": 0.10548507282395647
+        },
+        "sysed_v": {
+          "seconds": 0.007677786455819501,
+          "latency_s": 0.0049750941110944585,
+          "bandwidth_s": 0.0009956923447250424,
+          "compute_s": 0.0009882108916715922,
+          "depth": 0.993778745151171,
+          "bytes_mb": 1.1631811399481538
+        }
+      },
+      "predicted_ratio": 61.17511300493999,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.003471,
+        "sysed_t": 0.471638
+      },
+      "measured_ratio": 135.8795736099107,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.8569725080925177,
+          "latency_s": 0.7984975917237747,
+          "bandwidth_s": 0.0004887694008407223,
+          "compute_s": 0.007304916368743013,
+          "depth": 1968.5326140431582,
+          "bytes_mb": 0.7637021888136286
+        },
+        "sysed_v": {
+          "seconds": 0.014921851306635463,
+          "latency_s": 0.009301994182650326,
+          "bandwidth_s": 0.003912857123985137,
+          "compute_s": 0.003883456619870549,
+          "depth": 1.8580802493008806,
+          "bytes_mb": 4.571052126737132
+        }
+      },
+      "predicted_ratio": 57.43070953343693,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.007122,
+        "sysed_t": 1.105813
+      },
+      "measured_ratio": 155.267200224656,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.09967903072004614,
+          "latency_s": 0.04843267180202263,
+          "bandwidth_s": 5.10914851412837e-06,
+          "compute_s": 7.635891802350706e-05,
+          "depth": 119.40085357265737,
+          "bytes_mb": 0.007983044553325578
+        },
+        "sysed_v": {
+          "seconds": 0.002846305701474229,
+          "latency_s": 0.000812130285329625,
+          "bandwidth_s": 0.000327175416144604,
+          "compute_s": 0.00032471707895933134,
+          "depth": 0.1622236279017022,
+          "bytes_mb": 0.38221070547567965
+        }
+      },
+      "predicted_ratio": 35.02049364143068,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.008655,
+        "sysed_t": 0.053961
+      },
+      "measured_ratio": 6.234662045060659,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.11165900707325832,
+          "latency_s": 0.06033843699020968,
+          "bandwidth_s": 1.007459162587083e-05,
+          "compute_s": 0.00015057008304864727,
+          "depth": 148.75208432276017,
+          "bytes_mb": 0.015741549415423172
+        },
+        "sysed_v": {
+          "seconds": 0.0032882242701633385,
+          "latency_s": 0.000950177522845808,
+          "bandwidth_s": 0.0006310467473175306,
+          "compute_s": 0.0006263051756467227,
+          "depth": 0.1897986661636896,
+          "bytes_mb": 0.7371972665995316
+        }
+      },
+      "predicted_ratio": 33.95723585110324,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.008487,
+        "sysed_t": 0.085609
+      },
+      "measured_ratio": 10.08707434900436,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.13566768585065514,
+          "latency_s": 0.0841500000366613,
+          "bandwidth_s": 2.3263536282733625e-05,
+          "compute_s": 0.0003476858139938397,
+          "depth": 207.45462636436474,
+          "bytes_mb": 0.03634927544177129
+        },
+        "sysed_v": {
+          "seconds": 0.004172061407541557,
+          "latency_s": 0.0012262719978781737,
+          "bandwidth_s": 0.0012387894096633834,
+          "compute_s": 0.0012294813690215051,
+          "depth": 0.24494874268766437,
+          "bytes_mb": 1.4471703888472351
+        }
+      },
+      "predicted_ratio": 32.51814213602362,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.007591,
+        "sysed_t": 0.10724
+      },
+      "measured_ratio": 14.127255961006457,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.18387994768933866,
+          "latency_s": 0.13177325680987478,
+          "bandwidth_s": 6.26736593299707e-05,
+          "compute_s": 0.0009366908794638726,
+          "depth": 324.86003261317006,
+          "bytes_mb": 0.09792759270307921
+        },
+        "sysed_v": {
+          "seconds": 0.005939735682297995,
+          "latency_s": 0.001778460947942905,
+          "bandwidth_s": 0.0024542747343550895,
+          "compute_s": 0.0024358337557710704,
+          "depth": 0.35524889573561397,
+          "bytes_mb": 2.8671166333426426
+        }
+      },
+      "predicted_ratio": 30.95759769872424,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.006669,
+        "sysed_t": 0.172314
+      },
+      "measured_ratio": 25.838056680161944,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.281084088502265,
+          "latency_s": 0.22702029307754248,
+          "bandwidth_s": 0.00019362284035849079,
+          "compute_s": 0.0028937954247225304,
+          "depth": 559.6721337731651,
+          "bytes_mb": 0.30253568806014186
+        },
+        "sysed_v": {
+          "seconds": 0.009475084231810869,
+          "latency_s": 0.002882838848072368,
+          "bandwidth_s": 0.004885245383738502,
+          "compute_s": 0.004848538529270201,
+          "depth": 0.5758492018315131,
+          "bytes_mb": 5.707009122333457
+        }
+      },
+      "predicted_ratio": 29.665603136125842,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.007212,
+        "sysed_t": 0.280924
+      },
+      "measured_ratio": 38.95230171935663,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.4786108386703553,
+          "latency_s": 0.4175164564978411,
+          "bandwidth_s": 0.0006640369421517147,
+          "compute_s": 0.009924382172514214,
+          "depth": 1029.3014907426932,
+          "bytes_mb": 1.0375577221120542
+        },
+        "sysed_v": {
+          "seconds": 0.01654578133083662,
+          "latency_s": 0.005091594648331294,
+          "bandwidth_s": 0.009747186682505326,
+          "compute_s": 0.009673948076268462,
+          "depth": 1.0170498140233115,
+          "bytes_mb": 11.386794100315088
+        }
+      },
+      "predicted_ratio": 28.926457391187753,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.010234,
+        "sysed_t": 0.540656
+      },
+      "measured_ratio": 52.82939222200508,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.9225953445291963,
+          "latency_s": 0.7985415908214362,
+          "bandwidth_s": 0.004876626484485617,
+          "compute_s": 0.07288375370776011,
+          "depth": 1968.641084825829,
+          "bytes_mb": 7.6197288820087765
+        },
+        "sysed_v": {
+          "seconds": 0.05039383080670394,
+          "latency_s": 0.009767996331597669,
+          "bandwidth_s": 0.03891883447510627,
+          "compute_s": 0.03862640535825802,
+          "depth": 1.9511645247894427,
+          "bytes_mb": 45.465503968204864
+        }
+      },
+      "predicted_ratio": 18.30770413283331,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.036013,
+        "sysed_t": 1.148988
+      },
+      "measured_ratio": 31.90481215116763,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.10020120110976408,
+          "latency_s": 0.04843302190919905,
+          "bandwidth_s": 4.002396121967689e-05,
+          "compute_s": 0.0005981792005650328,
+          "depth": 119.4017166903453,
+          "bytes_mb": 0.06253743940574515
+        },
+        "sysed_v": {
+          "seconds": 0.005617554099917079,
+          "latency_s": 0.0008485367032161363,
+          "bandwidth_s": 0.003062017396700943,
+          "compute_s": 0.0030390099491458536,
+          "depth": 0.1694958369242461,
+          "bytes_mb": 3.5770897555903467
+        }
+      },
+      "predicted_ratio": 17.83715818798134,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.034927,
+        "sysed_t": 0.05117
+      },
+      "measured_ratio": 1.4650556875769463,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.11284952606561158,
+          "latency_s": 0.060339235214795145,
+          "bandwidth_s": 8.967839233710149e-05,
+          "compute_s": 0.0013402908508164347,
+          "depth": 148.75405218233308,
+          "bytes_mb": 0.1401224880267211
+        },
+        "sysed_v": {
+          "seconds": 0.008830721067049038,
+          "latency_s": 0.0010229903586188303,
+          "bandwidth_s": 0.006100730708430208,
+          "compute_s": 0.006054890916019766,
+          "depth": 0.20434308420877742,
+          "bytes_mb": 7.126955366828866
+        }
+      },
+      "predicted_ratio": 12.779197214902236,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.022583,
+        "sysed_t": 0.111232
+      },
+      "measured_ratio": 4.925474914758889,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.1386334366870312,
+          "latency_s": 0.08415198852676285,
+          "bandwidth_s": 0.00022156783890572938,
+          "compute_s": 0.0033114481602683583,
+          "depth": 207.45952858029898,
+          "bytes_mb": 0.34619974829020217
+        },
+        "sysed_v": {
+          "seconds": 0.015257055001312959,
+          "latency_s": 0.0013718976694242185,
+          "bandwidth_s": 0.01217815733188874,
+          "compute_s": 0.012086652849767595,
+          "depth": 0.2740375787778401,
+          "bytes_mb": 14.226686589305904
+        }
+      },
+      "predicted_ratio": 9.086513529321419,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.022715,
+        "sysed_t": 0.22125
+      },
+      "measured_ratio": 9.740259740259742,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.19215030076876888,
+          "latency_s": 0.1317788019538002,
+          "bandwidth_s": 0.0006156690693781001,
+          "compute_s": 0.009201498814968687,
+          "depth": 324.8737030321919,
+          "bytes_mb": 0.9619829209032813
+        },
+        "sysed_v": {
+          "seconds": 0.028109722869840797,
+          "latency_s": 0.0020697122910349947,
+          "bandwidth_s": 0.0243330105788058,
+          "compute_s": 0.024150176717263248,
+          "depth": 0.4134265679159653,
+          "bytes_mb": 28.42614903425998
+        }
+      },
+      "predicted_ratio": 6.835723769263085,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.028786,
+        "sysed_t": 0.255057
+      },
+      "measured_ratio": 8.860452997985131,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.30698020028783807,
+          "latency_s": 0.2270376560202828,
+          "bandwidth_s": 0.0019251608796633007,
+          "compute_s": 0.028772544267555263,
+          "depth": 559.7149385598224,
+          "bytes_mb": 3.0080638744739074
+        },
+        "sysed_v": {
+          "seconds": 0.05381505860689647,
+          "latency_s": 0.0034653415342565472,
+          "bandwidth_s": 0.048642717072639924,
+          "compute_s": 0.048277224452254554,
+          "depth": 0.6922045461922158,
+          "bytes_mb": 56.82507392416813
+        }
+      },
+      "predicted_ratio": 5.704355030628883,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.04938,
+        "sysed_t": 0.308521
+      },
+      "measured_ratio": 6.247893884163629,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.5678246847483515,
+          "latency_s": 0.4175762730028793,
+          "bandwidth_s": 0.006629301897595539,
+          "compute_s": 0.09907841174547209,
+          "depth": 1029.4489561104617,
+          "bytes_mb": 10.35828421499303
+        },
+        "sysed_v": {
+          "seconds": 0.10522573008100783,
+          "latency_s": 0.006256600020699652,
+          "bandwidth_s": 0.09726213006030818,
+          "compute_s": 0.09653131992223718,
+          "depth": 1.249760502744717,
+          "bytes_mb": 113.62292370398444
+        }
+      },
+      "predicted_ratio": 5.3962532197325945,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.097368,
+        "sysed_t": 0.703974
+      },
+      "measured_ratio": 7.230034508257333,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.5788237088959816,
+          "latency_s": 0.7989815817980507,
+          "bandwidth_s": 0.04875519732093456,
+          "compute_s": 0.7286721270979309,
+          "depth": 1969.7257926525372,
+          "bytes_mb": 76.17999581396025
+        },
+        "sysed_v": {
+          "seconds": 0.4051136258073888,
+          "latency_s": 0.014428017821071101,
+          "bandwidth_s": 0.38897860798631767,
+          "compute_s": 0.3860558927421328,
+          "depth": 2.882007279675064,
+          "bytes_mb": 454.41002238288223
+        }
+      },
+      "predicted_ratio": 3.8972367462323594,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.316738,
+        "sysed_t": 1.918493
+      },
+      "measured_ratio": 6.057034520644823,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.10542290500694347,
+          "latency_s": 0.04843652298096318,
+          "bandwidth_s": 0.0003891720882751621,
+          "compute_s": 0.00581638202598029,
+          "depth": 119.41034786722453,
+          "bytes_mb": 0.6080813879299408
+        },
+        "sysed_v": {
+          "seconds": 0.03333003808434558,
+          "latency_s": 0.0012126008820812482,
+          "bandwidth_s": 0.030410437202264332,
+          "compute_s": 0.030181938651011073,
+          "depth": 0.2422179271496853,
+          "bytes_mb": 35.52588025673702
+        }
+      },
+      "predicted_ratio": 3.162999836368576,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.064608,
+        "sysed_t": 0.171773
+      },
+      "measured_ratio": 2.658695517582962,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.1247547159891442,
+          "latency_s": 0.0603472174606499,
+          "bandwidth_s": 0.0008857163994494082,
+          "compute_s": 0.01323749852849431,
+          "depth": 148.77373077806243,
+          "bytes_mb": 1.3839318741397002
+        },
+        "sysed_v": {
+          "seconds": 0.06425568903590605,
+          "latency_s": 0.0017511187163490542,
+          "bandwidth_s": 0.060797570319556994,
+          "compute_s": 0.06034074831975022,
+          "depth": 0.3497872646596558,
+          "bytes_mb": 71.02453636912222
+        }
+      },
+      "predicted_ratio": 1.9415357279793752,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.064923,
+        "sysed_t": 0.413737
+      },
+      "measured_ratio": 6.372733853950065,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.16829094505079178,
+          "latency_s": 0.08417187342777824,
+          "bandwidth_s": 0.002204610865135687,
+          "compute_s": 0.03294907162301355,
+          "depth": 207.50855073964112,
+          "bytes_mb": 3.444704476774511
+        },
+        "sysed_v": {
+          "seconds": 0.12610699093902697,
+          "latency_s": 0.0028281543848846656,
+          "bandwidth_s": 0.1215718365541423,
+          "compute_s": 0.12065836765722848,
+          "depth": 0.5649259396795967,
+          "bytes_mb": 142.0218485938926
+        }
+      },
+      "predicted_ratio": 1.3345092432834342,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.096444,
+        "sysed_t": 0.152017
+      },
+      "measured_ratio": 1.57622039732902,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.27485383156307136,
+          "latency_s": 0.13183425339305455,
+          "bandwidth_s": 0.006145623169859393,
+          "compute_s": 0.09184957817001682,
+          "depth": 325.0104072224101,
+          "bytes_mb": 9.602536202905302
+        },
+        "sysed_v": {
+          "seconds": 0.2498095947452688,
+          "latency_s": 0.004982225721955889,
+          "bandwidth_s": 0.2431203690233129,
+          "compute_s": 0.241293606332185,
+          "depth": 0.9952032897194787,
+          "bytes_mb": 284.01647304343334
+        }
+      },
+      "predicted_ratio": 1.1002533022934535,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.163958,
+        "sysed_t": 0.251253
+      },
+      "measured_ratio": 1.5324229375815759,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.5659413181435683,
+          "latency_s": 0.22721128544768565,
+          "bandwidth_s": 0.019240541272711402,
+          "compute_s": 0.2875600326958826,
+          "depth": 560.1429864263943,
+          "bytes_mb": 30.063345738611563
+        },
+        "sysed_v": {
+          "seconds": 0.49721480235775256,
+          "latency_s": 0.009290368396098337,
+          "bandwidth_s": 0.48621743396165423,
+          "compute_s": 0.48256408368209813,
+          "depth": 1.8557579897992427,
+          "bytes_mb": 568.0057219425149
+        }
+      },
+      "predicted_ratio": 1.1382229882536081,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.285924,
+        "sysed_t": 0.360043
+      },
+      "measured_ratio": 1.2592262279486857,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.4599631455283126,
+          "latency_s": 0.4181744380532618,
+          "bandwidth_s": 0.06628195145203379,
+          "compute_s": 0.9906187074750509,
+          "depth": 1030.9236097881476,
+          "bytes_mb": 103.5655491438028
+        },
+        "sysed_v": {
+          "seconds": 0.9920252175827199,
+          "latency_s": 0.01790665374438323,
+          "bandwidth_s": 0.9724115638383366,
+          "compute_s": 0.9651050383819242,
+          "depth": 3.57686738995877,
+          "bytes_mb": 1135.9842197406779
+        }
+      },
+      "predicted_ratio": 1.4716996298600382,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.563687,
+        "sysed_t": 0.501032
+      },
+      "measured_ratio": 0.8888478889880377,
+      "measured_faster": "sysed_t",
+      "tie": true,
+      "correct": false,
+      "selection_error": 1.1250518928930688
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 8.141107352563836,
+          "latency_s": 0.8033814915641956,
+          "bandwidth_s": 0.4875409056854239,
+          "compute_s": 7.2865558609996395,
+          "depth": 1980.572870919618,
+          "bytes_mb": 761.7826651334749
+        },
+        "sysed_v": {
+          "seconds": 3.9523115758142375,
+          "latency_s": 0.06102823271580541,
+          "bandwidth_s": 3.889576343098432,
+          "compute_s": 3.8603507665808814,
+          "depth": 12.190434828531277,
+          "bytes_mb": 4543.855206529656
+        }
+      },
+      "predicted_ratio": 2.0598344023235673,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 2.4398,
+        "sysed_t": 1.628512
+      },
+      "measured_ratio": 0.667477662103451,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.4981774773535597
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.15763994397873743,
+          "latency_s": 0.048471533698604574,
+          "bandwidth_s": 0.0038806533588300147,
+          "compute_s": 0.05799841028013287,
+          "depth": 119.49665963601691,
+          "bytes_mb": 6.063520873171898
+        },
+        "sysed_v": {
+          "seconds": 0.3104548779286305,
+          "latency_s": 0.004853242670732365,
+          "bandwidth_s": 0.30389463525789817,
+          "compute_s": 0.30161122566966325,
+          "depth": 0.9694388294040769,
+          "bytes_mb": 355.01378526820366
+        }
+      },
+      "predicted_ratio": 0.5077708716658553,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.26053,
+        "sysed_t": 0.130847
+      },
+      "measured_ratio": 0.502233907803324,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.24380661522447045,
+          "latency_s": 0.0604270399191974,
+          "bandwidth_s": 0.008846096470572475,
+          "compute_s": 0.13220957530527305,
+          "depth": 148.97051673535586,
+          "bytes_mb": 13.822025735269492
+        },
+        "sysed_v": {
+          "seconds": 0.618505368724476,
+          "latency_s": 0.00903240229365129,
+          "bandwidth_s": 0.6077659664308247,
+          "compute_s": 0.6031993223570545,
+          "depth": 1.804229069168439,
+          "bytes_mb": 710.0003463920556
+        }
+      },
+      "predicted_ratio": 0.39418674041142937,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.399779,
+        "sysed_t": 0.236916
+      },
+      "measured_ratio": 0.5926174211251717,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.4648660286883976,
+          "latency_s": 0.08437072243793212,
+          "bandwidth_s": 0.022035041127435265,
+          "compute_s": 0.32932530625046547,
+          "depth": 207.9987723330627,
+          "bytes_mb": 34.4297517616176
+        },
+        "sysed_v": {
+          "seconds": 1.2346063503161666,
+          "latency_s": 0.017390721539489135,
+          "bandwidth_s": 1.2155086287766776,
+          "compute_s": 1.206375515731837,
+          "depth": 3.473809548697163,
+          "bytes_mb": 1419.9734686397592
+        }
+      },
+      "predicted_ratio": 0.3765297566866973,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.687559,
+        "sysed_t": 0.183781
+      },
+      "measured_ratio": 0.2672948794212569,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.1018891395060961,
+          "latency_s": 0.13238876778559783,
+          "bandwidth_s": 0.061445164174672336,
+          "compute_s": 0.9183303717204984,
+          "depth": 326.37744912459203,
+          "bytes_mb": 96.00806902292553
+        },
+        "sysed_v": {
+          "seconds": 2.466808313499549,
+          "latency_s": 0.03410736003116483,
+          "bandwidth_s": 2.4309939534683838,
+          "compute_s": 2.4127279024814023,
+          "depth": 6.812970507754612,
+          "bytes_mb": 2839.9197131351666
+        }
+      },
+      "predicted_ratio": 0.44668616263210825,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 1.29993,
+        "sysed_t": 0.250814
+      },
+      "measured_ratio": 0.19294423545883238,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 3.1555524967008703,
+          "latency_s": 0.2289475797217143,
+          "bandwidth_s": 0.19239434520319243,
+          "compute_s": 2.875434916979156,
+          "depth": 564.4234650921135,
+          "bytes_mb": 300.61616437998816
+        },
+        "sysed_v": {
+          "seconds": 4.931212239866311,
+          "latency_s": 0.06754063701451622,
+          "bandwidth_s": 4.8619646028517955,
+          "compute_s": 4.825432675980533,
+          "depth": 13.491292425869508,
+          "bytes_mb": 5679.8122021259815
+        }
+      },
+      "predicted_ratio": 0.6399141515730865,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 2.780775,
+        "sysed_t": 0.390461
+      },
+      "measured_ratio": 0.14041445280542295,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 10.381347753327928,
+          "latency_s": 0.42415608855708764,
+          "bandwidth_s": 0.6628084469964163,
+          "compute_s": 9.90602166477084,
+          "depth": 1045.6701465650076,
+          "bytes_mb": 1035.6381984319005
+        },
+        "sysed_v": {
+          "seconds": 9.860020092599841,
+          "latency_s": 0.134407190981219,
+          "bandwidth_s": 9.723905901618622,
+          "compute_s": 9.650842222978794,
+          "depth": 26.847936262099303,
+          "bytes_mb": 11359.597180107612
+        }
+      },
+      "predicted_ratio": 1.0528728801596818,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 7.568536,
+        "sysed_t": 0.890681
+      },
+      "measured_ratio": 0.11768207219996046,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 8.497471036207127
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 73.76394378924238,
+          "latency_s": 0.8473805892256457,
+          "bandwidth_s": 4.875397989330318,
+          "compute_s": 72.86539320001673,
+          "depth": 2089.0436535904278,
+          "bytes_mb": 7617.809358328622
+        },
+        "sysed_v": {
+          "seconds": 39.424291075882714,
+          "latency_s": 0.5270303816631485,
+          "bandwidth_s": 38.895553694219565,
+          "compute_s": 38.60329950496836,
+          "depth": 105.27471031709341,
+          "bytes_mb": 45438.30704799739
+        }
+      },
+      "predicted_ratio": 1.8710277794789947,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 48.523548,
+        "sysed_t": 5.861609
+      },
+      "measured_ratio": 0.1207992663685681,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 8.278195969741414
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.6398967113465368,
+          "latency_s": 1.5887025344567676,
+          "bandwidth_s": 3.3701400907781604e-06,
+          "compute_s": 2.4176889769354475e-05,
+          "depth": 119.40076726088859,
+          "bytes_mb": 0.0025276050680836204
+        },
+        "sysed_v": {
+          "seconds": 0.0047106499981858715,
+          "latency_s": 0.00289179329383385,
+          "bandwidth_s": 0.00011185670435202112,
+          "compute_s": 5.328779194067921e-05,
+          "depth": 0.1614964069994478,
+          "bytes_mb": 0.062722800464213
+        }
+      },
+      "predicted_ratio": 348.12535679324105,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.001448,
+        "sysed_t": 1.788885
+      },
+      "measured_ratio": 1235.417817679558,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.03043930439878,
+          "latency_s": 1.9792377063925077,
+          "bandwidth_s": 4.404607405724507e-06,
+          "compute_s": 3.15980062718685e-05,
+          "depth": 148.75188753680285,
+          "bytes_mb": 0.00330345555429338
+        },
+        "sysed_v": {
+          "seconds": 0.0052546999651816514,
+          "latency_s": 0.0033725367335019373,
+          "bandwidth_s": 0.00017516323167971414,
+          "compute_s": 8.344660160941833e-05,
+          "depth": 0.1883442243591808,
+          "bytes_mb": 0.09822145657659817
+        }
+      },
+      "predicted_ratio": 386.4044222986552,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.002255,
+        "sysed_t": 1.78274
+      },
+      "measured_ratio": 790.5720620842571,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.8115294670087674,
+          "latency_s": 2.760308157429401,
+          "bandwidth_s": 7.152304209237588e-06,
+          "compute_s": 5.1309579366387744e-05,
+          "depth": 207.45413614277132,
+          "bytes_mb": 0.005364228156928191
+        },
+        "sysed_v": {
+          "seconds": 0.006342799899173212,
+          "latency_s": 0.004334023612838112,
+          "bandwidth_s": 0.0003017762863351002,
+          "compute_s": 0.0001437642209468966,
+          "depth": 0.2420398590786468,
+          "bytes_mb": 0.16921876880136855
+        }
+      },
+      "predicted_ratio": 443.2631506119643,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.003613,
+        "sysed_t": 2.371882
+      },
+      "measured_ratio": 656.4854691392195,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 4.3737296982507505,
+          "latency_s": 4.322449488164837,
+          "bandwidth_s": 1.536274651074531e-05,
+          "compute_s": 0.00011021008591339102,
+          "depth": 324.85866557126786,
+          "bytes_mb": 0.011522059883058983
+        },
+        "sysed_v": {
+          "seconds": 0.008518999767156334,
+          "latency_s": 0.006256997371510462,
+          "bandwidth_s": 0.0005550023956458724,
+          "compute_s": 0.0002643994596218531,
+          "depth": 0.34943112851757885,
+          "bytes_mb": 0.3112133932509093
+        }
+      },
+      "predicted_ratio": 513.4088294159812,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.004096,
+        "sysed_t": 4.141347
+      },
+      "measured_ratio": 1011.071044921875,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 7.49820978482275,
+          "latency_s": 7.446733864282311,
+          "bandwidth_s": 4.264382589168699e-05,
+          "compute_s": 0.00030592054043925677,
+          "depth": 559.6678532944994,
+          "bytes_mb": 0.03198286941876524
+        },
+        "sysed_v": {
+          "seconds": 0.012871399503122579,
+          "latency_s": 0.010102944888855162,
+          "bandwidth_s": 0.0010614546142674167,
+          "compute_s": 0.0005056699369717663,
+          "depth": 0.5642136673954429,
+          "bytes_mb": 0.5952026421499909
+        }
+      },
+      "predicted_ratio": 582.5481357333131,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.003044,
+        "sysed_t": 6.415426
+      },
+      "measured_ratio": 2107.5643889618923,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 13.747488454318873,
+          "latency_s": 13.695309475103654,
+          "bandwidth_s": 0.0001406467637652753,
+          "compute_s": 0.001008979215218425,
+          "depth": 1029.2867442059162,
+          "bytes_mb": 0.10548507282395647
+        },
+        "sysed_v": {
+          "seconds": 0.02157619897505507,
+          "latency_s": 0.017794839923544564,
+          "bandwidth_s": 0.002074359051510505,
+          "compute_s": 0.0009882108916715922,
+          "depth": 0.993778745151171,
+          "bytes_mb": 1.1631811399481538
+        }
+      },
+      "predicted_ratio": 637.159884844072,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.003236,
+        "sysed_t": 11.222053
+      },
+      "measured_ratio": 3467.877935723115,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 26.251043229249255,
+          "latency_s": 26.192568312880514,
+          "bandwidth_s": 0.0010182695850848382,
+          "compute_s": 0.007304916368743013,
+          "depth": 1968.5326140431582,
+          "bytes_mb": 0.7637021888136286
+        },
+        "sysed_v": {
+          "seconds": 0.043130015073600717,
+          "latency_s": 0.03327122939863168,
+          "bandwidth_s": 0.008151785674969035,
+          "compute_s": 0.003883456619870549,
+          "depth": 1.8580802493008806,
+          "bytes_mb": 4.571052126737132
+        }
+      },
+      "predicted_ratio": 608.6490622470743,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.031698,
+        "sysed_t": 24.329419
+      },
+      "measured_ratio": 767.5379834689887,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.639950041807326,
+          "latency_s": 1.5887036828893026,
+          "bandwidth_s": 1.0644059404434104e-05,
+          "compute_s": 7.635891802350706e-05,
+          "depth": 119.40085357265737,
+          "bytes_mb": 0.007983044553325578
+        },
+        "sysed_v": {
+          "seconds": 0.0052934305355628415,
+          "latency_s": 0.0029048150852615828,
+          "bandwidth_s": 0.0006816154503012583,
+          "compute_s": 0.00032471707895933134,
+          "depth": 0.1622236279017022,
+          "bytes_mb": 0.38221070547567965
+        }
+      },
+      "predicted_ratio": 309.8085505778632,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.012674,
+        "sysed_t": 1.613437
+      },
+      "measured_ratio": 127.30290358213666,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.0305608948368645,
+          "latency_s": 1.9792403247538157,
+          "bandwidth_s": 2.0988732553897564e-05,
+          "compute_s": 0.00015057008304864727,
+          "depth": 148.75208432276017,
+          "bytes_mb": 0.015741549415423172
+        },
+        "sysed_v": {
+          "seconds": 0.006420261039935592,
+          "latency_s": 0.0033985803163574034,
+          "bandwidth_s": 0.0013146807235781888,
+          "compute_s": 0.0006263051756467227,
+          "depth": 0.1897986661636896,
+          "bytes_mb": 0.7371972665995316
+        }
+      },
+      "predicted_ratio": 316.2738839131742,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.00984,
+        "sysed_t": 1.984669
+      },
+      "measured_ratio": 201.69400406504064,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.81183236595096,
+          "latency_s": 2.7603146801369665,
+          "bandwidth_s": 4.8465700589028384e-05,
+          "compute_s": 0.0003476858139938397,
+          "depth": 207.45462636436474,
+          "bytes_mb": 0.03634927544177129
+        },
+        "sysed_v": {
+          "seconds": 0.008673922048681093,
+          "latency_s": 0.004386110778549043,
+          "bandwidth_s": 0.0025808112701320492,
+          "compute_s": 0.0012294813690215051,
+          "depth": 0.24494874268766437,
+          "bytes_mb": 1.4471703888472351
+        }
+      },
+      "predicted_ratio": 324.1708134071266,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.027559,
+        "sysed_t": 2.667678
+      },
+      "measured_ratio": 96.79879531187633,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 4.374574368399232,
+          "latency_s": 4.322467677519768,
+          "bandwidth_s": 0.00013057012360410562,
+          "compute_s": 0.0009366908794638726,
+          "depth": 324.86003261317006,
+          "bytes_mb": 0.09792759270307921
+        },
+        "sysed_v": {
+          "seconds": 0.013181244066172094,
+          "latency_s": 0.006361171702932324,
+          "bandwidth_s": 0.0051130723632397705,
+          "compute_s": 0.0024358337557710704,
+          "depth": 0.35524889573561397,
+          "bytes_mb": 2.8671166333426426
+        }
+      },
+      "predicted_ratio": 331.87871694341766,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.027694,
+        "sysed_t": 4.09974
+      },
+      "measured_ratio": 148.0371199537806,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 7.500854614176094,
+          "latency_s": 7.446790818751372,
+          "bandwidth_s": 0.0004033809174135225,
+          "compute_s": 0.0028937954247225304,
+          "depth": 559.6721337731651,
+          "bytes_mb": 0.30253568806014186
+        },
+        "sysed_v": {
+          "seconds": 0.022195888101154096,
+          "latency_s": 0.010311293551698885,
+          "bandwidth_s": 0.010177594549455212,
+          "compute_s": 0.004848538529270201,
+          "depth": 0.5758492018315131,
+          "bytes_mb": 5.707009122333457
+        }
+      },
+      "predicted_ratio": 337.93892724599203,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.040639,
+        "sysed_t": 6.525117
+      },
+      "measured_ratio": 160.56293215876374,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 13.756600069251096,
+          "latency_s": 13.695505687078581,
+          "bandwidth_s": 0.0013834102961494056,
+          "compute_s": 0.009924382172514214,
+          "depth": 1029.3014907426932,
+          "bytes_mb": 1.0375577221120542
+        },
+        "sysed_v": {
+          "seconds": 0.04022517617111811,
+          "latency_s": 0.01821153724923201,
+          "bandwidth_s": 0.0203066389218861,
+          "compute_s": 0.009673948076268462,
+          "depth": 1.0170498140233115,
+          "bytes_mb": 11.386794100315088
+        }
+      },
+      "predicted_ratio": 341.9898028719737,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.053542,
+        "sysed_t": 15.467844
+      },
+      "measured_ratio": 288.8917858877143,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 26.318065338782386,
+          "latency_s": 26.194011585074627,
+          "bandwidth_s": 0.010159638509345035,
+          "compute_s": 0.07288375370776011,
+          "depth": 1968.641084825829,
+          "bytes_mb": 7.6197288820087765
+        },
+        "sysed_v": {
+          "seconds": 0.11772592385785287,
+          "latency_s": 0.034938018701381475,
+          "bandwidth_s": 0.0810809051564714,
+          "compute_s": 0.03862640535825802,
+          "depth": 1.9511645247894427,
+          "bytes_mb": 45.465503968204864
+        }
+      },
+      "predicted_ratio": 223.553695535742,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.462043,
+        "sysed_t": 25.571767
+      },
+      "measured_ratio": 55.344993864207446,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.6404833464152182,
+          "latency_s": 1.5887151672146533,
+          "bandwidth_s": 8.338325254099353e-05,
+          "compute_s": 0.0005981792005650328,
+          "depth": 119.4017166903453,
+          "bytes_mb": 0.06253743940574515
+        },
+        "sysed_v": {
+          "seconds": 0.011121235909332542,
+          "latency_s": 0.0030350329995389104,
+          "bandwidth_s": 0.0063792029097936315,
+          "compute_s": 0.0030390099491458536,
+          "depth": 0.1694958369242461,
+          "bytes_mb": 3.5770897555903467
+        }
+      },
+      "predicted_ratio": 147.5090862013442,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.040798,
+        "sysed_t": 1.693164
+      },
+      "measured_ratio": 41.50115201725574,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.0317767992177083,
+          "latency_s": 1.9792665083668917,
+          "bandwidth_s": 0.0001868299840356281,
+          "compute_s": 0.0013402908508164347,
+          "depth": 148.75405218233308,
+          "bytes_mb": 0.1401224880267211
+        },
+        "sysed_v": {
+          "seconds": 0.018075871787474995,
+          "latency_s": 0.0036590161449120587,
+          "bandwidth_s": 0.012709855642562936,
+          "compute_s": 0.006054890916019766,
+          "depth": 0.20434308420877742,
+          "bytes_mb": 7.126955366828866
+        }
+      },
+      "predicted_ratio": 112.40270030160053,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.0533,
+        "sysed_t": 1.959988
+      },
+      "measured_ratio": 36.77275797373358,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.814861355372888,
+          "latency_s": 2.7603799072126196,
+          "bandwidth_s": 0.00046159966438693624,
+          "compute_s": 0.0033114481602683583,
+          "depth": 207.45952858029898,
+          "bytes_mb": 0.34619974829020217
+        },
+        "sysed_v": {
+          "seconds": 0.0319851435437599,
+          "latency_s": 0.004906982435658355,
+          "bandwidth_s": 0.025371161108101545,
+          "compute_s": 0.012086652849767595,
+          "depth": 0.2740375787778401,
+          "bytes_mb": 14.226686589305904
+        }
+      },
+      "predicted_ratio": 88.00527505908443,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.08084,
+        "sysed_t": 3.27457
+      },
+      "measured_ratio": 40.50680356259278,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 4.383021069884044,
+          "latency_s": 4.322649571069075,
+          "bandwidth_s": 0.0012826438945377084,
+          "compute_s": 0.009201498814968687,
+          "depth": 324.8737030321919,
+          "bytes_mb": 0.9619829209032813
+        },
+        "sysed_v": {
+          "seconds": 0.0598036870563297,
+          "latency_s": 0.007402915017150946,
+          "bandwidth_s": 0.050693772039178756,
+          "compute_s": 0.024150176717263248,
+          "depth": 0.4134265679159653,
+          "bytes_mb": 28.42614903425998
+        }
+      },
+      "predicted_ratio": 73.2901479093694,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.195808,
+        "sysed_t": 5.997018
+      },
+      "measured_ratio": 30.627032603366562,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 7.527302907709546,
+          "latency_s": 7.447360363441991,
+          "bandwidth_s": 0.0040107518326318765,
+          "compute_s": 0.028772544267555263,
+          "depth": 559.7149385598224,
+          "bytes_mb": 3.0080638744739074
+        },
+        "sysed_v": {
+          "seconds": 0.11544077408146931,
+          "latency_s": 0.01239478018013613,
+          "bandwidth_s": 0.10133899390133319,
+          "compute_s": 0.048277224452254554,
+          "depth": 0.6922045461922158,
+          "bytes_mb": 56.82507392416813
+        }
+      },
+      "predicted_ratio": 65.20488941279403,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.390636,
+        "sysed_t": 10.050796
+      },
+      "measured_ratio": 25.729313222539655,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 13.847716218573307,
+          "latency_s": 13.697467806827834,
+          "bandwidth_s": 0.013811045619990707,
+          "compute_s": 0.09907841174547209,
+          "depth": 1029.4489561104617,
+          "bytes_mb": 10.35828421499303
+        },
+        "sysed_v": {
+          "seconds": 0.22671494813174856,
+          "latency_s": 0.022378510506106498,
+          "bandwidth_s": 0.20262943762564206,
+          "compute_s": 0.09653131992223718,
+          "depth": 1.249760502744717,
+          "bytes_mb": 113.62292370398444
+        }
+      },
+      "predicted_ratio": 61.07985526620911,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.951809,
+        "sysed_t": 20.974354
+      },
+      "measured_ratio": 22.03630560333008,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 26.988286434113707,
+          "latency_s": 26.208444307015778,
+          "bandwidth_s": 0.101573327751947,
+          "compute_s": 0.7286721270979309,
+          "depth": 1969.7257926525372,
+          "bytes_mb": 76.17999581396025
+        },
+        "sysed_v": {
+          "seconds": 0.8636850117003746,
+          "latency_s": 0.05160591172887942,
+          "bandwidth_s": 0.8103720999714952,
+          "compute_s": 0.3860558927421328,
+          "depth": 2.882007279675064,
+          "bytes_mb": 454.41002238288223
+        }
+      },
+      "predicted_ratio": 31.247834648630388,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.43725,
+        "sysed_t": 26.089817
+      },
+      "measured_ratio": 59.66796340766152,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.6458163924941396,
+          "latency_s": 1.5888300104681594,
+          "bandwidth_s": 0.0008107751839065878,
+          "compute_s": 0.00581638202598029,
+          "depth": 119.41034786722453,
+          "bytes_mb": 0.6080813879299408
+        },
+        "sysed_v": {
+          "seconds": 0.06939928964702954,
+          "latency_s": 0.004337212142312188,
+          "bandwidth_s": 0.06335507750471736,
+          "compute_s": 0.030181938651011073,
+          "depth": 0.2422179271496853,
+          "bytes_mb": 35.52588025673702
+        }
+      },
+      "predicted_ratio": 23.71517634928104,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.283545,
+        "sysed_t": 2.011835
+      },
+      "measured_ratio": 7.095293516020385,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.043935843026149,
+          "latency_s": 1.979528344497655,
+          "bandwidth_s": 0.0018452424988529335,
+          "compute_s": 0.01323749852849431,
+          "depth": 148.77373077806243,
+          "bytes_mb": 1.3839318741397002
+        },
+        "sysed_v": {
+          "seconds": 0.13463197926286902,
+          "latency_s": 0.006263374430458614,
+          "bandwidth_s": 0.12666160483241043,
+          "compute_s": 0.06034074831975022,
+          "depth": 0.3497872646596558,
+          "bytes_mb": 71.02453636912222
+        }
+      },
+      "predicted_ratio": 15.18165189442371,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.517487,
+        "sysed_t": 1.722301
+      },
+      "measured_ratio": 3.3282014813898706,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.845151249592162,
+          "latency_s": 2.7610321779691485,
+          "bandwidth_s": 0.004592939302366015,
+          "compute_s": 0.03294907162301355,
+          "depth": 207.50855073964112,
+          "bytes_mb": 3.444704476774511
+        },
+        "sysed_v": {
+          "seconds": 0.26509735849454796,
+          "latency_s": 0.010115699006751461,
+          "bandwidth_s": 0.2532746594877965,
+          "compute_s": 0.12065836765722848,
+          "depth": 0.5649259396795967,
+          "bytes_mb": 142.0218485938926
+        }
+      },
+      "predicted_ratio": 10.732476799276277,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.866491,
+        "sysed_t": 2.872297
+      },
+      "measured_ratio": 3.3148607429275088,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 4.467488084732161,
+          "latency_s": 4.324468506562145,
+          "bandwidth_s": 0.012803381603873737,
+          "compute_s": 0.09184957817001682,
+          "depth": 325.0104072224101,
+          "bytes_mb": 9.602536202905302
+        },
+        "sysed_v": {
+          "seconds": 0.5260281169579059,
+          "latency_s": 0.01782034815933716,
+          "bandwidth_s": 0.5065007687985686,
+          "compute_s": 0.241293606332185,
+          "depth": 0.9952032897194787,
+          "bytes_mb": 284.01647304343334
+        }
+      },
+      "predicted_ratio": 8.49286937467957,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 1.385708,
+        "sysed_t": 4.623101
+      },
+      "measured_ratio": 3.3362735872203957,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 7.791785843044053,
+          "latency_s": 7.453055810348171,
+          "bandwidth_s": 0.04008446098481542,
+          "compute_s": 0.2875600326958826,
+          "depth": 560.1429864263943,
+          "bytes_mb": 30.063345738611563
+        },
+        "sysed_v": {
+          "seconds": 1.0478896338846215,
+          "latency_s": 0.033229646464508565,
+          "bandwidth_s": 1.012952987420113,
+          "compute_s": 0.48256408368209813,
+          "depth": 1.8557579897992427,
+          "bytes_mb": 568.0057219425149
+        }
+      },
+      "predicted_ratio": 7.435693217194257,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.782231,
+        "sysed_t": 7.568854
+      },
+      "measured_ratio": 9.675983181438731,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 14.758877711795416,
+          "latency_s": 13.717089004320364,
+          "bandwidth_s": 0.13808739885840374,
+          "compute_s": 0.9906187074750509,
+          "depth": 1030.9236097881476,
+          "bytes_mb": 103.5655491438028
+        },
+        "sysed_v": {
+          "seconds": 2.091612667738053,
+          "latency_s": 0.06404824307485135,
+          "bandwidth_s": 2.0258574246632013,
+          "compute_s": 0.9651050383819242,
+          "depth": 3.57686738995877,
+          "bytes_mb": 1135.9842197406779
+        }
+      },
+      "predicted_ratio": 7.056219317965888,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.888708,
+        "sysed_t": 11.419941
+      },
+      "measured_ratio": 12.850048609892111,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 33.6904973874269,
+          "latency_s": 26.352771526427265,
+          "bandwidth_s": 1.0157102201779664,
+          "compute_s": 7.2865558609996395,
+          "depth": 1980.572870919618,
+          "bytes_mb": 761.7826651334749
+        },
+        "sysed_v": {
+          "seconds": 8.323275890125592,
+          "latency_s": 0.21828484200385886,
+          "bandwidth_s": 8.103284048121733,
+          "compute_s": 3.8603507665808814,
+          "depth": 12.190434828531277,
+          "bytes_mb": 4543.855206529656
+        }
+      },
+      "predicted_ratio": 4.047744882203891,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 3.472487,
+        "sysed_t": 25.462469
+      },
+      "measured_ratio": 7.332631914820703,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.6991468532833556,
+          "latency_s": 1.5899784430032227,
+          "bandwidth_s": 0.008084694497562531,
+          "compute_s": 0.05799841028013287,
+          "depth": 119.49665963601691,
+          "bytes_mb": 6.063520873171898
+        },
+        "sysed_v": {
+          "seconds": 0.6521798270239996,
+          "latency_s": 0.017359003570044954,
+          "bandwidth_s": 0.6331138234539546,
+          "compute_s": 0.30161122566966325,
+          "depth": 0.9694388294040769,
+          "bytes_mb": 355.01378526820366
+        }
+      },
+      "predicted_ratio": 2.60533488292153,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 2.608609,
+        "sysed_t": 2.001268
+      },
+      "measured_ratio": 0.7671782164364227,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.303478094887841
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.165526281110561,
+          "latency_s": 1.9821467058052877,
+          "bandwidth_s": 0.01842936764702599,
+          "compute_s": 0.13220957530527305,
+          "depth": 148.97051673535586,
+          "bytes_mb": 13.822025735269492
+        },
+        "sysed_v": {
+          "seconds": 1.3001930540168092,
+          "latency_s": 0.03230695728592415,
+          "bandwidth_s": 1.266179096730885,
+          "compute_s": 0.6031993223570545,
+          "depth": 1.804229069168439,
+          "bytes_mb": 710.0003463920556
+        }
+      },
+      "predicted_ratio": 1.6655421088586777,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 2.733141,
+        "sysed_t": 2.782389
+      },
+      "measured_ratio": 1.0180188288858862,
+      "measured_faster": "sysed_v",
+      "tie": true,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 3.148050191784906,
+          "latency_s": 2.767554885534441,
+          "bandwidth_s": 0.0459063356821568,
+          "compute_s": 0.32932530625046547,
+          "depth": 207.9987723330627,
+          "bytes_mb": 34.4297517616176
+        },
+        "sysed_v": {
+          "seconds": 2.5962195080024277,
+          "latency_s": 0.06220286471768253,
+          "bandwidth_s": 2.532309643284745,
+          "compute_s": 1.206375515731837,
+          "depth": 3.473809548697163,
+          "bytes_mb": 1419.9734686397592
+        }
+      },
+      "predicted_ratio": 1.2125516282739381,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 1.100793,
+        "sysed_t": 3.373578
+      },
+      "measured_ratio": 3.064679735427097,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 5.312158233213332,
+          "latency_s": 4.342657861492834,
+          "bandwidth_s": 0.12801075869723402,
+          "compute_s": 0.9183303717204984,
+          "depth": 326.37744912459203,
+          "bytes_mb": 96.00806902292553
+        },
+        "sysed_v": {
+          "seconds": 5.188272415973666,
+          "latency_s": 0.1219946795811993,
+          "bandwidth_s": 5.064570736392467,
+          "compute_s": 2.4127279024814023,
+          "depth": 6.812970507754612,
+          "bytes_mb": 2839.9197131351666
+        }
+      },
+      "predicted_ratio": 1.0238780478947571,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 2.078295,
+        "sysed_t": 5.054393
+      },
+      "measured_ratio": 2.4319901650150726,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 10.436615196389134,
+          "latency_s": 7.510010279409977,
+          "bandwidth_s": 0.40082155250665086,
+          "compute_s": 2.875434916979156,
+          "depth": 564.4234650921135,
+          "bytes_mb": 300.61616437998816
+        },
+        "sysed_v": {
+          "seconds": 10.37237823191614,
+          "latency_s": 0.24157830930823285,
+          "bandwidth_s": 10.129092922607908,
+          "compute_s": 4.825432675980533,
+          "depth": 13.491292425869508,
+          "bytes_mb": 5679.8122021259815
+        }
+      },
+      "predicted_ratio": 1.0061930796425582,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 4.016752,
+        "sysed_t": 8.488834
+      },
+      "measured_ratio": 2.1133577577107077,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 23.870492644016522,
+          "latency_s": 13.913300979245685,
+          "bandwidth_s": 1.3808509312425339,
+          "compute_s": 9.90602166477084,
+          "depth": 1045.6701465650076,
+          "bytes_mb": 1035.6381984319005
+        },
+        "sysed_v": {
+          "seconds": 20.740589863801095,
+          "latency_s": 0.48074556876229996,
+          "bandwidth_s": 20.258137295038797,
+          "compute_s": 9.650842222978794,
+          "depth": 26.847936262099303,
+          "bytes_mb": 11359.597180107612
+        }
+      },
+      "predicted_ratio": 1.1509071246656346,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 7.870901,
+        "sysed_t": 13.835304
+      },
+      "measured_ratio": 1.7577789378877973,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 100.71260692055888,
+          "latency_s": 27.796043720542162,
+          "bandwidth_s": 10.157079144438162,
+          "compute_s": 72.86539320001673,
+          "depth": 2089.0436535904278,
+          "bytes_mb": 7617.809358328622
+        },
+        "sysed_v": {
+          "seconds": 82.91918467437776,
+          "latency_s": 1.8850741447536532,
+          "bandwidth_s": 81.0324035296241,
+          "compute_s": 38.60329950496836,
+          "depth": 105.27471031709341,
+          "bytes_mb": 45438.30704799739
+        }
+      },
+      "predicted_ratio": 1.2145875205605987,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 48.674278,
+        "sysed_t": 31.141521
+      },
+      "measured_ratio": 0.6397942050624768,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.5630025906570202
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.059848568490044274,
+          "latency_s": 0.04224617315738173,
+          "bandwidth_s": 0.00012380694096050877,
+          "compute_s": 0.0010483953326625446,
+          "depth": 163.90117546334307,
+          "bytes_mb": 0.27349632641537047
+        },
+        "sysed_v": {
+          "seconds": 0.12055442737731638,
+          "latency_s": 0.09517380830641045,
+          "bandwidth_s": 0.0008064627879970306,
+          "compute_s": 0.005747619070905929,
+          "depth": 37.678596745825544,
+          "bytes_mb": 1.2600981062453602
+        }
+      },
+      "predicted_ratio": 0.49644438443332883,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.032668,
+        "sysed_t": 0.016554
+      },
+      "measured_ratio": 0.506734419003306,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.07037970522450651,
+          "latency_s": 0.05271667273569647,
+          "bandwidth_s": 0.00013096769471176748,
+          "compute_s": 0.0011090324888100346,
+          "depth": 204.52324985055563,
+          "bytes_mb": 0.2893148243940826
+        },
+        "sysed_v": {
+          "seconds": 0.12370499242343194,
+          "latency_s": 0.09719825192724028,
+          "bandwidth_s": 0.000964471697957025,
+          "compute_s": 0.006873740496191663,
+          "depth": 38.480058788600275,
+          "bytes_mb": 1.5069870280578517
+        }
+      },
+      "predicted_ratio": 0.5689318098302986,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.019633,
+        "sysed_t": 0.055571
+      },
+      "measured_ratio": 2.8304894819946007,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": false,
+      "selection_error": 2.8304894819946007
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.0915636595455283,
+          "latency_s": 0.07365807843212831,
+          "bandwidth_s": 0.00015961070971680242,
+          "compute_s": 0.0013515811133999953,
+          "depth": 285.76897586491754,
+          "bytes_mb": 0.3525888163089314
+        },
+        "sysed_v": {
+          "seconds": 0.13001296172292465,
+          "latency_s": 0.1012486795696873,
+          "bandwidth_s": 0.001281233006648542,
+          "compute_s": 0.009131282153237328,
+          "depth": 40.083592707265865,
+          "bytes_mb": 2.001926572888347
+        }
+      },
+      "predicted_ratio": 0.704265623458859,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.048529,
+        "sysed_t": 0.037942
+      },
+      "measured_ratio": 0.781841785324239,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.1344182915959612,
+          "latency_s": 0.11554251598420134,
+          "bandwidth_s": 0.00027418276973694214,
+          "compute_s": 0.0023217756117598375,
+          "depth": 448.2667368533881,
+          "bytes_mb": 0.6056847839683264
+        },
+        "sysed_v": {
+          "seconds": 0.1426562571509561,
+          "latency_s": 0.10935569645773062,
+          "bandwidth_s": 0.001917729579117688,
+          "compute_s": 0.013667560693225451,
+          "depth": 43.29309987706152,
+          "bytes_mb": 2.9964524673713875
+        }
+      },
+      "predicted_ratio": 0.9422530373394162,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.093219,
+        "sysed_t": 0.091383
+      },
+      "measured_ratio": 0.9803044443729284,
+      "measured_faster": "sysed_t",
+      "tie": true,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.22207444933038412,
+          "latency_s": 0.19931789572518493,
+          "bandwidth_s": 0.000732471009817501,
+          "compute_s": 0.006202553605199207,
+          "depth": 773.2874946693166,
+          "bytes_mb": 1.6180686546059064
+        },
+        "sysed_v": {
+          "seconds": 0.16805227532320338,
+          "latency_s": 0.1255943766464145,
+          "bandwidth_s": 0.003202618544400428,
+          "compute_s": 0.02282489867678887,
+          "depth": 49.72187154651079,
+          "bytes_mb": 5.0040914756256685
+        }
+      },
+      "predicted_ratio": 1.3214605330590354,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.094264,
+        "sysed_t": 0.136598
+      },
+      "measured_ratio": 1.449100398879742,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.40517433933345887,
+          "latency_s": 0.3668946737545022,
+          "bandwidth_s": 0.0025656239701397367,
+          "compute_s": 0.021725665578956683,
+          "depth": 1423.429953657123,
+          "bytes_mb": 5.667604137156227
+        },
+        "sysed_v": {
+          "seconds": 0.21928202093243565,
+          "latency_s": 0.15817032267417125,
+          "bandwidth_s": 0.005819979756343696,
+          "compute_s": 0.04147869825826438,
+          "depth": 62.6184442048411,
+          "bytes_mb": 9.093718369287025
+        }
+      },
+      "predicted_ratio": 1.8477316909547257,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.193646,
+        "sysed_t": 0.24249
+      },
+      "measured_ratio": 1.2522334569265567,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.8855918791749637,
+          "latency_s": 0.7024298351742706,
+          "bandwidth_s": 0.019675051599813937,
+          "compute_s": 0.16660804400069312,
+          "depth": 2725.1953741866587,
+          "bytes_mb": 43.463268640959214
+        },
+        "sysed_v": {
+          "seconds": 0.4209659419055787,
+          "latency_s": 0.24567062206280332,
+          "bandwidth_s": 0.02184136890385524,
+          "compute_s": 0.15566231984277537,
+          "depth": 97.25915633426433,
+          "bytes_mb": 34.127138912273814
+        }
+      },
+      "predicted_ratio": 2.1037138424219584,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.564294,
+        "sysed_t": 2.767129
+      },
+      "measured_ratio": 4.903700907682875,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.060031089768190264,
+          "latency_s": 0.04224678296708525,
+          "bandwidth_s": 0.00014528920221428497,
+          "compute_s": 0.001230306801105015,
+          "depth": 163.90354132324813,
+          "bytes_mb": 0.32095182035150704
+        },
+        "sysed_v": {
+          "seconds": 0.13361534626393903,
+          "latency_s": 0.09811553078488408,
+          "bandwidth_s": 0.0022263125113223974,
+          "compute_s": 0.015866815479054937,
+          "depth": 38.84320260721643,
+          "bytes_mb": 3.4786132989412457
+        }
+      },
+      "predicted_ratio": 0.44928289636436647,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.086168,
+        "sysed_t": 0.039674
+      },
+      "measured_ratio": 0.4604261442762975,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.07110979033709044,
+          "latency_s": 0.052719111974510534,
+          "bandwidth_s": 0.0002168967397268723,
+          "compute_s": 0.0018366783625799164,
+          "depth": 204.53271329017588,
+          "bytes_mb": 0.4791368001386289
+        },
+        "sysed_v": {
+          "seconds": 0.1498473478184618,
+          "latency_s": 0.10308631808654951,
+          "bandwidth_s": 0.0038064016109223427,
+          "compute_s": 0.027128029731912275,
+          "depth": 40.811100010730414,
+          "bytes_mb": 5.947502517066161
+        }
+      },
+      "predicted_ratio": 0.4745482077082811,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.152029,
+        "sysed_t": 0.027309
+      },
+      "measured_ratio": 0.17963020213248787,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.09448399999586408,
+          "latency_s": 0.07366783538738457,
+          "bandwidth_s": 0.0005033268897772216,
+          "compute_s": 0.004262164608479522,
+          "depth": 285.8068296233985,
+          "bytes_mb": 1.1118767192871164
+        },
+        "sysed_v": {
+          "seconds": 0.1823797430001226,
+          "latency_s": 0.11304329669775368,
+          "bandwidth_s": 0.006974014697837514,
+          "compute_s": 0.049703446302368934,
+          "depth": 44.75299314891959,
+          "bytes_mb": 10.896897965371116
+        }
+      },
+      "predicted_ratio": 0.51806192092178,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.216783,
+        "sysed_t": 0.094484
+      },
+      "measured_ratio": 0.435845984233081,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.14609965339730435,
+          "latency_s": 0.11558154380522642,
+          "bandwidth_s": 0.001649047489978619,
+          "compute_s": 0.013964109592077946,
+          "depth": 448.4181518873121,
+          "bytes_mb": 3.6428363958810666
+        },
+        "sysed_v": {
+          "seconds": 0.2477181016539053,
+          "latency_s": 0.1330188699516551,
+          "bandwidth_s": 0.013338980422528974,
+          "compute_s": 0.09506623170225016,
+          "depth": 52.661172749942814,
+          "bytes_mb": 20.84215691020152
+        }
+      },
+      "predicted_ratio": 0.5897819029851309,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.115716,
+        "sysed_t": 0.328383
+      },
+      "measured_ratio": 2.8378357357668773,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": false,
+      "selection_error": 2.8378357357668773
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.26879989653575687,
+          "latency_s": 0.19947400700928522,
+          "bandwidth_s": 0.006231929890784208,
+          "compute_s": 0.05277188952647164,
+          "depth": 773.8931548050125,
+          "bytes_mb": 13.766675102256867
+        },
+        "sysed_v": {
+          "seconds": 0.37948909212331466,
+          "latency_s": 0.1732164805854303,
+          "bandwidth_s": 0.02618787007535637,
+          "compute_s": 0.18663961153788436,
+          "depth": 68.57510525056871,
+          "bytes_mb": 40.918546992744325
+        }
+      },
+      "predicted_ratio": 0.7083204817081029,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.395919,
+        "sysed_t": 0.3568
+      },
+      "measured_ratio": 0.9011944362356946,
+      "measured_faster": "sysed_t",
+      "tie": true,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.5920761281549498,
+          "latency_s": 0.3675191188909034,
+          "bandwidth_s": 0.024563459494006564,
+          "compute_s": 0.2080030092640464,
+          "depth": 1425.8525941999064,
+          "bytes_mb": 54.26202992776007
+        },
+        "sysed_v": {
+          "seconds": 0.6474081657095095,
+          "latency_s": 0.25459755835687,
+          "bandwidth_s": 0.05236148219478906,
+          "compute_s": 0.37317760735263955,
+          "depth": 100.79326344613827,
+          "bytes_mb": 81.8148159293579
+        }
+      },
+      "predicted_ratio": 0.9145329940441513,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 1.715538,
+        "sysed_t": 1.040138
+      },
+      "measured_ratio": 0.6063042614037113,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.3808061897468913,
+          "latency_s": 0.7074253962654802,
+          "bandwidth_s": 0.19565773579074855,
+          "compute_s": 1.656826793481411,
+          "depth": 2744.576498528926,
+          "bytes_mb": 432.21867496578994
+        },
+        "sysed_v": {
+          "seconds": 2.1754906104286853,
+          "latency_s": 0.640843787230936,
+          "bandwidth_s": 0.21257537366990456,
+          "compute_s": 1.5150138231977497,
+          "depth": 253.7052479649036,
+          "bytes_mb": 332.14902135922586
+        }
+      },
+      "predicted_ratio": 1.094376679142618,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 2.377762,
+        "sysed_t": 1.487712
+      },
+      "measured_ratio": 0.6256774227193469,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.5982676754640686
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.06185630254965013,
+          "latency_s": 0.042252881064120416,
+          "bandwidth_s": 0.00036011181475204695,
+          "compute_s": 0.0030494214855297194,
+          "depth": 163.92719992229874,
+          "bytes_mb": 0.7955067597128727
+        },
+        "sysed_v": {
+          "seconds": 0.2642245351301653,
+          "latency_s": 0.12753275556962032,
+          "bandwidth_s": 0.016424809744576063,
+          "compute_s": 0.117058779560545,
+          "depth": 50.48926122112529,
+          "bytes_mb": 25.6637652259001
+        }
+      },
+      "predicted_ratio": 0.23410506718907756,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 0.646591,
+        "sysed_t": 0.076055
+      },
+      "measured_ratio": 0.11762458803169236,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.07841064146292993,
+          "latency_s": 0.052743504362651204,
+          "bandwidth_s": 0.0010761871898779204,
+          "compute_s": 0.009113137100278734,
+          "depth": 204.62734768637836,
+          "bytes_mb": 2.3773565575840916
+        },
+        "sysed_v": {
+          "seconds": 0.41127090176876024,
+          "latency_s": 0.16196697967964183,
+          "bandwidth_s": 0.03222570074057552,
+          "compute_s": 0.22967092208911838,
+          "depth": 64.12151223203178,
+          "bytes_mb": 50.35265740714925
+        }
+      },
+      "predicted_ratio": 0.19065448376169541,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 1.077317,
+        "sysed_t": 0.043396
+      },
+      "measured_ratio": 0.04028155129827153,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.12368740449922207,
+          "latency_s": 0.07376540493994727,
+          "bandwidth_s": 0.003940488690381413,
+          "compute_s": 0.033367999559274795,
+          "depth": 286.18536720820845,
+          "bytes_mb": 8.704755749068967
+        },
+        "sysed_v": {
+          "seconds": 0.7060475557721024,
+          "latency_s": 0.23098946797841755,
+          "bandwidth_s": 0.06390183160972722,
+          "compute_s": 0.45542508779368485,
+          "depth": 91.4469975654569,
+          "bytes_mb": 99.84661189019877
+        }
+      },
+      "predicted_ratio": 0.17518282371782024,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 1.519519,
+        "sysed_t": 0.153006
+      },
+      "measured_ratio": 0.1006937063636585,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.2629132714107362,
+          "latency_s": 0.11597182201547716,
+          "bandwidth_s": 0.015397694692395386,
+          "compute_s": 0.13038744939525904,
+          "depth": 449.93230222655177,
+          "bytes_mb": 34.01435251500847
+        },
+        "sysed_v": {
+          "seconds": 1.2983365466833972,
+          "latency_s": 0.3696506048908999,
+          "bandwidth_s": 0.12755148885664183,
+          "compute_s": 0.9090529417924973,
+          "depth": 146.34190147875577,
+          "bytes_mb": 199.29920133850285
+        }
+      },
+      "predicted_ratio": 0.20250009297076987,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 2.988133,
+        "sysed_t": 0.223505
+      },
+      "measured_ratio": 0.07479754080557995,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.7360543685894843,
+          "latency_s": 0.2010351198502882,
+          "bandwidth_s": 0.06122651870045129,
+          "compute_s": 0.5184652487391961,
+          "depth": 779.9497561619711,
+          "bytes_mb": 135.2527395787665
+        },
+        "sysed_v": {
+          "seconds": 2.4938572601244267,
+          "latency_s": 0.6494375199755879,
+          "bandwidth_s": 0.25604038538491575,
+          "compute_s": 1.8247867401488391,
+          "depth": 257.1074422911479,
+          "bytes_mb": 400.06310216393086
+        }
+      },
+      "predicted_ratio": 0.2951469518158229,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 2.089812,
+        "sysed_t": 0.24935
+      },
+      "measured_ratio": 0.11931695291251079,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.4610940163698594,
+          "latency_s": 0.37376357025491524,
+          "bandwidth_s": 0.2445418147326749,
+          "compute_s": 2.070776446114944,
+          "depth": 1450.0789996277408,
+          "bytes_mb": 540.2062878337986
+        },
+        "sysed_v": {
+          "seconds": 4.928669613480248,
+          "latency_s": 1.2188699151838573,
+          "bandwidth_s": 0.5177765065792427,
+          "compute_s": 3.690166698296391,
+          "depth": 482.5414558591099,
+          "bytes_mb": 809.0257915300666
+        }
+      },
+      "predicted_ratio": 0.4993424614298753,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 1.839161,
+        "sysed_t": 0.711887
+      },
+      "measured_ratio": 0.3870716049329015,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 17.332949295466165,
+          "latency_s": 0.7573810071775752,
+          "bandwidth_s": 1.9554845777000949,
+          "compute_s": 16.55901428828859,
+          "depth": 2938.387741951601,
+          "bytes_mb": 4319.772738214097
+        },
+        "sysed_v": {
+          "seconds": 19.720737295659752,
+          "latency_s": 4.592575438912263,
+          "bandwidth_s": 2.1199154213303975,
+          "compute_s": 15.108528856747492,
+          "depth": 1818.166164271296,
+          "bytes_mb": 3312.367845828746
+        }
+      },
+      "predicted_ratio": 0.8789199427792639,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 5.841894,
+        "sysed_t": 1.823217
+      },
+      "measured_ratio": 0.31209347516404784,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.08010843036424885,
+          "latency_s": 0.04231386203447209,
+          "bandwidth_s": 0.002508337940129667,
+          "compute_s": 0.021240568329776763,
+          "depth": 164.16378591280494,
+          "bytes_mb": 5.5410561533265295
+        },
+        "sysed_v": {
+          "seconds": 1.5703164237924288,
+          "latency_s": 0.42170500341698286,
+          "bandwidth_s": 0.15840978207711276,
+          "compute_s": 1.1289784203754458,
+          "depth": 166.94984736021388,
+          "bytes_mb": 247.5152844954887
+        }
+      },
+      "predicted_ratio": 0.051014196343168304,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 1.499096,
+        "sysed_t": 0.098231
+      },
+      "measured_ratio": 0.06552682416603073,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.15141915272132483,
+          "latency_s": 0.05298742824405792,
+          "bandwidth_s": 0.0096690916913884,
+          "compute_s": 0.08187772447726692,
+          "depth": 205.57369164840316,
+          "bytes_mb": 21.35955413203872
+        },
+        "sysed_v": {
+          "seconds": 3.025506441271744,
+          "latency_s": 0.7507735956105649,
+          "bandwidth_s": 0.31641869203710726,
+          "compute_s": 2.2550998456611793,
+          "depth": 297.2256344450454,
+          "bytes_mb": 494.40420630798013
+        }
+      },
+      "predicted_ratio": 0.05004753936589775,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 4.007073,
+        "sysed_t": 0.121542
+      },
+      "measured_ratio": 0.030331865678513967,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.41572144953280166,
+          "latency_s": 0.07474110046557413,
+          "bandwidth_s": 0.038312106696423334,
+          "compute_s": 0.3244263490672275,
+          "depth": 289.9707430563076,
+          "bytes_mb": 84.63354604688747
+        },
+        "sysed_v": {
+          "seconds": 5.942725683491902,
+          "latency_s": 1.4104511807850564,
+          "bandwidth_s": 0.6331800007286243,
+          "compute_s": 4.512641502706845,
+          "depth": 558.38704173083,
+          "bytes_mb": 989.3437511384756
+        }
+      },
+      "predicted_ratio": 0.06995467596419945,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 7.319931,
+        "sysed_t": 0.139291
+      },
+      "measured_ratio": 0.01902900450837583,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1.4310494515450545,
+          "latency_s": 0.11987460411798459,
+          "bandwidth_s": 0.15288416671656307,
+          "compute_s": 1.29462084742707,
+          "depth": 465.07380561894826,
+          "bytes_mb": 337.7295137062825
+        },
+        "sysed_v": {
+          "seconds": 11.804520996978317,
+          "latency_s": 2.735967954283348,
+          "bandwidth_s": 1.2696765731977702,
+          "compute_s": 9.048920042694968,
+          "depth": 1083.1491887668853,
+          "bytes_mb": 1983.869645621516
+        }
+      },
+      "predicted_ratio": 0.12122893016255128,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 4.165049,
+        "sysed_t": 0.253795
+      },
+      "measured_ratio": 0.06093445719366087,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 5.408599089126758,
+          "latency_s": 0.21664624826031795,
+          "bandwidth_s": 0.611172406797122,
+          "compute_s": 5.17539884086644,
+          "depth": 840.5157697315572,
+          "bytes_mb": 1350.1133843438627
+        },
+        "sysed_v": {
+          "seconds": 23.63753894013555,
+          "latency_s": 5.411647913877165,
+          "bandwidth_s": 2.5545655384805097,
+          "compute_s": 18.206258026258386,
+          "depth": 2142.4308126969404,
+          "bytes_mb": 3991.5086538757964
+        }
+      },
+      "predicted_ratio": 0.22881396844335533,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 5.162784,
+        "sysed_t": 0.571649
+      },
+      "measured_ratio": 0.1107249499494846,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 21.15127289851895,
+          "latency_s": 0.4362080838950341,
+          "bandwidth_s": 2.4443253671193577,
+          "compute_s": 20.698510814623916,
+          "depth": 1692.3430539060848,
+          "bytes_mb": 5399.648866894183
+        },
+        "sysed_v": {
+          "seconds": 47.74128409118764,
+          "latency_s": 10.861593483453731,
+          "bandwidth_s": 5.171926750423779,
+          "compute_s": 36.86005760773391,
+          "depth": 4300.0233799888265,
+          "bytes_mb": 8081.135547537155
+        }
+      },
+      "predicted_ratio": 0.4430394636666921,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 10.837007,
+        "sysed_t": 2.213819
+      },
+      "measured_ratio": 0.20428324905575868,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 166.85438035265892,
+          "latency_s": 1.2569371162985263,
+          "bandwidth_s": 19.553752996793555,
+          "compute_s": 165.58088923636038,
+          "depth": 4876.500176178353,
+          "bytes_mb": 43195.31337069717
+        },
+        "sysed_v": {
+          "seconds": 195.17320414797047,
+          "latency_s": 44.10989195572553,
+          "bandwidth_s": 21.193315897935324,
+          "compute_s": 151.04367919224492,
+          "depth": 17462.77532733522,
+          "bytes_mb": 33114.55609052395
+        }
+      },
+      "predicted_ratio": 0.8549041405610084,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 43.615377,
+        "sysed_t": 16.152387
+      },
+      "measured_ratio": 0.37033698000592774,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.2626297085102361,
+          "latency_s": 0.04292367173798888,
+          "bandwidth_s": 0.023990599193905865,
+          "compute_s": 0.2031520367722472,
+          "depth": 166.5296458178669,
+          "bytes_mb": 52.99655008946309
+        },
+        "sysed_v": {
+          "seconds": 14.631235310415063,
+          "latency_s": 3.363427481890608,
+          "bandwidth_s": 1.5782595054024795,
+          "compute_s": 11.248174828524453,
+          "depth": 1331.5557087510997,
+          "bytes_mb": 2466.0304771913743
+        }
+      },
+      "predicted_ratio": 0.01794993402390886,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 10.383866,
+        "sysed_t": 0.120472
+      },
+      "measured_ratio": 0.01160184463089181,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 0.8815042653052737,
+          "latency_s": 0.05542666705812507,
+          "bandwidth_s": 0.0955981367064932,
+          "compute_s": 0.8095235982471487,
+          "depth": 215.03713126865097,
+          "bytes_mb": 211.181529876585
+        },
+        "sysed_v": {
+          "seconds": 29.167861836301586,
+          "latency_s": 6.638839754919796,
+          "bandwidth_s": 3.158348605002425,
+          "compute_s": 22.50938908138179,
+          "depth": 2628.2668565751815,
+          "bytes_mb": 4934.919695316289
+        }
+      },
+      "predicted_ratio": 0.0302217649772386,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 9.500003,
+        "sysed_t": 0.14979
+      },
+      "measured_ratio": 0.01576736344188523,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 3.3360618998685974,
+          "latency_s": 0.0844980557218427,
+          "bandwidth_s": 0.38202828675684253,
+          "compute_s": 3.2350098441467545,
+          "depth": 327.82450153729883,
+          "bytes_mb": 843.9214490250725
+        },
+        "sysed_v": {
+          "seconds": 58.30950696068989,
+          "latency_s": 13.205068308851445,
+          "bandwidth_s": 6.325961691917596,
+          "compute_s": 45.084805651838444,
+          "depth": 5227.787483384561,
+          "bytes_mb": 9884.315143621243
+        }
+      },
+      "predicted_ratio": 0.057213001339861215,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 16.801802,
+        "sysed_t": 0.285592
+      },
+      "measured_ratio": 0.016997700603780478,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 13.112411252888236,
+          "latency_s": 0.15890242514305888,
+          "bandwidth_s": 1.5277488869582396,
+          "compute_s": 12.936954827745177,
+          "depth": 616.4888395429132,
+          "bytes_mb": 3374.8811256190224
+        },
+        "sysed_v": {
+          "seconds": 116.86636549992751,
+          "latency_s": 26.399141448207825,
+          "bandwidth_s": 12.690927416609055,
+          "compute_s": 90.44759105171968,
+          "depth": 10451.222061648179,
+          "bytes_mb": 19829.57408845165
+        }
+      },
+      "predicted_ratio": 0.11220004315866544,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 21.109526,
+        "sysed_t": 1.178408
+      },
+      "measured_ratio": 0.05582351778055083,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 52.13404629449949,
+          "latency_s": 0.37275753236061515,
+          "bandwidth_s": 6.110631287763829,
+          "compute_s": 51.744734762138876,
+          "depth": 1446.175905427417,
+          "bytes_mb": 13498.719831994824
+        },
+        "sysed_v": {
+          "seconds": 235.07435574024677,
+          "latency_s": 53.03375185289291,
+          "bandwidth_s": 25.539817069436445,
+          "compute_s": 182.02097088735385,
+          "depth": 20995.664516754856,
+          "bytes_mb": 39905.96417099445
+        }
+      },
+      "predicted_ratio": 0.2217768336760082,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 44.479557,
+        "sysed_t": 5.805074
+      },
+      "measured_ratio": 0.1305110570233422,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 208.05306172000985,
+          "latency_s": 1.060653220296223,
+          "bandwidth_s": 24.442160890986184,
+          "compute_s": 206.97585449971362,
+          "depth": 4114.983596689524,
+          "bytes_mb": 53994.07465749802
+        },
+        "sysed_v": {
+          "seconds": 475.8674288682615,
+          "latency_s": 107.28882916615247,
+          "bandwidth_s": 51.71342918886914,
+          "compute_s": 368.55896670210905,
+          "depth": 42474.84262128599,
+          "bytes_mb": 80802.23310760803
+        }
+      },
+      "predicted_ratio": 0.43720803126789953,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 102.992594,
+        "sysed_t": 28.060641
+      },
+      "measured_ratio": 0.27245299793109395,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 25.0,
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1662.0686909245865,
+          "latency_s": 6.252498207508037,
+          "bandwidth_s": 195.53643718772818,
+          "compute_s": 1655.7996387170783,
+          "depth": 24257.624518445868,
+          "bytes_mb": 431950.7196955279
+        },
+        "sysed_v": {
+          "seconds": 1949.6978726710774,
+          "latency_s": 439.2830571238582,
+          "bandwidth_s": 211.9273206639846,
+          "compute_s": 1510.395182547219,
+          "depth": 173908.86695797447,
+          "bytes_mb": 331136.43853747594
+        }
+      },
+      "predicted_ratio": 0.852474998419914,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 501.6073,
+        "sysed_t": 282.266083
+      },
+      "measured_ratio": 0.5627232358859211,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.1741737319671697,
+          "latency_s": 2.156571336634507,
+          "bandwidth_s": 0.00025793112700105993,
+          "compute_s": 0.0010483953326625446,
+          "depth": 163.90117546334307,
+          "bytes_mb": 0.27349632641537047
+        },
+        "sysed_v": {
+          "seconds": 0.6066083253984659,
+          "latency_s": 0.5812277063275599,
+          "bandwidth_s": 0.001680130808327147,
+          "compute_s": 0.005747619070905929,
+          "depth": 37.678596745825544,
+          "bytes_mb": 1.2600981062453602
+        }
+      },
+      "predicted_ratio": 3.584147531339945,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.200216,
+        "sysed_t": 4.3474
+      },
+      "measured_ratio": 21.71354936668398,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.7087296282966737,
+          "latency_s": 2.6910665958078637,
+          "bandwidth_s": 0.0002728493639828489,
+          "compute_s": 0.0011090324888100346,
+          "depth": 204.52324985055563,
+          "bytes_mb": 0.2893148243940826
+        },
+        "sysed_v": {
+          "seconds": 0.6200977507963755,
+          "latency_s": 0.5935910103001838,
+          "bandwidth_s": 0.002009316037410469,
+          "compute_s": 0.006873740496191663,
+          "depth": 38.480058788600275,
+          "bytes_mb": 1.5069870280578517
+        }
+      },
+      "predicted_ratio": 4.368230048920387,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.209204,
+        "sysed_t": 3.431488
+      },
+      "measured_ratio": 16.4025926846523,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 3.7779834482029644,
+          "latency_s": 3.760077867089564,
+          "bandwidth_s": 0.00033252231191000507,
+          "compute_s": 0.0013515811133999953,
+          "depth": 285.76897586491754,
+          "bytes_mb": 0.3525888163089314
+        },
+        "sysed_v": {
+          "seconds": 0.6470913076466542,
+          "latency_s": 0.6183270254934169,
+          "bandwidth_s": 0.002669235430517796,
+          "compute_s": 0.009131282153237328,
+          "depth": 40.083592707265865,
+          "bytes_mb": 2.001926572888347
+        }
+      },
+      "predicted_ratio": 5.838408588646876,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.208471,
+        "sysed_t": 3.481401
+      },
+      "measured_ratio": 16.69968964508253,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 5.917059197004668,
+          "latency_s": 5.898183421392908,
+          "bandwidth_s": 0.0005712141036186294,
+          "compute_s": 0.0023217756117598375,
+          "depth": 448.2667368533881,
+          "bytes_mb": 0.6056847839683264
+        },
+        "sysed_v": {
+          "seconds": 0.7011372455650497,
+          "latency_s": 0.6678366848718242,
+          "bandwidth_s": 0.0039952699564951835,
+          "compute_s": 0.013667560693225451,
+          "depth": 43.29309987706152,
+          "bytes_mb": 2.9964524673713875
+        }
+      },
+      "predicted_ratio": 8.439231027066723,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.357578,
+        "sysed_t": 6.174528
+      },
+      "measured_ratio": 17.26763950802342,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 10.197483130564567,
+          "latency_s": 10.174726576959369,
+          "bandwidth_s": 0.0015259812704531272,
+          "compute_s": 0.006202553605199207,
+          "depth": 773.2874946693166,
+          "bytes_mb": 1.6180686546059064
+        },
+        "sysed_v": {
+          "seconds": 0.8094644182731925,
+          "latency_s": 0.7670065195964036,
+          "bandwidth_s": 0.0066721219675008915,
+          "compute_s": 0.02282489867678887,
+          "depth": 49.72187154651079,
+          "bytes_mb": 5.0040914756256685
+        }
+      },
+      "predicted_ratio": 12.597815173048087,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.400585,
+        "sysed_t": 12.129807
+      },
+      "measured_ratio": 30.280232659735134,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 18.767420741510342,
+          "latency_s": 18.729141075931388,
+          "bandwidth_s": 0.005345049937791118,
+          "compute_s": 0.021725665578956683,
+          "depth": 1423.429953657123,
+          "bytes_mb": 5.667604137156227
+        },
+        "sysed_v": {
+          "seconds": 1.0270599511748857,
+          "latency_s": 0.9659482529166213,
+          "bandwidth_s": 0.012124957825716032,
+          "compute_s": 0.04147869825826438,
+          "depth": 62.6184442048411,
+          "bytes_mb": 9.093718369287025
+        }
+      },
+      "predicted_ratio": 18.27295545896976,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.559887,
+        "sysed_t": 26.75146
+      },
+      "measured_ratio": 47.78010562845717,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 36.04061220618286,
+          "latency_s": 35.85745016218216,
+          "bandwidth_s": 0.0409896908329457,
+          "compute_s": 0.16660804400069312,
+          "depth": 2725.1953741866587,
+          "bytes_mb": 43.463268640959214
+        },
+        "sysed_v": {
+          "seconds": 1.6756090586175885,
+          "latency_s": 1.500313738774813,
+          "bandwidth_s": 0.045502851883031756,
+          "compute_s": 0.15566231984277537,
+          "depth": 97.25915633426433,
+          "bytes_mb": 34.127138912273814
+        }
+      },
+      "predicted_ratio": 21.50896238047143,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 1.73524,
+        "sysed_t": 52.853146
+      },
+      "measured_ratio": 30.458695050828705,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.174386772838091,
+          "latency_s": 2.156602466036986,
+          "bandwidth_s": 0.000302685837946427,
+          "compute_s": 0.001230306801105015,
+          "depth": 163.90354132324813,
+          "bytes_mb": 0.32095182035150704
+        },
+        "sysed_v": {
+          "seconds": 0.6346926598970309,
+          "latency_s": 0.599192844417976,
+          "bandwidth_s": 0.004638151065254994,
+          "compute_s": 0.015866815479054937,
+          "depth": 38.84320260721643,
+          "bytes_mb": 3.4786132989412457
+        }
+      },
+      "predicted_ratio": 3.425889269289567,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.319123,
+        "sysed_t": 2.177345
+      },
+      "measured_ratio": 6.822902141180673,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.709581791780359,
+          "latency_s": 2.691191113417779,
+          "bandwidth_s": 0.00045186820776431727,
+          "compute_s": 0.0018366783625799164,
+          "depth": 204.53271329017588,
+          "bytes_mb": 0.4791368001386289
+        },
+        "sysed_v": {
+          "seconds": 0.6763105379568841,
+          "latency_s": 0.6295495082249718,
+          "bandwidth_s": 0.007930003356088214,
+          "compute_s": 0.027128029731912275,
+          "depth": 40.811100010730414,
+          "bytes_mb": 5.947502517066161
+        }
+      },
+      "predicted_ratio": 4.006416638081572,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.420684,
+        "sysed_t": 3.749862
+      },
+      "measured_ratio": 8.913726217303248,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 3.781392102137705,
+          "latency_s": 3.760575937529225,
+          "bandwidth_s": 0.0010485976870358783,
+          "compute_s": 0.004262164608479522,
+          "depth": 285.8068296233985,
+          "bytes_mb": 1.1118767192871164
+        },
+        "sysed_v": {
+          "seconds": 0.7596933546211853,
+          "latency_s": 0.6903569083188164,
+          "bandwidth_s": 0.014529197287161488,
+          "compute_s": 0.049703446302368934,
+          "depth": 44.75299314891959,
+          "bytes_mb": 10.896897965371116
+        }
+      },
+      "predicted_ratio": 4.977524259144355,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 0.711133,
+        "sysed_t": 3.62766
+      },
+      "measured_ratio": 5.101239852460791,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 5.93069381274363,
+          "latency_s": 5.900175703151552,
+          "bandwidth_s": 0.0034355156041221226,
+          "compute_s": 0.013964109592077946,
+          "depth": 448.4181518873121,
+          "bytes_mb": 3.6428363958810666
+        },
+        "sysed_v": {
+          "seconds": 0.9270472301281675,
+          "latency_s": 0.8123479984259173,
+          "bandwidth_s": 0.027789542546935362,
+          "compute_s": 0.09506623170225016,
+          "depth": 52.661172749942814,
+          "bytes_mb": 20.84215691020152
+        }
+      },
+      "predicted_ratio": 6.39740200930614,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 1.14656,
+        "sysed_t": 5.840582
+      },
+      "measured_ratio": 5.094004674853475,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 10.252021593520416,
+          "latency_s": 10.182695703993945,
+          "bandwidth_s": 0.0129831872724671,
+          "compute_s": 0.05277188952647164,
+          "depth": 773.8931548050125,
+          "bytes_mb": 13.766675102256867
+        },
+        "sysed_v": {
+          "seconds": 1.264107949855651,
+          "latency_s": 1.0578353383177665,
+          "bandwidth_s": 0.05455806265699243,
+          "compute_s": 0.18663961153788436,
+          "depth": 68.57510525056871,
+          "bytes_mb": 40.918546992744325
+        }
+      },
+      "predicted_ratio": 8.110083948677879,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 2.083705,
+        "sysed_t": 10.80577
+      },
+      "measured_ratio": 5.185844445350949,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 18.98557459333374,
+          "latency_s": 18.761017584069695,
+          "bandwidth_s": 0.05117387394584701,
+          "compute_s": 0.2080030092640464,
+          "depth": 1425.8525941999064,
+          "bytes_mb": 54.26202992776007
+        },
+        "sysed_v": {
+          "seconds": 1.9476412641646932,
+          "latency_s": 1.5548306568120536,
+          "bandwidth_s": 0.10908642123914387,
+          "compute_s": 0.37317760735263955,
+          "depth": 100.79326344613827,
+          "bytes_mb": 81.8148159293579
+        }
+      },
+      "predicted_ratio": 9.747983338952462,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 4.03003,
+        "sysed_t": 27.491549
+      },
+      "measured_ratio": 6.821673535929013,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 37.78584302077003,
+          "latency_s": 36.112462227288624,
+          "bandwidth_s": 0.4076202828973928,
+          "compute_s": 1.656826793481411,
+          "depth": 2744.576498528926,
+          "bytes_mb": 432.21867496578994
+        },
+        "sysed_v": {
+          "seconds": 5.4482883091759415,
+          "latency_s": 3.913641485978192,
+          "bandwidth_s": 0.44286536181230113,
+          "compute_s": 1.5150138231977497,
+          "depth": 253.7052479649036,
+          "bytes_mb": 332.14902135922586
+        }
+      },
+      "predicted_ratio": 6.935360406153905,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 16.508316,
+        "sysed_t": 46.624309
+      },
+      "measured_ratio": 2.824292253673845,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.176517181547304,
+          "latency_s": 2.156913760061774,
+          "bandwidth_s": 0.0007502329474000978,
+          "compute_s": 0.0030494214855297194,
+          "depth": 163.92719992229874,
+          "bytes_mb": 0.7955067597128727
+        },
+        "sysed_v": {
+          "seconds": 0.9155360048826815,
+          "latency_s": 0.7788442253221365,
+          "bandwidth_s": 0.03421835363453347,
+          "compute_s": 0.117058779560545,
+          "depth": 50.48926122112529,
+          "bytes_mb": 25.6637652259001
+        }
+      },
+      "predicted_ratio": 2.3773146768009488,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 1.454885,
+        "sysed_t": 2.176166
+      },
+      "measured_ratio": 1.4957649573677643,
+      "measured_faster": "sysed_v",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.7181034266172106,
+          "latency_s": 2.6924362895169316,
+          "bandwidth_s": 0.0022420566455790005,
+          "compute_s": 0.009113137100278734,
+          "depth": 204.62734768637836,
+          "bytes_mb": 2.3773565575840916
+        },
+        "sysed_v": {
+          "seconds": 1.23843840956197,
+          "latency_s": 0.9891344874728517,
+          "bandwidth_s": 0.06713687654286567,
+          "compute_s": 0.22967092208911838,
+          "depth": 64.12151223203178,
+          "bytes_mb": 50.35265740714925
+        }
+      },
+      "predicted_ratio": 2.1947828859560254,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 2.672273,
+        "sysed_t": 2.597959
+      },
+      "measured_ratio": 0.9721907155444073,
+      "measured_faster": "sysed_t",
+      "tie": true,
+      "correct": false,
+      "selection_error": 1.0286047624308159
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 3.8154786414851105,
+          "latency_s": 3.7655566419258357,
+          "bandwidth_s": 0.008209351438294613,
+          "compute_s": 0.033367999559274795,
+          "depth": 286.18536720820845,
+          "bytes_mb": 8.704755749068967
+        },
+        "sysed_v": {
+          "seconds": 1.8857138243664961,
+          "latency_s": 1.4106557365728114,
+          "bandwidth_s": 0.13312881585359837,
+          "compute_s": 0.45542508779368485,
+          "depth": 91.4469975654569,
+          "bytes_mb": 99.84661189019877
+        }
+      },
+      "predicted_ratio": 2.023360380659519,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 4.991572,
+        "sysed_t": 3.677246
+      },
+      "measured_ratio": 0.7366909662927831,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.3574212875613978
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 6.067039970133254,
+          "latency_s": 5.920098520737994,
+          "bandwidth_s": 0.03207853060915705,
+          "compute_s": 0.13038744939525904,
+          "depth": 449.93230222655177,
+          "bytes_mb": 34.01435251500847
+        },
+        "sysed_v": {
+          "seconds": 3.1861470757593464,
+          "latency_s": 2.2574611339668493,
+          "bandwidth_s": 0.26573226845133713,
+          "compute_s": 0.9090529417924973,
+          "depth": 146.34190147875577,
+          "bytes_mb": 199.29920133850285
+        }
+      },
+      "predicted_ratio": 1.9041933174686583,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 9.679509,
+        "sysed_t": 6.342232
+      },
+      "measured_ratio": 0.6552224911408213,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.5261991362031535
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 10.797406223078909,
+          "latency_s": 10.262386974339714,
+          "bandwidth_s": 0.12755524729260684,
+          "compute_s": 0.5184652487391961,
+          "depth": 779.9497561619711,
+          "bytes_mb": 135.2527395787665
+        },
+        "sysed_v": {
+          "seconds": 5.810543265680234,
+          "latency_s": 3.9661235255313954,
+          "bandwidth_s": 0.5334174695519078,
+          "compute_s": 1.8247867401488391,
+          "depth": 257.1074422911479,
+          "bytes_mb": 400.06310216393086
+        }
+      },
+      "predicted_ratio": 1.858243838722173,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 19.227522,
+        "sysed_t": 12.501666
+      },
+      "measured_ratio": 0.6501964215669601,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.5379967757897228
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 21.167113111567712,
+          "latency_s": 19.07978266545277,
+          "bandwidth_s": 0.509462114026406,
+          "compute_s": 2.070776446114944,
+          "depth": 1450.0789996277408,
+          "bytes_mb": 540.2062878337986
+        },
+        "sysed_v": {
+          "seconds": 11.153454394062765,
+          "latency_s": 7.443654695766374,
+          "bandwidth_s": 1.0787010553734222,
+          "compute_s": 3.690166698296391,
+          "depth": 482.5414558591099,
+          "bytes_mb": 809.0257915300666
+        }
+      },
+      "predicted_ratio": 1.8978078327764933,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 38.951356,
+        "sysed_t": 21.72766
+      },
+      "measured_ratio": 0.557815240116416,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 1.7927082805971741
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 55.23815116664181,
+          "latency_s": 38.66258287835323,
+          "bandwidth_s": 4.073926203541864,
+          "compute_s": 16.55901428828859,
+          "depth": 2938.387741951601,
+          "bytes_mb": 4319.772738214097
+        },
+        "sysed_v": {
+          "seconds": 43.17508081475947,
+          "latency_s": 28.04691895801198,
+          "bandwidth_s": 4.416490461104995,
+          "compute_s": 15.108528856747492,
+          "depth": 1818.166164271296,
+          "bytes_mb": 3312.367845828746
+        }
+      },
+      "predicted_ratio": 1.2793989061338031,
+      "predicted_faster": "sysed_v",
+      "measured_seconds": {
+        "sysed_v": 164.188166,
+        "sysed_t": 43.551136
+      },
+      "measured_ratio": 0.2652513701870572,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": false,
+      "selection_error": 3.770008800688919
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.1978212686394323,
+          "latency_s": 2.1600267003096554,
+          "bandwidth_s": 0.005225704041936806,
+          "compute_s": 0.021240568329776763,
+          "depth": 164.16378591280494,
+          "bytes_mb": 5.5410561533265295
+        },
+        "sysed_v": {
+          "seconds": 3.723969454739187,
+          "latency_s": 2.5753580343637417,
+          "bandwidth_s": 0.33002037932731826,
+          "compute_s": 1.1289784203754458,
+          "depth": 166.94984736021388,
+          "bytes_mb": 247.5152844954887
+        }
+      },
+      "predicted_ratio": 0.59018241028869,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 5.077482,
+        "sysed_t": 2.232884
+      },
+      "measured_ratio": 0.4397620710423001,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.8033197749857255,
+          "latency_s": 2.7048880505084583,
+          "bandwidth_s": 0.020143941023725836,
+          "compute_s": 0.08187772447726692,
+          "depth": 205.57369164840316,
+          "bytes_mb": 21.35955413203872
+        },
+        "sysed_v": {
+          "seconds": 6.859717125612829,
+          "latency_s": 4.58498427995165,
+          "bandwidth_s": 0.6592056084106401,
+          "compute_s": 2.2550998456611793,
+          "depth": 297.2256344450454,
+          "bytes_mb": 494.40420630798013
+        }
+      },
+      "predicted_ratio": 0.40866404891809355,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 8.900999,
+        "sysed_t": 2.646366
+      },
+      "measured_ratio": 0.2973111220437166,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 4.15634403495917,
+          "latency_s": 3.8153636858919415,
+          "bandwidth_s": 0.07981688895088195,
+          "compute_s": 0.3244263490672275,
+          "depth": 289.9707430563076,
+          "bytes_mb": 84.63354604688747
+        },
+        "sysed_v": {
+          "seconds": 13.145918521819608,
+          "latency_s": 8.613644019112762,
+          "bandwidth_s": 1.3191250015179674,
+          "compute_s": 4.512641502706845,
+          "depth": 558.38704173083,
+          "bytes_mb": 989.3437511384756
+        }
+      },
+      "predicted_ratio": 0.31616992209867006,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 16.756504,
+        "sysed_t": 3.57008
+      },
+      "measured_ratio": 0.213056375005192,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 7.430501544029487,
+          "latency_s": 6.119326696602417,
+          "bandwidth_s": 0.3185086806595064,
+          "compute_s": 1.29462084742707,
+          "depth": 465.07380561894826,
+          "bytes_mb": 337.7295137062825
+        },
+        "sysed_v": {
+          "seconds": 25.77714553207114,
+          "latency_s": 16.70859248937617,
+          "bandwidth_s": 2.6451595274953545,
+          "compute_s": 9.048920042694968,
+          "depth": 1083.1491887668853,
+          "bytes_mb": 1983.869645621516
+        }
+      },
+      "predicted_ratio": 0.28825928514019067,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 33.229549,
+        "sysed_t": 5.656858
+      },
+      "measured_ratio": 0.17023577419001384,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 16.251252518663843,
+          "latency_s": 11.059299677797403,
+          "bandwidth_s": 1.2732758474940042,
+          "compute_s": 5.17539884086644,
+          "depth": 840.5157697315572,
+          "bytes_mb": 1350.1133843438627
+        },
+        "sysed_v": {
+          "seconds": 51.27489642392608,
+          "latency_s": 33.04900539766769,
+          "bandwidth_s": 5.322011538501062,
+          "compute_s": 18.206258026258386,
+          "depth": 2142.4308126969404,
+          "bytes_mb": 3991.5086538757964
+        }
+      },
+      "predicted_ratio": 0.31694364400667274,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 66.555659,
+        "sysed_t": 10.461807
+      },
+      "measured_ratio": 0.1571888424994785,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 42.98249829390744,
+          "latency_s": 22.267433479283525,
+          "bandwidth_s": 5.0923445148319955,
+          "compute_s": 20.698510814623916,
+          "depth": 1692.3430539060848,
+          "bytes_mb": 5399.648866894183
+        },
+        "sysed_v": {
+          "seconds": 103.21158569304349,
+          "latency_s": 66.33189508530958,
+          "bandwidth_s": 10.774847396716206,
+          "compute_s": 36.86005760773391,
+          "depth": 4300.0233799888265,
+          "bytes_mb": 8081.135547537155
+        }
+      },
+      "predicted_ratio": 0.41645032391750647,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 137.992966,
+        "sysed_t": 21.618813
+      },
+      "measured_ratio": 0.15666605064492925,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 229.76123262535967,
+          "latency_s": 64.16378938899928,
+          "bandwidth_s": 40.73698540998658,
+          "compute_s": 165.58088923636038,
+          "depth": 4876.500176178353,
+          "bytes_mb": 43195.31337069717
+        },
+        "sysed_v": {
+          "seconds": 420.4430058705948,
+          "latency_s": 269.37969367834984,
+          "bandwidth_s": 44.15274145403193,
+          "compute_s": 151.04367919224492,
+          "depth": 17462.77532733522,
+          "bytes_mb": 33114.55609052395
+        }
+      },
+      "predicted_ratio": 0.5464741461202384,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 400.160319,
+        "sysed_t": 61.886152
+      },
+      "measured_ratio": 0.15465339530579492,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 2.4108621395607193,
+          "latency_s": 2.191156102788472,
+          "bandwidth_s": 0.049980414987303885,
+          "compute_s": 0.2031520367722472,
+          "depth": 166.5296458178669,
+          "bytes_mb": 52.99655008946309
+        },
+        "sysed_v": {
+          "seconds": 31.808303953304247,
+          "latency_s": 20.540496124779793,
+          "bandwidth_s": 3.2880406362551655,
+          "compute_s": 11.248174828524453,
+          "depth": 1331.5557087510997,
+          "bytes_mb": 2466.0304771913743
+        }
+      },
+      "predicted_ratio": 0.07579348283077127,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 25.364351,
+        "sysed_t": 2.272122
+      },
+      "measured_ratio": 0.08957934701345208,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 3.655483258670871,
+          "latency_s": 2.8294056604237223,
+          "bandwidth_s": 0.19916278480519417,
+          "compute_s": 0.8095235982471487,
+          "depth": 215.03713126865097,
+          "bytes_mb": 211.181529876585
+        },
+        "sysed_v": {
+          "seconds": 63.07250428612142,
+          "latency_s": 40.54348220473963,
+          "bandwidth_s": 6.579892927088386,
+          "compute_s": 22.50938908138179,
+          "depth": 2628.2668565751815,
+          "bytes_mb": 4934.919695316289
+        }
+      },
+      "predicted_ratio": 0.057956843477915146,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 43.596255,
+        "sysed_t": 2.715293
+      },
+      "measured_ratio": 0.06228271212745223,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 7.5649979696997525,
+          "latency_s": 4.313434125552997,
+          "bandwidth_s": 0.7958922640767553,
+          "compute_s": 3.2350098441467545,
+          "depth": 327.82450153729883,
+          "bytes_mb": 843.9214490250725
+        },
+        "sysed_v": {
+          "seconds": 125.7479654963507,
+          "latency_s": 80.64352684451227,
+          "bandwidth_s": 13.179086858161657,
+          "compute_s": 45.084805651838444,
+          "depth": 5227.787483384561,
+          "bytes_mb": 9884.315143621243
+        }
+      },
+      "predicted_ratio": 0.0601600029061249,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 82.985535,
+        "sysed_t": 3.808355
+      },
+      "measured_ratio": 0.045891793069719924,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 21.065117282991814,
+          "latency_s": 8.111608455246639,
+          "bandwidth_s": 3.1828101811629996,
+          "compute_s": 12.936954827745177,
+          "depth": 616.4888395429132,
+          "bytes_mb": 3374.8811256190224
+        },
+        "sysed_v": {
+          "seconds": 251.687130095189,
+          "latency_s": 161.2199060434693,
+          "bandwidth_s": 26.43943211793553,
+          "compute_s": 90.44759105171968,
+          "depth": 10451.222061648179,
+          "bytes_mb": 19829.57408845165
+        }
+      },
+      "predicted_ratio": 0.08369564735004491,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 162.42866,
+        "sysed_t": 6.543141
+      },
+      "measured_ratio": 0.04028316800741938,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 70.78971547451317,
+          "latency_s": 19.028426712374294,
+          "bandwidth_s": 12.730481849507978,
+          "compute_s": 51.744734762138876,
+          "depth": 1446.175905427417,
+          "bytes_mb": 13498.719831994824
+        },
+        "sysed_v": {
+          "seconds": 505.9184280063844,
+          "latency_s": 323.87782411903055,
+          "bandwidth_s": 53.2079522279926,
+          "compute_s": 182.02097088735385,
+          "depth": 20995.664516754856,
+          "bytes_mb": 39905.96417099445
+        }
+      },
+      "predicted_ratio": 0.13992318040966845,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 324.973501,
+        "sysed_t": 15.43756
+      },
+      "measured_ratio": 0.04750405787701441,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 261.1363501173047,
+          "latency_s": 54.14394161759108,
+          "bandwidth_s": 50.92116852288788,
+          "compute_s": 206.97585449971362,
+          "depth": 4114.983596689524,
+          "bytes_mb": 53994.07465749802
+        },
+        "sysed_v": {
+          "seconds": 1023.7928986828507,
+          "latency_s": 655.2142989807417,
+          "bandwidth_s": 107.73631081014403,
+          "compute_s": 368.55896670210905,
+          "depth": 42474.84262128599,
+          "bytes_mb": 80802.23310760803
+        }
+      },
+      "predicted_ratio": 0.25506755365588757,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 728.610819,
+        "sysed_t": 54.647858
+      },
+      "measured_ratio": 0.07500280887264728,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 12.0,
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "feasible": {
+        "sysed_t": true,
+        "sysed_v": true
+      },
+      "predicted": {
+        "sysed_t": {
+          "seconds": 1974.992047212538,
+          "latency_s": 319.1758544954597,
+          "bandwidth_s": 407.36757747443374,
+          "compute_s": 1655.7996387170783,
+          "depth": 24257.624518445868,
+          "bytes_mb": 431950.7196955279
+        },
+        "sysed_v": {
+          "seconds": 4193.122256428947,
+          "latency_s": 2682.707440881729,
+          "bandwidth_s": 441.51525138330123,
+          "compute_s": 1510.395182547219,
+          "depth": 173908.86695797447,
+          "bytes_mb": 331136.43853747594
+        }
+      },
+      "predicted_ratio": 0.4710075038199651,
+      "predicted_faster": "sysed_t",
+      "measured_seconds": {
+        "sysed_v": 3072.845296,
+        "sysed_t": 347.463348
+      },
+      "measured_ratio": 0.11307544458951506,
+      "measured_faster": "sysed_t",
+      "tie": false,
+      "correct": true,
+      "selection_error": 1.0
+    }
+  ]
+}

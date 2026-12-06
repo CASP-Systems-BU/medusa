@@ -1,0 +1,22 @@
+# Build outputs and locally built dependencies: the image builds its own.
+.git
+build
+build-*
+cmake-*
+libOTe
+libOTe-install
+secure-join
+secure-join-install
+ntl
+ntl-install
+blaze
+blaze-install
+**/__pycache__
+**/*.pyc
+.DS_Store
+.idea
+.vscode
+doc/_build
+results
+env
+scripts/orchestration/aws/secrets.sh

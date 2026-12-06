@@ -1,0 +1,57 @@
+{
+ "config": {
+  "exp_name": "oblivsm_stable_matching",
+  "approach": "lookup",
+  "protocol": "semi2k",
+  "security": "semihonest",
+  "setting": "lan",
+  "num_parties": 2,
+  "n": 32,
+  "preferences": "valentine",
+  "nodes": [
+   "node",
+   "node"
+  ],
+  "note": "Mondal et al. Algorithm 6 on MP-SPDZ; the circuit is the matching alone, over preference matrices derived from the same Valentine column names and distances"
+ },
+ "raw_data": [
+  {
+   "Overall": 11.7589,
+   "Stable Matching": 11.7589
+  },
+  {
+   "Overall": 13.2393,
+   "Stable Matching": 13.2393
+  },
+  {
+   "Overall": 10.5749,
+   "Stable Matching": 10.5749
+  },
+  {
+   "Overall": 11.6593,
+   "Stable Matching": 11.6593
+  },
+  {
+   "Overall": 12.2672,
+   "Stable Matching": 12.2672
+  }
+ ],
+ "aggregated_data": {
+  "Overall": {
+   "mean": 11.89992,
+   "median": 11.7589,
+   "min": 10.5749,
+   "max": 13.2393,
+   "stdev": 0.969832,
+   "count": 5
+  },
+  "Stable Matching": {
+   "mean": 11.89992,
+   "median": 11.7589,
+   "min": 10.5749,
+   "max": 13.2393,
+   "stdev": 0.969832,
+   "count": 5
+  }
+ }
+}

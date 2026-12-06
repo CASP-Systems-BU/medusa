@@ -1,0 +1,23 @@
+{
+  "system": "imputation-bandwidth",
+  "security": "malicious",
+  "note": "Total megabytes on the wire across both parties for the whole run; independent of the network.",
+  "results": [
+    {
+      "records": 125,
+      "bandwidth_mb": 15121.668
+    },
+    {
+      "records": 250,
+      "bandwidth_mb": 30260.259
+    },
+    {
+      "records": 500,
+      "bandwidth_mb": 60559.183
+    },
+    {
+      "records": 1000,
+      "bandwidth_mb": 121204.883
+    }
+  ]
+}

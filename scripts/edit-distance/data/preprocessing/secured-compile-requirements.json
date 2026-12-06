@@ -1,0 +1,35 @@
+{
+ "source": "MP-SPDZ compile.py 'Program requires at most' (node:$SECURED_ROOT/*results.json, compile output_tail)",
+ "program": "SecurED GC (Ukkonen banded, threshold 10%), compiled with -B 16 -G -l -O; same circuit under yao-party.x (SH) and real-bmr-party.x (Mal)",
+ "per_n": {
+  "1000": {
+   "bit_inputs_per_player": 40000,
+   "bit_triples": 11733654,
+   "bit_mixeds": 132557,
+   "bit_opens": 16,
+   "vm_rounds": 114500
+  },
+  "2000": {
+   "bit_inputs_per_player": 80000,
+   "bit_triples": 32171128,
+   "bit_mixeds": 292173,
+   "bit_opens": 16,
+   "vm_rounds": 238411
+  },
+  "3000": {
+   "bit_inputs_per_player": 120000,
+   "bit_triples": 60397464,
+   "bit_mixeds": 476091,
+   "bit_opens": 16,
+   "vm_rounds": 363010
+  },
+  "4000": {
+   "bit_inputs_per_player": 160000,
+   "bit_triples": 94034209,
+   "bit_mixeds": 685807,
+   "bit_opens": 16,
+   "vm_rounds": 484045
+  }
+ },
+ "secret_sharing_variant": "requirements reported as inf (data-dependent loops); not counted"
+}

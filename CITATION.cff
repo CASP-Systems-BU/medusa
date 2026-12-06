@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use Medusa, please cite the paper below."
+title: "Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes (artifact)"
+type: software
+license: AGPL-3.0-only
+authors:
+  - family-names: "Godel"
+    given-names: "Adam"
+    affiliation: "Boston University"
+  - family-names: "Kalavri"
+    given-names: "Vasiliki"
+    affiliation: "Boston University"
+  - family-names: "Varia"
+    given-names: "Mayank"
+    affiliation: "Boston University"
+  - family-names: "Liagouris"
+    given-names: "John"
+    affiliation: "Boston University"
+repository-code: "https://github.com/CASP-Systems-BU/medusa"
+keywords:
+  - secure multiparty computation
+  - edit distance
+  - garbled circuits
+  - data cleaning
+preferred-citation:
+  type: conference-paper
+  title: "Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes"
+  authors:
+    - family-names: "Godel"
+      given-names: "Adam"
+    - family-names: "Kalavri"
+      given-names: "Vasiliki"
+    - family-names: "Varia"
+      given-names: "Mayank"
+    - family-names: "Liagouris"
+      given-names: "John"
+  conference:
+    name: "36th USENIX Security Symposium (USENIX Security 2027)"
+  year: 2027

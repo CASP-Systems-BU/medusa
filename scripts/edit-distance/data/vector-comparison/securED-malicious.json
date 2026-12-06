@@ -1,0 +1,126 @@
+{
+  "system": "securED",
+  "generated_at": "2026-07-27T13:24:40.138212+00:00",
+  "results": [
+    {
+      "category": "GC",
+      "network": "lan",
+      "m": 1000,
+      "n": 1000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 49.73868,
+        "median": 49.5038,
+        "min": 49.4263,
+        "max": 50.6237,
+        "stdev": 0.502516,
+        "count": 5
+      }
+    },
+    {
+      "category": "GC",
+      "network": "lan",
+      "m": 2000,
+      "n": 2000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 133.5458,
+        "median": 133.599,
+        "min": 133.314,
+        "max": 133.644,
+        "stdev": 0.133031,
+        "count": 5
+      }
+    },
+    {
+      "category": "GC",
+      "network": "lan",
+      "m": 3000,
+      "n": 3000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 254.635,
+        "median": 251.592,
+        "min": 251.092,
+        "max": 265.168,
+        "stdev": 6.010229,
+        "count": 5
+      }
+    },
+    {
+      "category": "GC",
+      "network": "lan",
+      "m": 4000,
+      "n": 4000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 396.124,
+        "median": 394.919,
+        "min": 393.972,
+        "max": 401.842,
+        "stdev": 3.225993,
+        "count": 5
+      }
+    },
+    {
+      "category": "GC",
+      "network": "wan",
+      "m": 1000,
+      "n": 1000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 453.3672,
+        "median": 453.311,
+        "min": 453.122,
+        "max": 453.824,
+        "stdev": 0.267583,
+        "count": 5
+      }
+    },
+    {
+      "category": "GC",
+      "network": "wan",
+      "m": 2000,
+      "n": 2000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1124.828,
+        "median": 1124.91,
+        "min": 1124.55,
+        "max": 1125,
+        "stdev": 0.180333,
+        "count": 5
+      }
+    },
+    {
+      "category": "GC",
+      "network": "wan",
+      "m": 3000,
+      "n": 3000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1887.05,
+        "median": 1887.32,
+        "min": 1886.16,
+        "max": 1887.58,
+        "stdev": 0.565685,
+        "count": 5
+      }
+    },
+    {
+      "category": "GC",
+      "network": "wan",
+      "m": 4000,
+      "n": 4000,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 2604.434,
+        "median": 2603.73,
+        "min": 2603.38,
+        "max": 2605.8,
+        "stdev": 1.173618,
+        "count": 5
+      }
+    }
+  ]
+}

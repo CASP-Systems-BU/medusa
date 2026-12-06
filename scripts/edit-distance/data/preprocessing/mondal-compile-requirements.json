@@ -1,0 +1,62 @@
+{
+ "source": "MP-SPDZ 0.4.3 compile.py -E <protocol> on fixed-iteration copies of OblivSM programs/lookup.mpc (n=32): while_do(n^2) with revealed break replaced by for_range(ITERS)",
+ "semi2k": {
+  "iters1": {
+   "integer_triples": 67087,
+   "integer_bits": 30,
+   "integer_opens": 134,
+   "bit_triples": 163584,
+   "integer_dabits": 672,
+   "bit_opens": 1320,
+   "vm_rounds": 3136,
+   "expected_online_MB": 2.23336,
+   "expected_offline_MB": 140.023
+  },
+  "iters2": {
+   "integer_triples": 134174,
+   "integer_bits": 60,
+   "integer_opens": 140,
+   "bit_triples": 327168,
+   "integer_dabits": 1344,
+   "bit_opens": 2640,
+   "vm_rounds": 6144,
+   "expected_online_MB": 4.46467,
+   "expected_offline_MB": 280.046
+  },
+  "per_iteration_offline_MB": 140.023,
+  "offline_MB": {
+   "valentine_n32": 4620.759,
+   "worst_case_symmetric": 74072.167,
+   "hard_coded_cap": 143383.552
+  }
+ },
+ "spdz2k": {
+  "iters1": {
+   "integer_triples": 112399,
+   "integer_bits": 42430,
+   "integer_opens": 806,
+   "vm_rounds": 1576,
+   "expected_online_MB": 3.62605,
+   "expected_offline_MB": 5515.51
+  },
+  "iters2": {
+   "integer_triples": 224798,
+   "integer_bits": 84860,
+   "integer_opens": 1484,
+   "vm_rounds": 3024,
+   "expected_online_MB": 7.23366,
+   "expected_offline_MB": 11028.7
+  },
+  "per_iteration_offline_MB": 5513.1900000000005,
+  "offline_MB": {
+   "valentine_n32": 181935.27000000002,
+   "worst_case_symmetric": 2916477.5100000002,
+   "hard_coded_cap": 5645506.5600000005
+  }
+ },
+ "iterations": {
+  "valentine_n32": 33,
+  "worst_case_symmetric": 529,
+  "hard_coded_cap": 1024
+ }
+}

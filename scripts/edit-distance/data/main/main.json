@@ -1,0 +1,366 @@
+{
+  "system": "secure-edit-distance-main",
+  "generated_at": "2026-07-26T12:50:05.859413+00:00",
+  "results": {
+    "idash": {
+      "semi-honest": {
+        "lan": {
+          "parties": 2,
+          "experiment": "ed_idash",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 7.05382,
+            "median": 7.065273,
+            "min": 6.939085,
+            "max": 7.186724,
+            "stdev": 0.112819,
+            "count": 5
+          },
+          "samples": [
+            7.186724,
+            6.940229,
+            7.065273,
+            7.137789,
+            6.939085
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 2,
+          "experiment": "ed_idash",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 7.196522,
+            "median": 7.145462,
+            "min": 7.143109,
+            "max": 7.356441,
+            "stdev": 0.091886,
+            "count": 5
+          },
+          "samples": [
+            7.193305,
+            7.144294,
+            7.356441,
+            7.143109,
+            7.145462
+          ],
+          "error": null
+        }
+      },
+      "malicious": {
+        "lan": {
+          "parties": 5,
+          "experiment": "ed_idash",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 91.208945,
+            "median": 91.166389,
+            "min": 89.41806,
+            "max": 92.9953,
+            "stdev": 1.266336,
+            "count": 5
+          },
+          "samples": [
+            91.151314,
+            89.41806,
+            92.9953,
+            91.166389,
+            91.31366
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 5,
+          "experiment": "ed_idash",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 2126.03916,
+            "median": 2126.641602,
+            "min": 2123.438477,
+            "max": 2127.432373,
+            "stdev": 1.596208,
+            "count": 5
+          },
+          "samples": [
+            2127.432373,
+            2127.027588,
+            2126.641602,
+            2125.655762,
+            2123.438477
+          ],
+          "error": null
+        }
+      }
+    },
+    "pgp": {
+      "semi-honest": {
+        "lan": {
+          "parties": 2,
+          "experiment": "ed_pgp",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 204.160736,
+            "median": 203.903839,
+            "min": 202.69191,
+            "max": 205.510071,
+            "stdev": 1.249789,
+            "count": 5
+          },
+          "samples": [
+            202.69191,
+            203.903839,
+            205.510071,
+            205.381622,
+            203.316238
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 2,
+          "experiment": "ed_pgp",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 204.799875,
+            "median": 204.87468,
+            "min": 203.506851,
+            "max": 205.545563,
+            "stdev": 0.781888,
+            "count": 5
+          },
+          "samples": [
+            204.87468,
+            205.259964,
+            204.812317,
+            205.545563,
+            203.506851
+          ],
+          "error": null
+        }
+      },
+      "malicious": {
+        "lan": {
+          "parties": 5,
+          "experiment": "ed_pgp",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 1916.037207,
+            "median": 1900.205688,
+            "min": 1887.022095,
+            "max": 1969.677124,
+            "stdev": 34.525376,
+            "count": 5
+          },
+          "samples": [
+            1969.677124,
+            1931.128906,
+            1892.152222,
+            1900.205688,
+            1887.022095
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 5,
+          "experiment": "ed_pgp",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 19963.621094,
+            "median": 19965.953125,
+            "min": 19945.171875,
+            "max": 19983.060547,
+            "stdev": 14.222264,
+            "count": 5
+          },
+          "samples": [
+            19968.279297,
+            19965.953125,
+            19955.640625,
+            19983.060547,
+            19945.171875
+          ],
+          "error": null
+        }
+      }
+    },
+    "openml": {
+      "semi-honest": {
+        "lan": {
+          "parties": 2,
+          "experiment": "ed_openml",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 8.877448,
+            "median": 8.837511,
+            "min": 8.739786,
+            "max": 9.054175,
+            "stdev": 0.120251,
+            "count": 5
+          },
+          "samples": [
+            8.739786,
+            9.054175,
+            8.932941,
+            8.822829,
+            8.837511
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 2,
+          "experiment": "ed_openml",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 233.7716,
+            "median": 232.034,
+            "min": 231.614,
+            "max": 241.274,
+            "stdev": 4.197645,
+            "count": 5
+          },
+          "samples": [
+            232.034,
+            231.883,
+            241.274,
+            232.053,
+            231.614
+          ],
+          "error": null
+        }
+      },
+      "malicious": {
+        "lan": {
+          "parties": 5,
+          "experiment": "ed_openml",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 47.7158,
+            "median": 47.802711,
+            "min": 46.515839,
+            "max": 48.319248,
+            "stdev": 0.710788,
+            "count": 5
+          },
+          "samples": [
+            47.771328,
+            46.515839,
+            48.319248,
+            47.802711,
+            48.169876
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 5,
+          "experiment": "ed_openml",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 829.1036,
+            "median": 828.883,
+            "min": 827.58,
+            "max": 831.78,
+            "stdev": 1.603159,
+            "count": 5
+          },
+          "samples": [
+            827.58,
+            829.033,
+            828.883,
+            831.78,
+            828.242
+          ],
+          "error": null
+        }
+      }
+    },
+    "valentine": {
+      "semi-honest": {
+        "lan": {
+          "parties": 2,
+          "experiment": "ed_valentine",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 6.539587,
+            "median": 6.491398,
+            "min": 6.385604,
+            "max": 6.781615,
+            "stdev": 0.148358,
+            "count": 5
+          },
+          "samples": [
+            6.781615,
+            6.555959,
+            6.483359,
+            6.385604,
+            6.491398
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 2,
+          "experiment": "ed_valentine",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 12.131838,
+            "median": 11.997135,
+            "min": 11.708709,
+            "max": 12.873219,
+            "stdev": 0.455596,
+            "count": 5
+          },
+          "samples": [
+            11.708709,
+            12.873219,
+            11.857585,
+            11.997135,
+            12.222541
+          ],
+          "error": null
+        }
+      },
+      "malicious": {
+        "lan": {
+          "parties": 5,
+          "experiment": "ed_valentine",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 23.028615,
+            "median": 22.853773,
+            "min": 22.647907,
+            "max": 23.631731,
+            "stdev": 0.429225,
+            "count": 5
+          },
+          "samples": [
+            22.853773,
+            22.691345,
+            23.631731,
+            23.318317,
+            22.647907
+          ],
+          "error": null
+        },
+        "wan": {
+          "parties": 5,
+          "experiment": "ed_valentine",
+          "n_runs": 5,
+          "time_seconds": {
+            "mean": 521.431238,
+            "median": 520.884644,
+            "min": 493.312378,
+            "max": 549.810425,
+            "stdev": 25.330067,
+            "count": 5
+          },
+          "samples": [
+            499.550964,
+            549.810425,
+            543.597778,
+            520.884644,
+            493.312378
+          ],
+          "error": null
+        }
+      }
+    }
+  }
+}

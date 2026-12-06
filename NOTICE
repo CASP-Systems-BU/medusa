@@ -1,0 +1,31 @@
+Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes
+
+This repository contains the artifact for the USENIX Security 2027 paper of the
+same name. It is distributed under the GNU Affero General Public License,
+version 3 (see LICENSE).
+
+Medusa is built on CryptDough, an MPC framework for secure analytics:
+
+  M. Faisal, A. Lanz, S. Buxbaum, A. Godel, V. Kalavri, M. Varia, J. Liagouris.
+  "CryptDough: A unified analytics engine for secure multiparty computation."
+  SOSP 2026. arXiv:2608.17529.
+
+Everything outside the Medusa-specific components listed in README.md is
+CryptDough code.
+
+Third-party dependencies are not vendored. The setup scripts in scripts/setup/
+download them at pinned versions, and each keeps its own license:
+
+  - libOTe (https://github.com/osu-crypto/libOTe), fetched from a fork that
+    tracks upstream master (https://github.com/elimbaum/libOTe, commit
+    587b325d2dfcab27a70f7954adc99a5cd65712d8)
+  - cryptoTools (bundled with libOTe)
+  - secure-join (https://github.com/Visa-Research/secure-join, commit
+    98fda2e6780738926bc53c90e801c449e3ba89e8)
+  - NTL 11.6.0 (https://libntl.org)
+  - Blaze (https://bitbucket.org/blaze-lib/blaze)
+
+Datasets are not included, except the iDASH 2016 secure genome analysis
+sequences (bench/queries/edit-distance/data/idash/idash.txt), the file used in
+SecurED's experiments (https://github.com/asu-crypto/secureED). The others are
+downloaded from their public sources on first use, as described in README.md.

@@ -1,0 +1,7 @@
+*
+!.gitignore
+# The iDASH sequences ship with the repository (the copy SecurED's experiments use); every other
+# dataset is downloaded on first use.
+!idash/
+idash/*
+!idash/idash.txt

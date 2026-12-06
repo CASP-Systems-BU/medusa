@@ -1,0 +1,817 @@
+{
+  "generated_at": "2026-11-07T13:40:11.244873+00:00",
+  "results": [
+    {
+      "label": "main/ed_idash",
+      "binary": "ed_idash",
+      "security": "semihonest",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        3.986075
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 813654,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 142907676,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "main/ed_pgp",
+      "binary": "ed_pgp",
+      "security": "semihonest",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        76.839874
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 814007,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 3296706261,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "main/ed_openml",
+      "binary": "ed_openml",
+      "security": "semihonest",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        11.934872
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 814397,
+          "bool_triple_bits": 17474816,
+          "arith_triples": 861009,
+          "arith_triple_bits": 27552288,
+          "ot_chosen": 12288000,
+          "perms": 35,
+          "perm_elems": 35000,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 479208000,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "main/ed_valentine",
+      "binary": "ed_valentine",
+      "security": "semihonest",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        5.905426
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 815289,
+          "bool_triple_bits": 9392192,
+          "arith_triples": 16384,
+          "arith_triple_bits": 1048576,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 301211406,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "vector/1000",
+      "binary": "ed_idash",
+      "security": "semihonest",
+      "args": "-B 0 -M 1000 -N 1000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        0.293402
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 815537,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 12117720,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "vector/2000",
+      "binary": "ed_idash",
+      "security": "semihonest",
+      "args": "-B 0 -M 2000 -N 2000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        1.098994
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 815781,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 48059440,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "vector/3000",
+      "binary": "ed_idash",
+      "security": "semihonest",
+      "args": "-B 0 -M 3000 -N 3000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        2.995702
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 816023,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 108383880,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "vector/4000",
+      "binary": "ed_idash",
+      "security": "semihonest",
+      "args": "-B 0 -M 4000 -N 4000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        4.779643
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 816269,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 192118880,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "imputation/125",
+      "binary": "ed_openml",
+      "security": "semihonest",
+      "args": "-M 125 -P 2 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        2.968178
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 816520,
+          "bool_triple_bits": 2184352,
+          "arith_triples": 107280,
+          "arith_triple_bits": 3432960,
+          "ot_chosen": 1536000,
+          "perms": 35,
+          "perm_elems": 4375,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 59901000,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "imputation/250",
+      "binary": "ed_openml",
+      "security": "semihonest",
+      "args": "-M 250 -P 1 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        5.721563
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 817311,
+          "bool_triple_bits": 578844608,
+          "arith_triples": 214777,
+          "arith_triple_bits": 6872864,
+          "ot_chosen": 0,
+          "perms": 35,
+          "perm_elems": 8750,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "imputation/500",
+      "binary": "ed_openml",
+      "security": "semihonest",
+      "args": "-M 500 -P 1 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        7.557983
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 817528,
+          "bool_triple_bits": 1157677312,
+          "arith_triples": 430021,
+          "arith_triple_bits": 13760672,
+          "ot_chosen": 0,
+          "perms": 35,
+          "perm_elems": 17500,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "imputation/1000",
+      "binary": "ed_openml",
+      "security": "semihonest",
+      "args": "-M 1000 -P 1 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        8.346996
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 817740,
+          "bool_triple_bits": 2315342720,
+          "arith_triples": 861009,
+          "arith_triple_bits": 27552288,
+          "ot_chosen": 0,
+          "perms": 35,
+          "perm_elems": 35000,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "schema/chothia-table",
+      "binary": "ed_valentine",
+      "security": "semihonest",
+      "args": "-A 1 -N 32 -L 45 -P 0",
+      "returncode": 0,
+      "lan_seconds": [
+        5.036738
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 817966,
+          "bool_triple_bits": 159841984,
+          "arith_triples": 25600,
+          "arith_triple_bits": 851968,
+          "ot_chosen": 0,
+          "perms": 109,
+          "perm_elems": 149504,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 118585344,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "schema/chothia-vector",
+      "binary": "ed_valentine",
+      "security": "semihonest",
+      "args": "-A 2 -N 32 -L 45 -P 0",
+      "returncode": 0,
+      "lan_seconds": [
+        2.380336
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 818210,
+          "bool_triple_bits": 2341056,
+          "arith_triples": 4096,
+          "arith_triple_bits": 262144,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 118585344,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "main/ed_idash",
+      "binary": "ed_idash",
+      "security": "malicious",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        60.0592
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 818578,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 142907676,
+          "gc_auth_bits": 285925560
+        }
+      ]
+    },
+    {
+      "label": "main/ed_pgp",
+      "binary": "ed_pgp",
+      "security": "malicious",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        1214.443115
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 1075217,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 2,
+          "auth_masks": 2,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 3296706261,
+          "gc_auth_bits": 6593942810
+        }
+      ]
+    },
+    {
+      "label": "main/ed_openml",
+      "binary": "ed_openml",
+      "security": "malicious",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        33.337315
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 4004912,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 1088860897,
+          "auth_randoms": 24764674,
+          "auth_masks": 418050,
+          "edabits": 24764640,
+          "edabit_bits": 792468480,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "main/ed_valentine",
+      "binary": "ed_valentine",
+      "security": "malicious",
+      "args": "-G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        22.709661
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 4005264,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 854349705,
+          "auth_randoms": 11050975,
+          "auth_masks": 4590,
+          "edabits": 11050872,
+          "edabit_bits": 707255808,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "vector/1000",
+      "binary": "ed_idash",
+      "security": "malicious",
+      "args": "-B 0 -M 1000 -N 1000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        4.538335
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 4005498,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 12117720,
+          "gc_auth_bits": 24267440
+        }
+      ]
+    },
+    {
+      "label": "vector/2000",
+      "binary": "ed_idash",
+      "security": "malicious",
+      "args": "-B 0 -M 2000 -N 2000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        19.55249
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 4027690,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 48059440,
+          "gc_auth_bits": 96182880
+        }
+      ]
+    },
+    {
+      "label": "vector/3000",
+      "binary": "ed_idash",
+      "security": "malicious",
+      "args": "-B 0 -M 3000 -N 3000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        46.313721
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 4114187,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 108383880,
+          "gc_auth_bits": 216863760
+        }
+      ]
+    },
+    {
+      "label": "vector/4000",
+      "binary": "ed_idash",
+      "security": "malicious",
+      "args": "-B 0 -M 4000 -N 4000 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        74.945946
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 115623,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 0,
+          "auth_randoms": 0,
+          "auth_masks": 0,
+          "edabits": 0,
+          "edabit_bits": 0,
+          "gc_and_gates": 192118880,
+          "gc_auth_bits": 384365760
+        }
+      ]
+    },
+    {
+      "label": "imputation/125",
+      "binary": "ed_openml",
+      "security": "malicious",
+      "args": "-M 125 -P 1 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        11.215084
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 460463,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 135873977,
+          "auth_randoms": 3088702,
+          "auth_masks": 52258,
+          "edabits": 3088668,
+          "edabit_bits": 98837376,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "imputation/250",
+      "binary": "ed_openml",
+      "security": "malicious",
+      "args": "-M 250 -P 1 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        14.635405
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 460686,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 271886417,
+          "auth_randoms": 6181466,
+          "auth_masks": 104514,
+          "edabits": 6181432,
+          "edabit_bits": 197805824,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "imputation/500",
+      "binary": "ed_openml",
+      "security": "malicious",
+      "args": "-M 500 -P 1 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        20.421579
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 460917,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 544084353,
+          "auth_randoms": 12372114,
+          "auth_masks": 209026,
+          "edabits": 12372080,
+          "edabit_bits": 395906560,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "imputation/1000",
+      "binary": "ed_openml",
+      "security": "malicious",
+      "args": "-M 1000 -P 1 -G -16",
+      "returncode": 0,
+      "lan_seconds": [
+        32.634972
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 461144,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 1088860897,
+          "auth_randoms": 24764674,
+          "auth_masks": 418050,
+          "edabits": 24764640,
+          "edabit_bits": 792468480,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "schema/chothia-table",
+      "binary": "ed_valentine",
+      "security": "malicious",
+      "args": "-A 1 -N 32 -L 45 -P 0",
+      "returncode": 0,
+      "lan_seconds": [
+        49.972561
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 461399,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 364996477,
+          "auth_randoms": 4786239,
+          "auth_masks": 2880,
+          "edabits": 4786174,
+          "edabit_bits": 306315136,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    },
+    {
+      "label": "schema/chothia-vector",
+      "binary": "ed_valentine",
+      "security": "malicious",
+      "args": "-A 2 -N 32 -L 45 -P 0",
+      "returncode": 0,
+      "lan_seconds": [
+        14.923588
+      ],
+      "party0_counts": [
+        {
+          "host": "control-host",
+          "pid": 461655,
+          "bool_triple_bits": 0,
+          "arith_triples": 0,
+          "arith_triple_bits": 0,
+          "ot_chosen": 0,
+          "perms": 0,
+          "perm_elems": 0,
+          "auth_triples": 335885121,
+          "auth_randoms": 4343619,
+          "auth_masks": 2880,
+          "edabits": 4343554,
+          "edabit_bits": 277987456,
+          "gc_and_gates": 0,
+          "gc_auth_bits": 0
+        }
+      ]
+    }
+  ]
+}

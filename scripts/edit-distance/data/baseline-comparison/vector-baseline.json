@@ -1,0 +1,366 @@
+{
+  "system": "secure-edit-distance-baseline",
+  "generated_at": "2026-06-22T18:55:35.270074+00:00",
+  "results": [
+    {
+      "category": "naive",
+      "network": "lan",
+      "m": 25,
+      "n": 25,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 2.397698,
+        "median": 2.449511,
+        "min": 2.109616,
+        "max": 2.545737,
+        "stdev": 0.174281,
+        "count": 5
+      }
+    },
+    {
+      "category": "naive",
+      "network": "lan",
+      "m": 50,
+      "n": 50,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 10.425816,
+        "median": 9.872939,
+        "min": 9.414142,
+        "max": 13.094937,
+        "stdev": 1.507685,
+        "count": 5
+      }
+    },
+    {
+      "category": "naive",
+      "network": "lan",
+      "m": 75,
+      "n": 75,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 27.626608,
+        "median": 21.914896,
+        "min": 21.145805,
+        "max": 51.497887,
+        "stdev": 13.348553,
+        "count": 5
+      }
+    },
+    {
+      "category": "naive",
+      "network": "lan",
+      "m": 100,
+      "n": 100,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 40.4022,
+        "median": 37.862289,
+        "min": 34.528885,
+        "max": 52.412018,
+        "stdev": 6.961656,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "lan",
+      "m": 25,
+      "n": 25,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.190861,
+        "median": 0.153542,
+        "min": 0.150552,
+        "max": 0.304293,
+        "stdev": 0.065871,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "lan",
+      "m": 50,
+      "n": 50,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.26864,
+        "median": 0.271876,
+        "min": 0.225481,
+        "max": 0.300869,
+        "stdev": 0.027206,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "lan",
+      "m": 75,
+      "n": 75,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.416676,
+        "median": 0.414446,
+        "min": 0.395426,
+        "max": 0.441264,
+        "stdev": 0.018095,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "lan",
+      "m": 100,
+      "n": 100,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.583068,
+        "median": 0.588002,
+        "min": 0.51571,
+        "max": 0.633726,
+        "stdev": 0.044343,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 25,
+      "n": 25,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.002192,
+        "median": 0.002196,
+        "min": 0.002112,
+        "max": 0.002261,
+        "stdev": 6.2e-05,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 50,
+      "n": 50,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.003959,
+        "median": 0.003942,
+        "min": 0.003813,
+        "max": 0.004202,
+        "stdev": 0.000147,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 75,
+      "n": 75,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.005894,
+        "median": 0.006019,
+        "min": 0.005488,
+        "max": 0.00638,
+        "stdev": 0.000374,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "lan",
+      "m": 100,
+      "n": 100,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.007669,
+        "median": 0.007605,
+        "min": 0.007578,
+        "max": 0.00784,
+        "stdev": 0.000117,
+        "count": 5
+      }
+    },
+    {
+      "category": "naive",
+      "network": "wan",
+      "m": 25,
+      "n": 25,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 296.478015,
+        "median": 296.644562,
+        "min": 295.928253,
+        "max": 296.718689,
+        "stdev": 0.331621,
+        "count": 5
+      }
+    },
+    {
+      "category": "naive",
+      "network": "wan",
+      "m": 50,
+      "n": 50,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1185.452734,
+        "median": 1185.997681,
+        "min": 1183.74646,
+        "max": 1186.662842,
+        "stdev": 1.234386,
+        "count": 5
+      }
+    },
+    {
+      "category": "naive",
+      "network": "wan",
+      "m": 75,
+      "n": 75,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 2667.569385,
+        "median": 2667.316406,
+        "min": 2665.806152,
+        "max": 2670.196533,
+        "stdev": 1.76144,
+        "count": 5
+      }
+    },
+    {
+      "category": "naive",
+      "network": "wan",
+      "m": 100,
+      "n": 100,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 4739.848731,
+        "median": 4740.449707,
+        "min": 4733.294434,
+        "max": 4745.715332,
+        "stdev": 5.67105,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "wan",
+      "m": 25,
+      "n": 25,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 13.888478,
+        "median": 13.887404,
+        "min": 13.885622,
+        "max": 13.895281,
+        "stdev": 0.003932,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "wan",
+      "m": 50,
+      "n": 50,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 29.686628,
+        "median": 29.701786,
+        "min": 29.620934,
+        "max": 29.726185,
+        "stdev": 0.043302,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "wan",
+      "m": 75,
+      "n": 75,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 47.502196,
+        "median": 47.502693,
+        "min": 47.495255,
+        "max": 47.510227,
+        "stdev": 0.005645,
+        "count": 5
+      }
+    },
+    {
+      "category": "myers",
+      "network": "wan",
+      "m": 100,
+      "n": 100,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 63.281525,
+        "median": 63.311615,
+        "min": 63.135979,
+        "max": 63.33823,
+        "stdev": 0.082208,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 25,
+      "n": 25,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.002092,
+        "median": 0.002084,
+        "min": 0.001987,
+        "max": 0.002188,
+        "stdev": 7.6e-05,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 50,
+      "n": 50,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.013301,
+        "median": 0.013301,
+        "min": 0.01328,
+        "max": 0.013328,
+        "stdev": 2e-05,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 75,
+      "n": 75,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.028554,
+        "median": 0.028494,
+        "min": 0.028373,
+        "max": 0.028717,
+        "stdev": 0.00015,
+        "count": 5
+      }
+    },
+    {
+      "category": "ours",
+      "network": "wan",
+      "m": 100,
+      "n": 100,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.042215,
+        "median": 0.042306,
+        "min": 0.041917,
+        "max": 0.04235,
+        "stdev": 0.000176,
+        "count": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pandas
+scipy
+sphinx_rtd_theme
+breathe
+myst_parser

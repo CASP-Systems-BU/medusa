@@ -1,0 +1,11 @@
+{
+ "rounds": {
+  "avg": 187531.0,
+  "min": 187531.0,
+  "max": 187531.0,
+  "num_runs": 5
+ },
+ "threads": 1,
+ "phase": "whole run (this circuit is the stable matching; no distance kernel)",
+ "source": "MP-SPDZ virtual machine accounting, via OblivSM programs/lookup.mpc"
+}

@@ -1,0 +1,2166 @@
+{
+  "system": "secure-edit-distance-network-ladder",
+  "generated_at": "2026-08-11T12:47:56.581796+00:00",
+  "results": [
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.001303,
+        "median": 0.00131,
+        "min": 0.001269,
+        "max": 0.001331,
+        "stdev": 3.2e-05,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.585163,
+        "median": 1.437294,
+        "min": 1.356324,
+        "max": 1.961871,
+        "stdev": 0.328741,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.040939,
+        "median": 0.040818,
+        "min": 0.040713,
+        "max": 0.041286,
+        "stdev": 0.000305,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.627317,
+        "median": 1.479151,
+        "min": 1.398715,
+        "max": 2.004086,
+        "stdev": 0.32876,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.346697,
+        "median": 0.349609,
+        "min": 0.335731,
+        "max": 0.35475,
+        "stdev": 0.009838,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.583645,
+        "median": 1.583176,
+        "min": 1.56802,
+        "max": 1.599738,
+        "stdev": 0.015864,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.003847,
+        "median": 0.003892,
+        "min": 0.003339,
+        "max": 0.004309,
+        "stdev": 0.000487,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 3.897888,
+        "median": 3.742314,
+        "min": 3.694566,
+        "max": 4.256784,
+        "stdev": 0.311729,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.2155,
+        "median": 0.263892,
+        "min": 0.092716,
+        "max": 0.289892,
+        "stdev": 0.107126,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 6.611898,
+        "median": 6.958397,
+        "min": 4.992597,
+        "max": 7.8847,
+        "stdev": 1.476859,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.374209,
+        "median": 1.372013,
+        "min": 1.343595,
+        "max": 1.407018,
+        "stdev": 0.031768,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 5.011313,
+        "median": 4.832712,
+        "min": 4.825839,
+        "max": 5.375388,
+        "stdev": 0.315317,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.031876,
+        "median": 0.027499,
+        "min": 0.027485,
+        "max": 0.040643,
+        "stdev": 0.007593,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 24.629734,
+        "median": 24.677572,
+        "min": 24.069273,
+        "max": 25.142357,
+        "stdev": 0.538139,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.105167,
+        "median": 0.336421,
+        "min": 0.324915,
+        "max": 2.654166,
+        "stdev": 1.341485,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 26.28702,
+        "median": 26.140757,
+        "min": 26.060024,
+        "max": 26.66028,
+        "stdev": 0.325763,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 50.013864,
+        "median": 48.069,
+        "min": 47.552948,
+        "max": 54.419643,
+        "stdev": 3.824231,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 32.622985,
+        "median": 32.809742,
+        "min": 31.472689,
+        "max": 33.586525,
+        "stdev": 1.069221,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 2,
+      "time_seconds": {
+        "mean": 0.00141,
+        "median": 0.00141,
+        "min": 0.001374,
+        "max": 0.001447,
+        "stdev": 5.2e-05,
+        "count": 2
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.097773,
+        "median": 0.110153,
+        "min": 0.072519,
+        "max": 0.110646,
+        "stdev": 0.021872,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.032278,
+        "median": 0.032149,
+        "min": 0.031471,
+        "max": 0.033215,
+        "stdev": 0.000879,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.056387,
+        "median": 0.03135,
+        "min": 0.028839,
+        "max": 0.108972,
+        "stdev": 0.045557,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.60762,
+        "median": 0.609666,
+        "min": 0.602616,
+        "max": 0.610577,
+        "stdev": 0.004357,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.08177,
+        "median": 0.081704,
+        "min": 0.08156,
+        "max": 0.082047,
+        "stdev": 0.00025,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.004012,
+        "median": 0.004246,
+        "min": 0.003365,
+        "max": 0.004424,
+        "stdev": 0.000567,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.125364,
+        "median": 0.151876,
+        "min": 0.070844,
+        "max": 0.153371,
+        "stdev": 0.047221,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.041765,
+        "median": 0.041016,
+        "min": 0.040972,
+        "max": 0.043307,
+        "stdev": 0.001336,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.28274,
+        "median": 0.278021,
+        "min": 0.182073,
+        "max": 0.388126,
+        "stdev": 0.103108,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 4.554233,
+        "median": 4.577473,
+        "min": 4.502614,
+        "max": 4.582613,
+        "stdev": 0.044777,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.187744,
+        "median": 0.188253,
+        "min": 0.186426,
+        "max": 0.188552,
+        "stdev": 0.001151,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.007102,
+        "median": 0.007125,
+        "min": 0.00678,
+        "max": 0.0074,
+        "stdev": 0.000311,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.009379,
+        "median": 1.016569,
+        "min": 0.986023,
+        "max": 1.025546,
+        "stdev": 0.020719,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.774292,
+        "median": 0.775054,
+        "min": 0.772482,
+        "max": 0.775341,
+        "stdev": 0.001574,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.091143,
+        "median": 1.091563,
+        "min": 1.067697,
+        "max": 1.114169,
+        "stdev": 0.023239,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 77.10213,
+        "median": 77.087738,
+        "min": 77.085274,
+        "max": 77.133377,
+        "stdev": 0.027089,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 9.972378,
+        "median": 9.780379,
+        "min": 9.718336,
+        "max": 10.41842,
+        "stdev": 0.387527,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.001357,
+        "median": 0.00131,
+        "min": 0.001277,
+        "max": 0.001483,
+        "stdev": 0.000111,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 4.032927,
+        "median": 4.006138,
+        "min": 4.006039,
+        "max": 4.086604,
+        "stdev": 0.046486,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.121791,
+        "median": 0.121995,
+        "min": 0.121337,
+        "max": 0.122042,
+        "stdev": 0.000394,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 4.448258,
+        "median": 4.367515,
+        "min": 4.242236,
+        "max": 4.735023,
+        "stdev": 0.256124,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 5.21986,
+        "median": 6.747684,
+        "min": 1.306317,
+        "max": 7.605579,
+        "stdev": 3.416264,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 4.686885,
+        "median": 4.666095,
+        "min": 4.664043,
+        "max": 4.730516,
+        "stdev": 0.0378,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.00392,
+        "median": 0.003928,
+        "min": 0.003682,
+        "max": 0.004151,
+        "stdev": 0.000235,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 11.102333,
+        "median": 11.116765,
+        "min": 11.073193,
+        "max": 11.117042,
+        "stdev": 0.025237,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.785239,
+        "median": 0.772754,
+        "min": 0.769251,
+        "max": 0.813712,
+        "stdev": 0.02472,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 13.989646,
+        "median": 13.346229,
+        "min": 13.21438,
+        "max": 15.40833,
+        "stdev": 1.230383,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 5.165769,
+        "median": 5.03336,
+        "min": 4.942585,
+        "max": 5.521361,
+        "stdev": 0.311279,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 14.710112,
+        "median": 14.536613,
+        "min": 14.530959,
+        "max": 15.062763,
+        "stdev": 0.305418,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.094966,
+        "median": 0.081961,
+        "min": 0.081821,
+        "max": 0.121115,
+        "stdev": 0.022646,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 71.501991,
+        "median": 71.647964,
+        "min": 70.752327,
+        "max": 72.105682,
+        "stdev": 0.688385,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.167783,
+        "median": 1.14992,
+        "min": 1.145975,
+        "max": 1.207454,
+        "stdev": 0.034413,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 75.442535,
+        "median": 75.577309,
+        "min": 74.601776,
+        "max": 76.148521,
+        "stdev": 0.78213,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 79.163935,
+        "median": 79.245018,
+        "min": 78.887543,
+        "max": 79.359245,
+        "stdev": 0.246082,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 104.163757,
+        "median": 103.159065,
+        "min": 101.326439,
+        "max": 108.005768,
+        "stdev": 3.451147,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.195747,
+        "median": 0.200058,
+        "min": 0.186693,
+        "max": 0.200491,
+        "stdev": 0.007844,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 2.424363,
+        "median": 2.424181,
+        "min": 2.176107,
+        "max": 2.672801,
+        "stdev": 0.248347,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.433453,
+        "median": 1.427588,
+        "min": 1.409648,
+        "max": 1.463123,
+        "stdev": 0.027216,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 2.256835,
+        "median": 2.254911,
+        "min": 2.254764,
+        "max": 2.260831,
+        "stdev": 0.003461,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 24.155741,
+        "median": 24.14082,
+        "min": 24.012264,
+        "max": 24.314138,
+        "stdev": 0.151489,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 2.274269,
+        "median": 2.274251,
+        "min": 2.273266,
+        "max": 2.27529,
+        "stdev": 0.001012,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.36056,
+        "median": 0.347488,
+        "min": 0.334986,
+        "max": 0.399206,
+        "stdev": 0.034047,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 6.336383,
+        "median": 5.479156,
+        "min": 5.46757,
+        "max": 8.062424,
+        "stdev": 1.494806,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 9.652595,
+        "median": 9.661014,
+        "min": 9.62257,
+        "max": 9.674201,
+        "stdev": 0.026825,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 6.575783,
+        "median": 6.136093,
+        "min": 6.024944,
+        "max": 7.566312,
+        "stdev": 0.859622,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 152.453054,
+        "median": 151.57634,
+        "min": 151.367416,
+        "max": 154.415405,
+        "stdev": 1.702654,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 6.410555,
+        "median": 6.404354,
+        "min": 6.396044,
+        "max": 6.431266,
+        "stdev": 0.018412,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.751381,
+        "median": 1.746289,
+        "min": 1.721165,
+        "max": 1.78669,
+        "stdev": 0.033058,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 49.493457,
+        "median": 48.210236,
+        "min": 44.771259,
+        "max": 55.498875,
+        "stdev": 5.477721,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 163.853963,
+        "median": 163.880188,
+        "min": 163.724014,
+        "max": 163.957687,
+        "stdev": 0.119023,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 43.481728,
+        "median": 43.505493,
+        "min": 43.423725,
+        "max": 43.515965,
+        "stdev": 0.050504,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 2901.679443,
+        "median": 2905.510986,
+        "min": 2891.062744,
+        "max": 2908.4646,
+        "stdev": 9.31218,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "lat13",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 13.0,
+      "bandwidth_gbps": 25.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 787.101095,
+        "median": 806.763916,
+        "min": 732.550415,
+        "max": 821.988953,
+        "stdev": 47.851676,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.047637,
+        "median": 0.047673,
+        "min": 0.046706,
+        "max": 0.048533,
+        "stdev": 0.000914,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.039882,
+        "median": 0.049899,
+        "min": 0.008734,
+        "max": 0.061014,
+        "stdev": 0.027542,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.67477,
+        "median": 0.67605,
+        "min": 0.671097,
+        "max": 0.677163,
+        "stdev": 0.003229,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.068476,
+        "median": 0.091024,
+        "min": 0.023087,
+        "max": 0.091318,
+        "stdev": 0.039309,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 13.054149,
+        "median": 13.037999,
+        "min": 13.037372,
+        "max": 13.087076,
+        "stdev": 0.028517,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.13212,
+        "median": 0.125377,
+        "min": 0.115829,
+        "max": 0.155153,
+        "stdev": 0.020511,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.096328,
+        "median": 0.097067,
+        "min": 0.094643,
+        "max": 0.097274,
+        "stdev": 0.001463,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.088621,
+        "median": 0.091211,
+        "min": 0.080685,
+        "max": 0.093967,
+        "stdev": 0.00701,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 2.188229,
+        "median": 2.173916,
+        "min": 2.081494,
+        "max": 2.309278,
+        "stdev": 0.114565,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.255678,
+        "median": 0.266041,
+        "min": 0.232079,
+        "max": 0.268914,
+        "stdev": 0.020488,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 44.466128,
+        "median": 44.387222,
+        "min": 44.245949,
+        "max": 44.765213,
+        "stdev": 0.268474,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 3.155857,
+        "median": 3.147756,
+        "min": 3.131692,
+        "max": 3.188123,
+        "stdev": 0.029075,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.558697,
+        "median": 0.609451,
+        "min": 0.411646,
+        "max": 0.654995,
+        "stdev": 0.12937,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 1.421371,
+        "median": 1.288174,
+        "min": 1.040826,
+        "max": 1.935113,
+        "stdev": 0.461783,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 8.806936,
+        "median": 8.781561,
+        "min": 8.77549,
+        "max": 8.863758,
+        "stdev": 0.049303,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 4.022539,
+        "median": 4.01895,
+        "min": 4.013172,
+        "max": 4.035496,
+        "stdev": 0.011587,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 918.866252,
+        "median": 917.835938,
+        "min": 915.031616,
+        "max": 923.731201,
+        "stdev": 4.440366,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "bw5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 0.1,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 425.328766,
+        "median": 425.57016,
+        "min": 420.464386,
+        "max": 429.951752,
+        "stdev": 4.748287,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.632685,
+        "median": 0.645889,
+        "min": 0.605855,
+        "max": 0.64631,
+        "stdev": 0.023236,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 6.578487,
+        "median": 6.578874,
+        "min": 6.576451,
+        "max": 6.580135,
+        "stdev": 0.001872,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 4.369224,
+        "median": 4.36967,
+        "min": 4.326983,
+        "max": 4.411019,
+        "stdev": 0.04202,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 6.551765,
+        "median": 6.540825,
+        "min": 6.538919,
+        "max": 6.575552,
+        "stdev": 0.020622,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 72.145688,
+        "median": 72.267654,
+        "min": 71.705963,
+        "max": 72.463448,
+        "stdev": 0.393195,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 6.680575,
+        "median": 6.680657,
+        "min": 6.678852,
+        "max": 6.682215,
+        "stdev": 0.001683,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 0.983676,
+        "median": 0.971641,
+        "min": 0.969516,
+        "max": 1.009871,
+        "stdev": 0.02271,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 16.696126,
+        "median": 16.63056,
+        "min": 16.627733,
+        "max": 16.830084,
+        "stdev": 0.11602,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 29.322701,
+        "median": 29.333881,
+        "min": 29.299314,
+        "max": 29.334908,
+        "stdev": 0.02026,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 17.258558,
+        "median": 17.356573,
+        "min": 16.682325,
+        "max": 17.736776,
+        "stdev": 0.534015,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 457.107819,
+        "median": 456.760956,
+        "min": 456.611359,
+        "max": 457.951141,
+        "stdev": 0.734159,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 18.17993,
+        "median": 18.160223,
+        "min": 18.116663,
+        "max": 18.262905,
+        "stdev": 0.075086,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 5.1983,
+        "median": 5.18742,
+        "min": 5.183724,
+        "max": 5.223757,
+        "stdev": 0.022123,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 137.318268,
+        "median": 137.831833,
+        "min": 130.695618,
+        "max": 143.427353,
+        "stdev": 6.381385,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 497.136607,
+        "median": 497.133087,
+        "min": 497.04248,
+        "max": 497.234253,
+        "stdev": 0.095935,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 130.674555,
+        "median": 130.671921,
+        "min": 130.569778,
+        "max": 130.781967,
+        "stdev": 0.106119,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 8769.229492,
+        "median": 8768.672852,
+        "min": 8765.93457,
+        "max": 8773.081055,
+        "stdev": 3.605613,
+        "count": 3
+      }
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "network": "wan40x5",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rtt_ms": 40.0,
+      "bandwidth_gbps": 5.0,
+      "n_runs": 3,
+      "time_seconds": {
+        "mean": 699.39504,
+        "median": 700.158203,
+        "min": 697.343262,
+        "max": 700.683655,
+        "stdev": 1.79621,
+        "count": 3
+      }
+    }
+  ]
+}

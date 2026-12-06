@@ -1,0 +1,545 @@
+{
+  "config": {
+    "exp_name": "ed_valentine",
+    "protocol": 2,
+    "num_parties": 2,
+    "setting": "lan",
+    "communicator": "nocopy",
+    "comm_cmake_arg": "NOCOPY",
+    "triples_type": "ZERO",
+    "batch_size": -1,
+    "input_size": 1048576,
+    "threads": 16,
+    "num_engines": 1,
+    "node_prefix": "aux0-",
+    "num_comm_threads": 4,
+    "scale_factor": null,
+    "cmake_args": [
+      "-DEXTRA="
+    ],
+    "exp_args": [
+      "-A",
+      "2",
+      "-N",
+      "32",
+      "-L",
+      "45",
+      "-P",
+      "0",
+      "-K",
+      "1"
+    ],
+    "iface": "bond0",
+    "subnet": "192.168.100.87/24"
+  },
+  "raw_data": [
+    {
+      "Addition": 0.010443,
+      "Bit shift": 0.029252,
+      "Edit Distance": 0.00058,
+      "Equality": 0.014881,
+      "Extract Matching": 0.048861,
+      "Flush": 0.000699,
+      "Initialization": 0.000484,
+      "Iteration 0": 0.006428,
+      "Iteration 1": 1.8e-05,
+      "Iteration 10": 1.9e-05,
+      "Iteration 11": 1.7e-05,
+      "Iteration 12": 1.9e-05,
+      "Iteration 13": 1.3e-05,
+      "Iteration 14": 2e-05,
+      "Iteration 15": 2e-05,
+      "Iteration 16": 1.5e-05,
+      "Iteration 17": 1.9e-05,
+      "Iteration 18": 2e-05,
+      "Iteration 19": 0.000355,
+      "Iteration 2": 1.8e-05,
+      "Iteration 20": 1.7e-05,
+      "Iteration 21": 1.5e-05,
+      "Iteration 22": 1.6e-05,
+      "Iteration 23": 1.8e-05,
+      "Iteration 24": 0.000465,
+      "Iteration 25": 1.7e-05,
+      "Iteration 26": 2.1e-05,
+      "Iteration 27": 1.5e-05,
+      "Iteration 28": 1.5e-05,
+      "Iteration 29": 1.2e-05,
+      "Iteration 3": 1.8e-05,
+      "Iteration 30": 1.5e-05,
+      "Iteration 31": 1.6e-05,
+      "Iteration 32": 1.6e-05,
+      "Iteration 33": 1.6e-05,
+      "Iteration 34": 1.3e-05,
+      "Iteration 35": 1.5e-05,
+      "Iteration 36": 1.6e-05,
+      "Iteration 37": 1.5e-05,
+      "Iteration 38": 1.7e-05,
+      "Iteration 39": 1.5e-05,
+      "Iteration 4": 1.9e-05,
+      "Iteration 40": 1.5e-05,
+      "Iteration 41": 1.5e-05,
+      "Iteration 42": 1.5e-05,
+      "Iteration 43": 1.7e-05,
+      "Iteration 44": 1.5e-05,
+      "Iteration 5": 1.5e-05,
+      "Iteration 6": 1.9e-05,
+      "Iteration 7": 1.7e-05,
+      "Iteration 8": 1.5e-05,
+      "Iteration 9": 1.5e-05,
+      "Overall": 2.791874,
+      "Stable Matching": 9e-06,
+      "Stable Matching Loop": 0.138912,
+      "Sum": 0.003919
+    }
+  ],
+  "aggregated_data": {
+    "Addition": {
+      "mean": 0.010443,
+      "min": 0.010443,
+      "max": 0.010443,
+      "median": 0.010443,
+      "stdev": null,
+      "count": 1
+    },
+    "Bit shift": {
+      "mean": 0.029252,
+      "min": 0.029252,
+      "max": 0.029252,
+      "median": 0.029252,
+      "stdev": null,
+      "count": 1
+    },
+    "Edit Distance": {
+      "mean": 0.00058,
+      "min": 0.00058,
+      "max": 0.00058,
+      "median": 0.00058,
+      "stdev": null,
+      "count": 1
+    },
+    "Equality": {
+      "mean": 0.014881,
+      "min": 0.014881,
+      "max": 0.014881,
+      "median": 0.014881,
+      "stdev": null,
+      "count": 1
+    },
+    "Extract Matching": {
+      "mean": 0.048861,
+      "min": 0.048861,
+      "max": 0.048861,
+      "median": 0.048861,
+      "stdev": null,
+      "count": 1
+    },
+    "Flush": {
+      "mean": 0.000699,
+      "min": 0.000699,
+      "max": 0.000699,
+      "median": 0.000699,
+      "stdev": null,
+      "count": 1
+    },
+    "Initialization": {
+      "mean": 0.000484,
+      "min": 0.000484,
+      "max": 0.000484,
+      "median": 0.000484,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 0": {
+      "mean": 0.006428,
+      "min": 0.006428,
+      "max": 0.006428,
+      "median": 0.006428,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 1": {
+      "mean": 1.8e-05,
+      "min": 1.8e-05,
+      "max": 1.8e-05,
+      "median": 1.8e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 10": {
+      "mean": 1.9e-05,
+      "min": 1.9e-05,
+      "max": 1.9e-05,
+      "median": 1.9e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 11": {
+      "mean": 1.7e-05,
+      "min": 1.7e-05,
+      "max": 1.7e-05,
+      "median": 1.7e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 12": {
+      "mean": 1.9e-05,
+      "min": 1.9e-05,
+      "max": 1.9e-05,
+      "median": 1.9e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 13": {
+      "mean": 1.3e-05,
+      "min": 1.3e-05,
+      "max": 1.3e-05,
+      "median": 1.3e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 14": {
+      "mean": 2e-05,
+      "min": 2e-05,
+      "max": 2e-05,
+      "median": 2e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 15": {
+      "mean": 2e-05,
+      "min": 2e-05,
+      "max": 2e-05,
+      "median": 2e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 16": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 17": {
+      "mean": 1.9e-05,
+      "min": 1.9e-05,
+      "max": 1.9e-05,
+      "median": 1.9e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 18": {
+      "mean": 2e-05,
+      "min": 2e-05,
+      "max": 2e-05,
+      "median": 2e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 19": {
+      "mean": 0.000355,
+      "min": 0.000355,
+      "max": 0.000355,
+      "median": 0.000355,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 2": {
+      "mean": 1.8e-05,
+      "min": 1.8e-05,
+      "max": 1.8e-05,
+      "median": 1.8e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 20": {
+      "mean": 1.7e-05,
+      "min": 1.7e-05,
+      "max": 1.7e-05,
+      "median": 1.7e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 21": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 22": {
+      "mean": 1.6e-05,
+      "min": 1.6e-05,
+      "max": 1.6e-05,
+      "median": 1.6e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 23": {
+      "mean": 1.8e-05,
+      "min": 1.8e-05,
+      "max": 1.8e-05,
+      "median": 1.8e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 24": {
+      "mean": 0.000465,
+      "min": 0.000465,
+      "max": 0.000465,
+      "median": 0.000465,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 25": {
+      "mean": 1.7e-05,
+      "min": 1.7e-05,
+      "max": 1.7e-05,
+      "median": 1.7e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 26": {
+      "mean": 2.1e-05,
+      "min": 2.1e-05,
+      "max": 2.1e-05,
+      "median": 2.1e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 27": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 28": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 29": {
+      "mean": 1.2e-05,
+      "min": 1.2e-05,
+      "max": 1.2e-05,
+      "median": 1.2e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 3": {
+      "mean": 1.8e-05,
+      "min": 1.8e-05,
+      "max": 1.8e-05,
+      "median": 1.8e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 30": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 31": {
+      "mean": 1.6e-05,
+      "min": 1.6e-05,
+      "max": 1.6e-05,
+      "median": 1.6e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 32": {
+      "mean": 1.6e-05,
+      "min": 1.6e-05,
+      "max": 1.6e-05,
+      "median": 1.6e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 33": {
+      "mean": 1.6e-05,
+      "min": 1.6e-05,
+      "max": 1.6e-05,
+      "median": 1.6e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 34": {
+      "mean": 1.3e-05,
+      "min": 1.3e-05,
+      "max": 1.3e-05,
+      "median": 1.3e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 35": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 36": {
+      "mean": 1.6e-05,
+      "min": 1.6e-05,
+      "max": 1.6e-05,
+      "median": 1.6e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 37": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 38": {
+      "mean": 1.7e-05,
+      "min": 1.7e-05,
+      "max": 1.7e-05,
+      "median": 1.7e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 39": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 4": {
+      "mean": 1.9e-05,
+      "min": 1.9e-05,
+      "max": 1.9e-05,
+      "median": 1.9e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 40": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 41": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 42": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 43": {
+      "mean": 1.7e-05,
+      "min": 1.7e-05,
+      "max": 1.7e-05,
+      "median": 1.7e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 44": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 5": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 6": {
+      "mean": 1.9e-05,
+      "min": 1.9e-05,
+      "max": 1.9e-05,
+      "median": 1.9e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 7": {
+      "mean": 1.7e-05,
+      "min": 1.7e-05,
+      "max": 1.7e-05,
+      "median": 1.7e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 8": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Iteration 9": {
+      "mean": 1.5e-05,
+      "min": 1.5e-05,
+      "max": 1.5e-05,
+      "median": 1.5e-05,
+      "stdev": null,
+      "count": 1
+    },
+    "Overall": {
+      "mean": 2.791874,
+      "min": 2.791874,
+      "max": 2.791874,
+      "median": 2.791874,
+      "stdev": null,
+      "count": 1
+    },
+    "Stable Matching": {
+      "mean": 9e-06,
+      "min": 9e-06,
+      "max": 9e-06,
+      "median": 9e-06,
+      "stdev": null,
+      "count": 1
+    },
+    "Stable Matching Loop": {
+      "mean": 0.138912,
+      "min": 0.138912,
+      "max": 0.138912,
+      "median": 0.138912,
+      "stdev": null,
+      "count": 1
+    },
+    "Sum": {
+      "mean": 0.003919,
+      "min": 0.003919,
+      "max": 0.003919,
+      "median": 0.003919,
+      "stdev": null,
+      "count": 1
+    }
+  }
+}

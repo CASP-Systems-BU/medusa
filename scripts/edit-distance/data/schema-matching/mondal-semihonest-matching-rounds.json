@@ -1,0 +1,16 @@
+{
+  "rounds": {
+    "avg": 71106,
+    "min": 71106,
+    "max": 71106,
+    "num_runs": 1
+  },
+  "rounds_total": {
+    "avg": 71122,
+    "min": 71122,
+    "max": 71122,
+    "num_runs": 1
+  },
+  "threads": 16,
+  "phase": "stable matching only (excludes the distance kernel)"
+}

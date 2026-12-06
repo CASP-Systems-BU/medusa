@@ -1,0 +1,518 @@
+{
+  "system": "secure-edit-distance-cols",
+  "generated_at": "2026-07-16T10:16:33.126717+00:00",
+  "results": [
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 1,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.168149,
+        "median": 0.166616,
+        "min": 0.163115,
+        "max": 0.17498,
+        "stdev": 0.004703,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 2,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.09714,
+        "median": 0.096693,
+        "min": 0.094177,
+        "max": 0.09965,
+        "stdev": 0.002367,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 4,
+      "char_bits": 128,
+      "n_runs": 4,
+      "time_seconds": {
+        "mean": 0.096226,
+        "median": 0.09551,
+        "min": 0.092679,
+        "max": 0.101204,
+        "stdev": 0.003603,
+        "count": 4
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 8,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.128791,
+        "median": 0.128303,
+        "min": 0.125532,
+        "max": 0.132427,
+        "stdev": 0.003148,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 16,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.247914,
+        "median": 0.247676,
+        "min": 0.245847,
+        "max": 0.251332,
+        "stdev": 0.002236,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 32,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.611873,
+        "median": 0.616841,
+        "min": 0.585747,
+        "max": 0.627476,
+        "stdev": 0.017028,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 64,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1.673753,
+        "median": 1.647785,
+        "min": 1.618976,
+        "max": 1.769943,
+        "stdev": 0.065172,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "lan",
+      "rows": 100,
+      "cols": 128,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 5.65574,
+        "median": 5.639779,
+        "min": 5.522656,
+        "max": 5.750537,
+        "stdev": 0.091869,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 1,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.206454,
+        "median": 0.205676,
+        "min": 0.169937,
+        "max": 0.241865,
+        "stdev": 0.031383,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 2,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.168088,
+        "median": 0.162389,
+        "min": 0.131541,
+        "max": 0.20596,
+        "stdev": 0.029566,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 4,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.221353,
+        "median": 0.215379,
+        "min": 0.178905,
+        "max": 0.270378,
+        "stdev": 0.033088,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 8,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.296584,
+        "median": 0.275119,
+        "min": 0.183222,
+        "max": 0.430929,
+        "stdev": 0.092414,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 16,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.339301,
+        "median": 0.353246,
+        "min": 0.308783,
+        "max": 0.362878,
+        "stdev": 0.024996,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 32,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.669085,
+        "median": 0.637347,
+        "min": 0.610732,
+        "max": 0.775173,
+        "stdev": 0.069681,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 64,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1.346775,
+        "median": 1.314563,
+        "min": 1.264686,
+        "max": 1.545106,
+        "stdev": 0.113409,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "lan",
+      "rows": 100,
+      "cols": 128,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 4.290033,
+        "median": 4.273439,
+        "min": 4.224637,
+        "max": 4.368109,
+        "stdev": 0.054439,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 1,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.105518,
+        "median": 0.110651,
+        "min": 0.087254,
+        "max": 0.113107,
+        "stdev": 0.010838,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 2,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.238851,
+        "median": 0.330669,
+        "min": 0.088349,
+        "max": 0.333677,
+        "stdev": 0.127794,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 4,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.581637,
+        "median": 0.673617,
+        "min": 0.188956,
+        "max": 0.70198,
+        "stdev": 0.220814,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 8,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 0.8619,
+        "median": 1.159888,
+        "min": 0.261588,
+        "max": 1.302675,
+        "stdev": 0.50218,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 16,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 2.222138,
+        "median": 2.217471,
+        "min": 2.208727,
+        "max": 2.240064,
+        "stdev": 0.014074,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 32,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 2.782244,
+        "median": 4.035251,
+        "min": 0.741747,
+        "max": 4.304635,
+        "stdev": 1.862449,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 64,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 1.957686,
+        "median": 1.947115,
+        "min": 1.940827,
+        "max": 1.994986,
+        "stdev": 0.02186,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_v",
+      "network": "wan",
+      "rows": 100,
+      "cols": 128,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 6.137856,
+        "median": 6.13328,
+        "min": 6.11886,
+        "max": 6.175324,
+        "stdev": 0.02203,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 1,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 5.264587,
+        "median": 5.071706,
+        "min": 4.096657,
+        "max": 6.848714,
+        "stdev": 1.223481,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 2,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 4.62098,
+        "median": 4.51233,
+        "min": 4.510803,
+        "max": 4.950824,
+        "stdev": 0.19023,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 4,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 5.886375,
+        "median": 6.049121,
+        "min": 5.385988,
+        "max": 6.38739,
+        "stdev": 0.424113,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 8,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 8.885921,
+        "median": 9.617827,
+        "min": 7.159244,
+        "max": 10.334495,
+        "stdev": 1.399982,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 16,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 12.420041,
+        "median": 12.226975,
+        "min": 11.13831,
+        "max": 13.318479,
+        "stdev": 0.903509,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 32,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 19.931841,
+        "median": 19.398481,
+        "min": 18.554501,
+        "max": 21.887585,
+        "stdev": 1.455203,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 64,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 33.260982,
+        "median": 33.288006,
+        "min": 32.36277,
+        "max": 33.724766,
+        "stdev": 0.553418,
+        "count": 5
+      }
+    },
+    {
+      "category": "sysed_t",
+      "network": "wan",
+      "rows": 100,
+      "cols": 128,
+      "char_bits": 128,
+      "n_runs": 5,
+      "time_seconds": {
+        "mean": 58.345564,
+        "median": 58.419899,
+        "min": 57.175194,
+        "max": 59.945259,
+        "stdev": 1.077356,
+        "count": 5
+      }
+    }
+  ]
+}

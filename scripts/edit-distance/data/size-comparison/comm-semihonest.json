@@ -1,0 +1,806 @@
+{
+  "system": "secure-edit-distance-comm",
+  "security": "semihonest",
+  "results": [
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2270,
+      "bandwidth_mb": 0.056
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 208,
+      "bandwidth_mb": 0.003
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 22376,
+      "bandwidth_mb": 0.543
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 208,
+      "bandwidth_mb": 0.008
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 37436,
+      "bandwidth_mb": 3.923
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 210,
+      "bandwidth_mb": 0.066
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 38036,
+      "bandwidth_mb": 36.522
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 454,
+      "bandwidth_mb": 0.637
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 55748,
+      "bandwidth_mb": 362.608
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1524,
+      "bandwidth_mb": 6.357
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4318,
+      "bandwidth_mb": 0.106
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 259,
+      "bandwidth_mb": 0.003
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 21456,
+      "bandwidth_mb": 0.869
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 259,
+      "bandwidth_mb": 0.016
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 17356,
+      "bandwidth_mb": 7.091
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 275,
+      "bandwidth_mb": 0.143
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 19156,
+      "bandwidth_mb": 69.651
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 838,
+      "bandwidth_mb": 1.417
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 37156,
+      "bandwidth_mb": 695.259
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 3611,
+      "bandwidth_mb": 14.152
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 8426,
+      "bandwidth_mb": 0.207
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 361,
+      "bandwidth_mb": 0.005
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 8444,
+      "bandwidth_mb": 1.433
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 361,
+      "bandwidth_mb": 0.036
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 8624,
+      "bandwidth_mb": 13.697
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 436,
+      "bandwidth_mb": 0.347
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 10424,
+      "bandwidth_mb": 136.334
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1804,
+      "bandwidth_mb": 3.456
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 28424,
+      "bandwidth_mb": 1362.71
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 5965,
+      "bandwidth_mb": 34.542
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4201,
+      "bandwidth_mb": 0.309
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 565,
+      "bandwidth_mb": 0.011
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4219,
+      "bandwidth_mb": 2.744
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 585,
+      "bandwidth_mb": 0.096
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4399,
+      "bandwidth_mb": 27.092
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 836,
+      "bandwidth_mb": 0.947
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 6199,
+      "bandwidth_mb": 270.575
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4666,
+      "bandwidth_mb": 9.454
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 24199,
+      "bandwidth_mb": 2705.399
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 10012,
+      "bandwidth_mb": 94.522
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2123,
+      "bandwidth_mb": 0.568
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 973,
+      "bandwidth_mb": 0.031
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2141,
+      "bandwidth_mb": 5.448
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1065,
+      "bandwidth_mb": 0.293
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2321,
+      "bandwidth_mb": 54.241
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2025,
+      "bandwidth_mb": 2.915
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4121,
+      "bandwidth_mb": 542.178
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 6771,
+      "bandwidth_mb": 29.13
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 22121,
+      "bandwidth_mb": 5421.546
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 17209,
+      "bandwidth_mb": 291.282
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1093,
+      "bandwidth_mb": 1.124
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1625,
+      "bandwidth_mb": 0.1
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1111,
+      "bandwidth_mb": 11.003
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1990,
+      "bandwidth_mb": 0.978
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1291,
+      "bandwidth_mb": 109.793
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 3771,
+      "bandwidth_mb": 9.767
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 3091,
+      "bandwidth_mb": 1097.698
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 10085,
+      "bandwidth_mb": 97.65
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 21091,
+      "bandwidth_mb": 10976.746
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 28448,
+      "bandwidth_mb": 976.482
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 1157,
+      "bandwidth_mb": 4.729
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 3729,
+      "bandwidth_mb": 0.86
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 1175,
+      "bandwidth_mb": 46.606
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 5467,
+      "bandwidth_mb": 8.56
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 1355,
+      "bandwidth_mb": 465.376
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 6599,
+      "bandwidth_mb": 85.557
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 3155,
+      "bandwidth_mb": 4653.076
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 19618,
+      "bandwidth_mb": 855.525
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 21155,
+      "bandwidth_mb": 46530.076
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 60768,
+      "bandwidth_mb": 8555.205
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 1221,
+      "bandwidth_mb": 19.934
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 8721,
+      "bandwidth_mb": 7.656
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 1239,
+      "bandwidth_mb": 196.88
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 10983,
+      "bandwidth_mb": 76.426
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 1419,
+      "bandwidth_mb": 1966.347
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 100,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 11744,
+      "bandwidth_mb": 764.118
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 3219,
+      "bandwidth_mb": 19661.017
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 1000,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 39464,
+      "bandwidth_mb": 7641.039
+    },
+    {
+      "category": "sysed_v",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 21219,
+      "bandwidth_mb": 196607.713
+    },
+    {
+      "category": "sysed_t",
+      "security": "semihonest",
+      "rows": 10000,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 131040,
+      "bandwidth_mb": 76410.255
+    }
+  ]
+}

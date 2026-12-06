@@ -1,0 +1,15 @@
+{
+  "rounds": {
+    "avg": 147594,
+    "min": 147594,
+    "max": 147594,
+    "num_runs": 1
+  },
+  "rounds_total": {
+    "avg": 525336,
+    "min": 525336,
+    "max": 525336,
+    "num_runs": 1
+  },
+  "threads": 16
+}

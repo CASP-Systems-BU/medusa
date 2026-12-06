@@ -1,0 +1,10 @@
+{
+ "2pc": {
+  "avg_total_mb": 232.188,
+  "min_total_mb": 232.188,
+  "max_total_mb": 232.188,
+  "num_runs": 5
+ },
+ "phase": "whole run (this circuit is the stable matching; no distance kernel)",
+ "source": "MP-SPDZ virtual machine accounting, via OblivSM programs/lookup.mpc"
+}

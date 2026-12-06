@@ -1,0 +1,756 @@
+{
+  "system": "secure-edit-distance-comm",
+  "security": "malicious",
+  "results": [
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2368,
+      "bandwidth_mb": 1.345
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 244,
+      "bandwidth_mb": 0.276
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 22543,
+      "bandwidth_mb": 3.649
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 244,
+      "bandwidth_mb": 0.32
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 38340,
+      "bandwidth_mb": 27.043
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 244,
+      "bandwidth_mb": 0.765
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 44343,
+      "bandwidth_mb": 262.685
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 733,
+      "bandwidth_mb": 5.217
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 110281,
+      "bandwidth_mb": 2612.931
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 1,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2689,
+      "bandwidth_mb": 49.721
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4416,
+      "bandwidth_mb": 1.489
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 275,
+      "bandwidth_mb": 0.291
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 21647,
+      "bandwidth_mb": 5.814
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 275,
+      "bandwidth_mb": 0.472
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 18573,
+      "bandwidth_mb": 51.335
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 415,
+      "bandwidth_mb": 2.284
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 26385,
+      "bandwidth_mb": 501.76
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2729,
+      "bandwidth_mb": 20.409
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 94689,
+      "bandwidth_mb": 5011.539
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 2,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 3185,
+      "bandwidth_mb": 201.561
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 8524,
+      "bandwidth_mb": 1.777
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 345,
+      "bandwidth_mb": 0.354
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 8707,
+      "bandwidth_mb": 10.979
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 345,
+      "bandwidth_mb": 1.099
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 10441,
+      "bandwidth_mb": 99.323
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1305,
+      "bandwidth_mb": 8.55
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 19621,
+      "bandwidth_mb": 982.698
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4161,
+      "bandwidth_mb": 83.033
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 92101,
+      "bandwidth_mb": 9822.906
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 4,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4305,
+      "bandwidth_mb": 827.801
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4323,
+      "bandwidth_mb": 3.176
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 501,
+      "bandwidth_mb": 0.613
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 4604,
+      "bandwidth_mb": 20.594
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 781,
+      "bandwidth_mb": 3.689
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 7414,
+      "bandwidth_mb": 195.693
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 3401,
+      "bandwidth_mb": 34.444
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 19434,
+      "bandwidth_mb": 1951.23
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 6705,
+      "bandwidth_mb": 341.913
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 101175,
+      "bandwidth_mb": 19501.428
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 8,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 6801,
+      "bandwidth_mb": 3416.601
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2269,
+      "bandwidth_mb": 5.117
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 845,
+      "bandwidth_mb": 1.684
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2754,
+      "bandwidth_mb": 39.989
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2169,
+      "bandwidth_mb": 14.401
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 7778,
+      "bandwidth_mb": 391.472
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 6753,
+      "bandwidth_mb": 141.516
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 25692,
+      "bandwidth_mb": 3909.043
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 12113,
+      "bandwidth_mb": 1412.633
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 128275,
+      "bandwidth_mb": 39081.278
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 16,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 12305,
+      "bandwidth_mb": 14123.801
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 1289,
+      "bandwidth_mb": 9.07
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2017,
+      "bandwidth_mb": 6.113
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 2215,
+      "bandwidth_mb": 80.185
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 5105,
+      "bandwidth_mb": 58.675
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 11771,
+      "bandwidth_mb": 792.25
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 19825,
+      "bandwidth_mb": 584.217
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 42730,
+      "bandwidth_mb": 7913.905
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 23953,
+      "bandwidth_mb": 5839.641
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 194880,
+      "bandwidth_mb": 79131.982
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 32,
+      "elt_bits": 32,
+      "char_bits": 2,
+      "rounds": 24337,
+      "bandwidth_mb": 58393.881
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 1652,
+      "bandwidth_mb": 34.592
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 7377,
+      "bandwidth_mb": 41.189
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 5543,
+      "bandwidth_mb": 336.165
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 14161,
+      "bandwidth_mb": 409.359
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 44555,
+      "bandwidth_mb": 3356.476
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 51153,
+      "bandwidth_mb": 4091.059
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 106530,
+      "bandwidth_mb": 33555.715
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 51729,
+      "bandwidth_mb": 40908.058
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 527680,
+      "bandwidth_mb": 335545.53
+    },
+    {
+      "category": "sysed_t",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 64,
+      "elt_bits": 64,
+      "char_bits": 2,
+      "rounds": 52497,
+      "bandwidth_mb": 409078.042
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 3022,
+      "bandwidth_mb": 143.299
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 18675,
+      "bandwidth_mb": 1419.854
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 100,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 126405,
+      "bandwidth_mb": 14185.341
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 1000,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 312355,
+      "bandwidth_mb": 141825.123
+    },
+    {
+      "category": "sysed_v",
+      "security": "malicious",
+      "rows": 10000,
+      "cols": 128,
+      "elt_bits": 128,
+      "char_bits": 2,
+      "rounds": 1810880,
+      "bandwidth_mb": 1418215.507
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "config": {
+    "exp_name": "ed_openml",
+    "protocol": 2,
+    "num_parties": 2,
+    "setting": "wan",
+    "communicator": "nocopy",
+    "comm_cmake_arg": "NOCOPY",
+    "triples_type": "ZERO",
+    "batch_size": -1,
+    "input_size": 1048576,
+    "threads": 16,
+    "num_engines": 1,
+    "node_prefix": "node",
+    "num_comm_threads": -1,
+    "scale_factor": null,
+    "cmake_args": [],
+    "exp_args": [
+      "-M",
+      "125",
+      "-G",
+      "-16"
+    ],
+    "iface": "bond0",
+    "subnet": "192.168.100.85/24"
+  },
+  "raw_data": [
+    {
+      "Edit Distance": 217.754654,
+      "Overall": 221.911285,
+      "Selection": 4.1566
+    },
+    {
+      "Edit Distance": 220.943619,
+      "Overall": 225.090179,
+      "Selection": 4.146554
+    },
+    {
+      "Edit Distance": 222.982651,
+      "Overall": 227.473083,
+      "Selection": 4.490412
+    },
+    {
+      "Edit Distance": 219.894257,
+      "Overall": 224.097687,
+      "Selection": 4.203401
+    },
+    {
+      "Edit Distance": 223.729797,
+      "Overall": 227.823029,
+      "Selection": 4.09321
+    }
+  ],
+  "aggregated_data": {
+    "Edit Distance": {
+      "mean": 221.060996,
+      "min": 217.754654,
+      "max": 223.729797,
+      "median": 220.943619,
+      "stdev": 2.404278,
+      "count": 5
+    },
+    "Overall": {
+      "mean": 225.279053,
+      "min": 221.911285,
+      "max": 227.823029,
+      "median": 225.090179,
+      "stdev": 2.452486,
+      "count": 5
+    },
+    "Selection": {
+      "mean": 4.218035,
+      "min": 4.09321,
+      "max": 4.490412,
+      "median": 4.1566,
+      "stdev": 0.157217,
+      "count": 5
+    }
+  }
+}
+{
+  "config": {
+    "exp_name": "ed_openml",
+    "protocol": 2,
+    "num_parties": 2,
+    "setting": "wan",
+    "communicator": "nocopy",
+    "comm_cmake_arg": "NOCOPY",
+    "triples_type": "ZERO",
+    "batch_size": -1,
+    "input_size": 1048576,
+    "threads": 16,
+    "num_engines": 1,
+    "node_prefix": "node",
+    "num_comm_threads": -1,
+    "scale_factor": null,
+    "cmake_args": [],
+    "exp_args": [
+      "-M",
+      "250",
+      "-G",
+      "-16"
+    ],
+    "iface": "bond0",
+    "subnet": "192.168.100.85/24"
+  },
+  "raw_data": [
+    {
+      "Edit Distance": 226.177277,
+      "Overall": 231.552322,
+      "Selection": 5.375028
+    },
+    {
+      "Edit Distance": 224.824905,
+      "Overall": 229.134506,
+      "Selection": 4.309581
+    },
+    {
+      "Edit Distance": 231.248718,
+      "Overall": 235.752762,
+      "Selection": 4.504024
+    },
+    {
+      "Edit Distance": 226.033371,
+      "Overall": 230.414505,
+      "Selection": 4.381122
+    },
+    {
+      "Edit Distance": 224.385193,
+      "Overall": 229.789734,
+      "Selection": 5.404527
+    }
+  ],
+  "aggregated_data": {
+    "Edit Distance": {
+      "mean": 226.533893,
+      "min": 224.385193,
+      "max": 231.248718,
+      "median": 226.033371,
+      "stdev": 2.745215,
+      "count": 5
+    },
+    "Overall": {
+      "mean": 231.328766,
+      "min": 229.134506,
+      "max": 235.752762,
+      "median": 230.414505,
+      "stdev": 2.628735,
+      "count": 5
+    },
+    "Selection": {
+      "mean": 4.794856,
+      "min": 4.309581,
+      "max": 5.404527,
+      "median": 4.504024,
+      "stdev": 0.54762,
+      "count": 5
+    }
+  }
+}
+{
+  "config": {
+    "exp_name": "ed_openml",
+    "protocol": 2,
+    "num_parties": 2,
+    "setting": "wan",
+    "communicator": "nocopy",
+    "comm_cmake_arg": "NOCOPY",
+    "triples_type": "ZERO",
+    "batch_size": -1,
+    "input_size": 1048576,
+    "threads": 16,
+    "num_engines": 1,
+    "node_prefix": "node",
+    "num_comm_threads": -1,
+    "scale_factor": null,
+    "cmake_args": [],
+    "exp_args": [
+      "-M",
+      "500",
+      "-G",
+      "-16"
+    ],
+    "iface": "bond0",
+    "subnet": "192.168.100.85/24"
+  },
+  "raw_data": [
+    {
+      "Edit Distance": 252.27652,
+      "Overall": 258.514465,
+      "Selection": 6.23793
+    },
+    {
+      "Edit Distance": 233.542816,
+      "Overall": 239.096146,
+      "Selection": 5.553299
+    },
+    {
+      "Edit Distance": 235.329132,
+      "Overall": 240.794235,
+      "Selection": 5.465071
+    },
+    {
+      "Edit Distance": 236.397705,
+      "Overall": 243.116135,
+      "Selection": 6.718404
+    },
+    {
+      "Edit Distance": 235.345779,
+      "Overall": 242.091263,
+      "Selection": 6.745469
+    }
+  ],
+  "aggregated_data": {
+    "Edit Distance": {
+      "mean": 238.57839,
+      "min": 233.542816,
+      "max": 252.27652,
+      "median": 235.345779,
+      "stdev": 7.725908,
+      "count": 5
+    },
+    "Overall": {
+      "mean": 244.722449,
+      "min": 239.096146,
+      "max": 258.514465,
+      "median": 242.091263,
+      "stdev": 7.855082,
+      "count": 5
+    },
+    "Selection": {
+      "mean": 6.144035,
+      "min": 5.465071,
+      "max": 6.745469,
+      "median": 6.23793,
+      "stdev": 0.614492,
+      "count": 5
+    }
+  }
+}
+{
+  "config": {
+    "exp_name": "ed_openml",
+    "protocol": 2,
+    "num_parties": 2,
+    "setting": "wan",
+    "communicator": "nocopy",
+    "comm_cmake_arg": "NOCOPY",
+    "triples_type": "ZERO",
+    "batch_size": -1,
+    "input_size": 1048576,
+    "threads": 16,
+    "num_engines": 1,
+    "node_prefix": "node",
+    "num_comm_threads": -1,
+    "scale_factor": null,
+    "cmake_args": [],
+    "exp_args": [
+      "-M",
+      "1000",
+      "-G",
+      "-16"
+    ],
+    "iface": "bond0",
+    "subnet": "192.168.100.85/24"
+  },
+  "raw_data": [
+    {
+      "Edit Distance": 237.928223,
+      "Overall": 244.529083,
+      "Selection": 6.600832
+    },
+    {
+      "Edit Distance": 231.50856,
+      "Overall": 237.88324,
+      "Selection": 6.374669
+    },
+    {
+      "Edit Distance": 228.357361,
+      "Overall": 234.012024,
+      "Selection": 5.654635
+    },
+    {
+      "Edit Distance": 236.5784,
+      "Overall": 241.986084,
+      "Selection": 5.407651
+    },
+    {
+      "Edit Distance": 232.276886,
+      "Overall": 238.384277,
+      "Selection": 6.107383
+    }
+  ],
+  "aggregated_data": {
+    "Edit Distance": {
+      "mean": 233.329886,
+      "min": 228.357361,
+      "max": 237.928223,
+      "median": 232.276886,
+      "stdev": 3.900307,
+      "count": 5
+    },
+    "Overall": {
+      "mean": 239.358942,
+      "min": 234.012024,
+      "max": 244.529083,
+      "median": 238.384277,
+      "stdev": 4.04195,
+      "count": 5
+    },
+    "Selection": {
+      "mean": 6.029034,
+      "min": 5.407651,
+      "max": 6.600832,
+      "median": 6.107383,
+      "stdev": 0.494683,
+      "count": 5
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-11-07T18:39:58.312056+00:00",
+  "results": [
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        0.280587,
+        0.278516,
+        0.278283
+      ],
+      "time_seconds": {
+        "mean": 0.27912866666666664,
+        "median": 0.278516,
+        "min": 0.278283,
+        "max": 0.280587,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        0.86383,
+        0.973177,
+        0.858574
+      ],
+      "time_seconds": {
+        "mean": 0.898527,
+        "median": 0.86383,
+        "min": 0.858574,
+        "max": 0.973177,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "all-off (Yao)",
+      "category": "C",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 1 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 0,
+      "samples": [
+        0.629707,
+        0.553328,
+        0.601913
+      ],
+      "time_seconds": {
+        "mean": 0.5949826666666667,
+        "median": 0.601913,
+        "min": 0.553328,
+        "max": 0.629707,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        2.55131,
+        2.444204,
+        2.436069
+      ],
+      "time_seconds": {
+        "mean": 2.4771943333333333,
+        "median": 2.444204,
+        "min": 2.436069,
+        "max": 2.55131,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        15.09332,
+        14.872758,
+        15.147448
+      ],
+      "time_seconds": {
+        "mean": 15.037842,
+        "median": 15.09332,
+        "min": 14.872758,
+        "max": 15.147448,
+        "count": 3
+      }
+    },
+    {
+      "security": "semihonest",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "all-off (Yao)",
+      "category": "C",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 1 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP -DGC_NO_HASH_BATCH",
+      "returncode": 0,
+      "samples": [
+        3.047578,
+        3.063983,
+        3.059443
+      ],
+      "time_seconds": {
+        "mean": 3.0570013333333335,
+        "median": 3.059443,
+        "min": 3.047578,
+        "max": 3.063983,
+        "count": 3
+      }
+    }
+  ]
+}

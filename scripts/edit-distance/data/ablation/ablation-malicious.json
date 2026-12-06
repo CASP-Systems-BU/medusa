@@ -1,0 +1,813 @@
+{
+  "generated_at": "2026-11-07T11:32:56.717007+00:00",
+  "results": [
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        4.70095,
+        4.721759,
+        4.588483
+      ],
+      "time_seconds": {
+        "mean": 4.670397333333333,
+        "median": 4.70095,
+        "min": 4.588483,
+        "max": 4.721759,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-O1 batched equality",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 30",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        4.202348,
+        4.632043,
+        4.365652
+      ],
+      "time_seconds": {
+        "mean": 4.400014333333333,
+        "median": 4.365652,
+        "min": 4.202348,
+        "max": 4.632043,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-O2 lazy score",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 29",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        4.469292,
+        4.500936,
+        4.748216
+      ],
+      "time_seconds": {
+        "mean": 4.572814666666667,
+        "median": 4.500936,
+        "min": 4.469292,
+        "max": 4.748216,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-O3 stacking",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 27",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        4.2704,
+        4.368523,
+        4.445919
+      ],
+      "time_seconds": {
+        "mean": 4.361614,
+        "median": 4.368523,
+        "min": 4.2704,
+        "max": 4.445919,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-O3 -Hyyro",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 19",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        4.346701,
+        4.07165,
+        3.926045
+      ],
+      "time_seconds": {
+        "mean": 4.114798666666667,
+        "median": 4.07165,
+        "min": 3.926045,
+        "max": 4.346701,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-reduced-width equality",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        8.69925,
+        8.662684,
+        8.777212
+      ],
+      "time_seconds": {
+        "mean": 8.713048666666667,
+        "median": 8.69925,
+        "min": 8.662684,
+        "max": 8.777212,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-sharding (1 connection)",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 1 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        4.567612,
+        3.933838,
+        4.454895
+      ],
+      "time_seconds": {
+        "mean": 4.318781666666666,
+        "median": 4.454895,
+        "min": 3.933838,
+        "max": 4.567612,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-multithreading (1 thread)",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 1 -Q 31",
+      "threads": 1,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        4.712949,
+        3.999892,
+        4.244932
+      ],
+      "time_seconds": {
+        "mean": 4.319257666666667,
+        "median": 4.244932,
+        "min": 3.999892,
+        "max": 4.712949,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        26.474932,
+        27.168694,
+        25.561184
+      ],
+      "time_seconds": {
+        "mean": 26.401603333333334,
+        "median": 26.474932,
+        "min": 25.561184,
+        "max": 27.168694,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "-O1 batched equality",
+      "category": "B",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 30",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        15.4073,
+        15.240335,
+        15.268263
+      ],
+      "time_seconds": {
+        "mean": 15.305299333333332,
+        "median": 15.268263,
+        "min": 15.240335,
+        "max": 15.4073,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "-Hyyro",
+      "category": "B",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 23",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        26.973421,
+        26.253599,
+        24.725121
+      ],
+      "time_seconds": {
+        "mean": 25.984047,
+        "median": 26.253599,
+        "min": 24.725121,
+        "max": 26.973421,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "-multithreading (1 thread)",
+      "category": "D",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 1,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        141.215668,
+        141.669754,
+        140.887604
+      ],
+      "time_seconds": {
+        "mean": 141.25767533333334,
+        "median": 141.215668,
+        "min": 140.887604,
+        "max": 141.669754,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "-SIMD across records (1 row; x10^4)",
+      "category": "C",
+      "exp_args": "-B 1 -R 1 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        0.312189,
+        0.204292,
+        0.232853
+      ],
+      "time_seconds": {
+        "mean": 0.249778,
+        "median": 0.232853,
+        "min": 0.204292,
+        "max": 0.312189,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-virtual concat",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        4.452857,
+        5.194806,
+        5.016041
+      ],
+      "time_seconds": {
+        "mean": 4.887901333333334,
+        "median": 5.016041,
+        "min": 4.452857,
+        "max": 5.194806,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "-virtual concat",
+      "category": "D",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        24.684196,
+        23.836359,
+        25.741695
+      ],
+      "time_seconds": {
+        "mean": 24.754083333333334,
+        "median": 24.684196,
+        "min": 23.836359,
+        "max": 25.741695,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "hydra",
+      "arm": "all-off",
+      "category": "C",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        137.24942,
+        138.01532,
+        137.656845
+      ],
+      "time_seconds": {
+        "mean": 137.64052833333332,
+        "median": 137.656845,
+        "min": 137.24942,
+        "max": 138.01532,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "all-off (Yao)",
+      "category": "C",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 1 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "lan",
+      "kernel": "viper",
+      "arm": "-async table shipping",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "-DGC_SYNC_SHIP",
+      "returncode": 0,
+      "samples": [
+        4.754239,
+        4.250225,
+        4.958439
+      ],
+      "time_seconds": {
+        "mean": 4.654301,
+        "median": 4.754239,
+        "min": 4.250225,
+        "max": 4.958439,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        128.69873,
+        128.797562,
+        128.879715
+      ],
+      "time_seconds": {
+        "mean": 128.79200233333333,
+        "median": 128.797562,
+        "min": 128.69873,
+        "max": 128.879715,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-O1 batched equality",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 30",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        139.036194,
+        139.04895,
+        139.092239
+      ],
+      "time_seconds": {
+        "mean": 139.05912766666665,
+        "median": 139.04895,
+        "min": 139.036194,
+        "max": 139.092239,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-O2 lazy score",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 29",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        128.919769,
+        128.695221,
+        128.661957
+      ],
+      "time_seconds": {
+        "mean": 128.75898233333334,
+        "median": 128.695221,
+        "min": 128.661957,
+        "max": 128.919769,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-O3 stacking",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 27",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        117.186996,
+        117.178223,
+        117.195496
+      ],
+      "time_seconds": {
+        "mean": 117.186905,
+        "median": 117.186996,
+        "min": 117.178223,
+        "max": 117.195496,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-O3 -Hyyro",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 19",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        117.168701,
+        117.258003,
+        117.141472
+      ],
+      "time_seconds": {
+        "mean": 117.189392,
+        "median": 117.168701,
+        "min": 117.141472,
+        "max": 117.258003,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-reduced-width equality",
+      "category": "B",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        142.791946,
+        142.872894,
+        142.807541
+      ],
+      "time_seconds": {
+        "mean": 142.824127,
+        "median": 142.807541,
+        "min": 142.791946,
+        "max": 142.872894,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-sharding (1 connection)",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 1 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        128.826019,
+        128.695755,
+        128.493286
+      ],
+      "time_seconds": {
+        "mean": 128.67168666666666,
+        "median": 128.695755,
+        "min": 128.493286,
+        "max": 128.826019,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-multithreading (1 thread)",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 1 -Q 31",
+      "threads": 1,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        128.845596,
+        128.636902,
+        128.961884
+      ],
+      "time_seconds": {
+        "mean": 128.814794,
+        "median": 128.845596,
+        "min": 128.636902,
+        "max": 128.961884,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "full",
+      "category": "-",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        50.075581,
+        47.784065,
+        50.115177
+      ],
+      "time_seconds": {
+        "mean": 49.324941,
+        "median": 50.075581,
+        "min": 47.784065,
+        "max": 50.115177,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "-O1 batched equality",
+      "category": "B",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 30",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        92.67572,
+        92.569374,
+        92.556778
+      ],
+      "time_seconds": {
+        "mean": 92.600624,
+        "median": 92.569374,
+        "min": 92.556778,
+        "max": 92.67572,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "-Hyyro",
+      "category": "B",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 23",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        56.140079,
+        56.979191,
+        50.724503
+      ],
+      "time_seconds": {
+        "mean": 54.614591,
+        "median": 56.140079,
+        "min": 50.724503,
+        "max": 56.979191,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "-multithreading (1 thread)",
+      "category": "D",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 1,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        233.961502,
+        233.505402,
+        233.22699
+      ],
+      "time_seconds": {
+        "mean": 233.56463133333332,
+        "median": 233.505402,
+        "min": 233.22699,
+        "max": 233.961502,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "-SIMD across records (1 row; x10^4)",
+      "category": "C",
+      "exp_args": "-B 1 -R 1 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "",
+      "returncode": 0,
+      "samples": [
+        20.466448,
+        19.747686,
+        21.084234
+      ],
+      "time_seconds": {
+        "mean": 20.432789333333332,
+        "median": 20.466448,
+        "min": 19.747686,
+        "max": 21.084234,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-virtual concat",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        128.879471,
+        128.737518,
+        128.909912
+      ],
+      "time_seconds": {
+        "mean": 128.84230033333333,
+        "median": 128.879471,
+        "min": 128.737518,
+        "max": 128.909912,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "-virtual concat",
+      "category": "D",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 31",
+      "threads": 16,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        52.923733,
+        50.118057,
+        54.571232
+      ],
+      "time_seconds": {
+        "mean": 52.537674,
+        "median": 52.923733,
+        "min": 50.118057,
+        "max": 54.571232,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "hydra",
+      "arm": "all-off",
+      "category": "C",
+      "exp_args": "-B 1 -R 10000 -C 32 -E 2 -W 32 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT",
+      "returncode": 0,
+      "samples": [
+        248.985794,
+        248.525787,
+        248.582245
+      ],
+      "time_seconds": {
+        "mean": 248.697942,
+        "median": 248.582245,
+        "min": 248.525787,
+        "max": 248.985794,
+        "count": 3
+      }
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "all-off (Yao)",
+      "category": "C",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 16 -W 16 -G -16 -S 1 -Q 0",
+      "threads": 1,
+      "extra": "-DCDOUGH_NO_VIRTUAL_CONCAT -DGC_SYNC_SHIP",
+      "returncode": 1,
+      "samples": [],
+      "time_seconds": null
+    },
+    {
+      "security": "malicious",
+      "network": "wan",
+      "kernel": "viper",
+      "arm": "-async table shipping",
+      "category": "D",
+      "exp_args": "-B 0 -M 1000 -N 1000 -E 2 -W 16 -G -16 -S 16 -Q 31",
+      "threads": 16,
+      "extra": "-DGC_SYNC_SHIP",
+      "returncode": 0,
+      "samples": [
+        130.372849,
+        130.086411,
+        130.541534
+      ],
+      "time_seconds": {
+        "mean": 130.333598,
+        "median": 130.372849,
+        "min": 130.086411,
+        "max": 130.541534,
+        "count": 3
+      }
+    }
+  ]
+}
