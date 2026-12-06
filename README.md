@@ -1,12 +1,11 @@
 # Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes
 
-This repository is the artifact for **Medusa** (USENIX Security 2027), which hosts the two private edit distance protocols described in the paper—Medusa-Viper for one-to-one edit distance and Medusa-Hydra for one-to-many edit distance—together with the two secure data cleaning applications built on it: private data imputation and private schema matching.
+This repository is the codebase for **Medusa** (USENIX Security 2027), which hosts the two private edit distance protocols described in the paper—Medusa-Viper for one-to-one edit distance and Medusa-Hydra for one-to-many edit distance—together with the two secure data cleaning applications built on it: private data imputation and private schema matching.
 
 > [!NOTE]
-> **Artifact evaluators:** This repository is set up for both phases of the 
-> artifact evaluation. Start with [Artifact evaluation](#artifact-evaluation), which
-> maps the paper's terms to the code, gives a 5-minute example, and lists the command that
-> reproduces each claim of the paper.
+> **Artifact evaluators:** start with [ARTIFACT.md](./ARTIFACT.md), which covers the
+> CloudLab setup, a 5-minute example, and the command that reproduces each claim of the
+> paper.
 
 Medusa is implemented on top of **CryptDough**, an MPC framework for secure
 mixed-workload analytics. Everything outside `bench/queries/edit-distance/`,
@@ -38,25 +37,18 @@ the PDF from the committed JSON in `scripts/edit-distance/data/`.
 
 ## Table of Contents
 
-- [Artifact evaluation](#artifact-evaluation)
-  - [Repository map](#repository-map)
-  - [Supported environments](#supported-environments)
-  - [Setup](#setup)
-  - [5-minute example](#5-minute-example)
-  - [Claims and how to reproduce them](#claims-and-how-to-reproduce-them)
+- [Repository map](#repository-map)
 - [Quickstart: running an edit distance query](#quickstart-running-an-edit-distance-query)
 - [Reproducing Medusa's figures](#reproducing-medusas-figures)
 - [Building and running](#building-and-running)
   - [Dependencies](#dependencies)
-  - [Single node](#single-node)
-  - [Multi-node](#multi-node)
+  - [Building by hand](#building-by-hand)
+  - [Two-node runs](#two-node-runs)
   - [`run_experiment.py`](#run_experimentpy)
   - [Simulated WAN](#simulated-wan)
   - [Tests](#tests)
 
-## Artifact evaluation
-
-### Repository map
+## Repository map
 
 The paper's names for Medusa's components, and where each lives:
 
@@ -74,107 +66,6 @@ The paper's names for Medusa's components, and where each lives:
 | Security proofs (§5) | [`proofs.pdf`](./proofs.pdf) |
 | Workloads: iDASH, PGP, OpenML, Valentine | `bench/queries/edit-distance/` (`ed_idash`, `ed_pgp`, `ed_openml`, `ed_valentine`) |
 | Experiments, data and figures | `scripts/edit-distance/` (one directory per figure; measurements in `scripts/edit-distance/data/`) |
-
-### Supported environments
-
-- **OS:** Ubuntu 24.04 or 22.04, x86-64. The setup scripts install everything else
-  (GCC with C++20, CMake, OpenMPI, libsodium; libOTe, cryptoTools, secure-join, NTL 11.6.0
-  and Blaze are built at pinned versions by `scripts/setup/setup.sh`).
-- **Hardware for reproducing the paper's numbers:** two machines, ideally identical, with at
-  least 16 cores and 64 GB of RAM each, on a LAN of 10 Gbps or more, with passwordless
-  `sudo` (for `tc` network emulation) and ssh from `node0` to `node1`. The paper used two
-  AMD EPYC 9655P machines (96 cores, 256 GB) on a 25 Gbps LAN, with the WAN emulated at
-  13 ms RTT and 12 Gbps. Plan for about 50 GB of free disk on `node0`, plus up to 250 GB
-  for the malicious SecurED baseline, whose preprocessing files are deleted after each
-  configuration.
-- **For a functional check only:** one machine (or the Docker image) is enough; both parties
-  then run as two local processes.
-
-### Setup
-
-Choose one:
-
-- **CloudLab (recommended for reproducing the numbers).** Create an experiment from the
-  profile in [`cloudlab/profile.py`](./cloudlab/profile.py), backed by this repository.
-  It allocates two AMD EPYC nodes, `node0` and `node1`, on one LAN; each node installs and
-  builds every dependency at boot (about 30-40 minutes) and writes `/local/medusa-ready`
-  when done. Work from `node0` in `/local/repository`. The WAN is emulated on the
-  experiment LAN by `scripts/profiling/comm/cluster-wan-sim.sh`, which is invoked for you.
-- **Docker (functional check).** `docker build -t medusa-ae .` (30-60 minutes), then
-  `docker run --rm -it medusa-ae` for both parties in one container, or
-  `docker compose up -d && docker compose exec node0 bash` for two containers, `node0` and
-  `node1`, that run the cluster scripts unchanged (see
-  [`docker-compose.yml`](./docker-compose.yml)). Containers share the host's cores, so
-  their runtimes are not comparable with the paper's.
-- **Your own machines.** On each node: `./scripts/setup/setup.sh` (set
-  `CDOUGH_ENABLE_THP=1` to enable transparent huge pages, as in the paper's runs), and
-  `sudo apt install python3-numpy python3-matplotlib python3-pandas python3-scipy
-  texlive-latex-recommended texlive-fonts-recommended cm-super dvipng` on `node0` for the
-  drivers and figures. Name the machines `node0` and `node1` (or pass `-x <prefix>` /
-  set `ED_NODE_PREFIX`). See [Multi-Node](#multi-node) for the cluster details.
-
-The two baselines are separate projects. `scripts/edit-distance/competitors/setup_secured.sh`
-(SecurED on MP-SPDZ, for C1) and `.../setup_oblivsm.sh` (Mondal et al.'s stable matching,
-for C4) clone them at the commits we measured, next to this repository, and build them.
-
-### 5-minute example
-
-In the Docker container, or in `build/` on any node after setup:
-
-```bash
-# Semi-honest Medusa-Viper on two iDASH sequences of length 1000, both parties local.
-../scripts/run_experiment.py -p 2 -s same ed_idash -a "-L 1000"
-# The same under malicious security (SPDZ2k + authenticated garbling).
-../scripts/run_experiment.py -p 5 -s same ed_idash -a "-L 1000"
-# Medusa-Hydra: one query against a 1,000-record table.
-../scripts/run_experiment.py -p 2 -s same ed_idash -a "-B 1 -R 1000 -C 32 -E 8 -W 32"
-```
-
-Each run builds the program for that protocol (a minute or two the first time), runs it,
-and checks the secure result against a plaintext oracle: `Edit distance (iDASH)...OK`
-means the two agree. On a cluster, replace `-s same` with `-s lan -c nocopy` (or `-s wan`
-for the emulated WAN) to run the two parties on `node0` and `node1`. The unit tests for
-Medusa's components are `test_yao`, `test_levenshtein`, `test_imputation`,
-`test_schema_matching` and `test_distance_cost`, e.g.
-`../scripts/run_experiment.py -p 2 -s same test_levenshtein` (also `-p 5`).
-
-### Claims and how to reproduce them
-
-Every claim has one command, run on `node0`:
-
-```bash
-scripts/edit-distance/reproduce.sh <quick|full> [C1|C2|...|C7]   # no claim: all of them
-```
-
-`full` uses the paper's grids and repetitions; `quick` uses a reduced grid and one
-repetition and still shows every trend the claim states. Runs never overwrite the committed
-data: each works on a copy in `results/<tier>/data/`, writes its figures to
-`results/<tier>/figures/` and its log to `results/<tier>/logs/`, so each new figure can be
-compared with the committed one (`scripts/edit-distance/<dir>/<dir>.pdf`, the figure in the
-paper). `reproduce.sh <tier> plots` only redraws.
-
-| Claim | Paper | Statement | Full / quick runtime (paper's machines) |
-| --- | --- | --- | --- |
-| C1 | Fig. 5 | Medusa-Viper is faster than SecurED's garbled-circuit and secret-sharing variants at every input size, under semi-honest and malicious security, in LAN and WAN. | Medusa ~7 h, SecurED ~40 h / ~1.5 h (size 1000 only) |
-| C2 | Fig. 6 | Medusa's Myers variant beats the oblivious DP baseline and the unoptimized Myers baseline. | ~13 h / ~1 h (sizes 25, 50) |
-| C3 | Table 2 | Ablation: the contribution of each optimization (O1, O2, O3, Yao sharing, system optimizations) for both protocols, both security models, LAN and WAN. | ~20 h / ~1 h (LAN only, plus every step's round count) |
-| C4 | Fig. 7 | Schema matching needs 28-759x fewer rounds than Chothia et al. and Mondal et al. and is 11-19x faster with malicious security in WAN, at no cost in bandwidth. | Medusa ~4 h, Mondal et al. ~6 h / ~2 h |
-| C5 | Fig. 8 | Imputation's amortized cost per candidate record falls as the candidate set grows (5.9-9.7x over an 8x larger set). | ~5.5 h / ~1.5 h (125 and 1000 records) |
-| C6 | Fig. 9 | The Medusa-Viper/Medusa-Hydra crossover moves with input shape, threat model and network; the cost model picks the faster protocol in 125 of 140 configurations and generalizes to a held-out network. | ~26 h plus the network ladder / ~2 h (a 3x2 subgrid) |
-| C7 | Table 3 | End-to-end workloads finish in seconds to minutes with semi-honest security; malicious security costs more, most in WAN. | ~36 h / ~1 h (iDASH, Valentine) |
-
-**What to compare, and tolerances.** The claims are about relative performance (which
-system wins, by roughly how much, and how that changes with size, threat model and
-network), and those are what should hold on other hardware. Absolute runtimes will differ:
-WAN runs are dominated by round trips and should land close to the paper's numbers on any
-machines, while LAN runs are compute-bound and scale with the core count (the CloudLab nodes
-have a third of the paper's cores, so expect LAN runtimes up to about 3x higher). Speedup
-factors can move by tens of percent between machines, and repeated WAN runs vary by a few
-percent. Bandwidth labels on the figures are deterministic and should match exactly, as
-should every round count. For C6, the exact cells the cost model gets wrong depend on the
-hardware, since it is fitted to the paper's machines; a refit on new measurements
-(`cost-model/fit.py`) should again pick the faster protocol in most cells, with the errors
-near the break-even region.
 
 ## Quickstart: running an edit distance query
 
@@ -295,22 +186,18 @@ pinned versions: libOTe and cryptoTools (oblivious transfer, for the input label
 garbled circuits and for Beaver triples), secure-join, NTL 11.6.0 and Blaze. It builds
 them inside `build/`, where CMake looks for them, so it can be run from any directory, and
 it is idempotent. (secure-join is only needed for 2PC builds with real Beaver triples,
-`-DTRIPLES=REAL`; the paper's experiments time the online phase with `-DTRIPLES=ZERO`.) Set `CDOUGH_ENABLE_THP=1` to also enable transparent
-huge pages system-wide, as in the paper's runs. The experiment drivers and figure scripts
+`-DTRIPLES=REAL`; the paper's experiments time the online phase with `-DTRIPLES=ZERO`.)
+The experiment drivers and figure scripts
 additionally need Python 3 with `numpy`, `matplotlib`, `pandas` and `scipy`, and LaTeX
-(the figures render their text with it); see [Setup](#setup).
+(the figures render their text with it). The CloudLab profile ([`cloudlab/`](./cloudlab);
+see [ARTIFACT.md](./ARTIFACT.md#setup)) runs `setup.sh` on both nodes at boot, with
+transparent huge pages enabled as in the paper's runs (`CDOUGH_ENABLE_THP=1`), and installs
+the Python packages and LaTeX.
 
-### Single node
-
-```bash
-$ cd <this-repository>
-$ ./scripts/setup/setup.sh
-$ mkdir -p build && cd build
-$ ../scripts/run_experiment.py -p 2 -s same ed_idash -a "-L 1000"
-```
+### Building by hand
 
 `run_experiment.py` configures and builds the program it is asked to run, so there is no
-separate build step. To build by hand instead:
+separate build step. To build by hand instead, in `build/`:
 
 ```bash
 $ cmake .. -DPROTOCOL=2      # 2: semi-honest (ABY + Yao); 5: malicious (SPDZ2k + authenticated garbling)
@@ -320,10 +207,10 @@ $ make -j tests-only
 
 Useful CMake options: `-DTRIPLES=ZERO|DUMMY|REAL` (Beaver triples for 2PC: all-zero, to time
 the online phase as in the paper; insecurely generated; or secure), `-DINPUT_OT=LIBOTE|INSECURE`
-(the OT that delivers garbled-circuit input labels; libOTe by default), `-DBOOLEAN_ADDER=AUTO|RCA|PPA`,
-and `-DNO_X86_SSE=1` on non-x86 machines.
+(the OT that delivers garbled-circuit input labels; libOTe by default), and
+`-DBOOLEAN_ADDER=AUTO|RCA|PPA`.
 
-### Multi-node
+### Two-node runs
 
 Distributed runs use two machines named `node0` and `node1` (another prefix can be passed
 with `-x <prefix>`, e.g. `-x aux0-` for `aux0-0`/`aux0-1`). Everything is run from `node0`,
@@ -335,15 +222,7 @@ binary to `node1` before running it.
 > MPC. It is only a convenience for experiments; the parties' own connections do not use
 > ssh (and do not use TLS).
 
-The CloudLab profile ([`cloudlab/`](./cloudlab)) sets all of this up. On other machines:
-
-```bash
-$ cd <this-repository>
-$ ./scripts/setup/_update_hostfile.sh -x node -i <ip-0>,<ip-1>   # only if the names do not resolve
-$ ./scripts/orchestration/deploy.sh ~/<this-repository> node0 node1
-```
-
-`deploy.sh` runs `setup.sh` on every node. Then, in `build/` on `node0`:
+The CloudLab profile ([`cloudlab/`](./cloudlab)) sets all of this up. In `build/` on `node0`:
 
 ```bash
 $ ../scripts/run_experiment.py -p 2 -s lan -c nocopy -n 4 -T 16 ed_idash -a "-L 1000"

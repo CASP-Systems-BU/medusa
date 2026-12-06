@@ -13,8 +13,8 @@ scripts/profiling/comm/cluster-wan-sim.sh, which finds the right interface from 
 names, so nothing here is tied to an IP address or an interface name.
 
 Instructions:
-Wait until `/local/medusa-ready` exists on both nodes, then on node0 follow the
-"Artifact evaluation" section of README.md, e.g. `scripts/edit-distance/reproduce.sh quick C1`.
+Wait until `/local/medusa-ready` exists on both nodes, then on node0 follow
+ARTIFACT.md, e.g. `scripts/edit-distance/reproduce.sh quick C1`.
 """
 
 import geni.portal as portal

@@ -20,9 +20,9 @@
 # Tiers:
 #   full   the paper's grids and repetitions (5 per configuration; 3 for the ablation).
 #   quick  a reduced grid with one repetition per configuration, a few hours in total,
-#          which still shows every trend the claim states (see README.md for the grids).
+#          which still shows every trend the claim states (see ARTIFACT.md for the grids).
 #
-# Claims (see README.md, "Artifact evaluation", for expected runtimes and tolerances):
+# Claims (see ARTIFACT.md for expected runtimes and tolerances):
 #   C1  Fig. 5   Medusa-Viper vs. SecurED (GC and SS), semi-honest and malicious, LAN/WAN
 #   C2  Fig. 6   Medusa vs. the DP and Myers baselines
 #   C3  Table 2  ablation (Appendix C): each optimization's contribution
