@@ -3,6 +3,7 @@ message: "If you use Medusa, please cite the paper below."
 title: "Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes (artifact)"
 type: software
 license: AGPL-3.0-only
+doi: "10.5281/zenodo.25027174"
 authors:
   - family-names: "Godel"
     given-names: "Adam"

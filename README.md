@@ -1,5 +1,7 @@
 # Medusa: Fast bit-parallel private edit distance over mixed secret-sharing modes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25027174.svg)](https://doi.org/10.5281/zenodo.25027174)
+
 This repository is the codebase for **Medusa** (USENIX Security 2027), which hosts the two private edit distance protocols described in the paper—Medusa-Viper for one-to-one edit distance and Medusa-Hydra for one-to-many edit distance—together with the two secure data cleaning applications built on it: private data imputation and private schema matching.
 
 > [!NOTE]
