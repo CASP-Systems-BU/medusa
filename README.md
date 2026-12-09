@@ -27,7 +27,7 @@ CryptDough; our contributions are the additions on top of it:
   mechanism so that concatenation and slicing avoid copying data.
 
 The full security proofs for all four protocols, deferred from the paper for
-space, are in [`proofs.pdf`](./proofs.pdf).
+space, are in the extended version of the paper.
 
 Everything needed to reproduce Medusa's figures is in
 [`scripts/edit-distance/`](./scripts/edit-distance). There is one directory per figure,
@@ -63,7 +63,6 @@ The paper's names for Medusa's components, and where each lives:
 | Π_ED and the cost model (§3.5, Appendix D) | `select_edit_distance_impl` in `include/core/math/distance_cost.h`; coefficients in `distance_cost_coefficients.h`, fitted by `scripts/edit-distance/cost-model/fit.py` |
 | Private imputation, Protocol 3 (§4.1) | `impute` in `include/core/operators/imputation.h` |
 | Private schema matching, Protocol 4 (§4.2), with opening schedule σ | `match` / `stable_matching` in `include/core/operators/schema_matching.h` |
-| Security proofs (§5) | [`proofs.pdf`](./proofs.pdf) |
 | Workloads: iDASH, PGP, OpenML, Valentine | `bench/queries/edit-distance/` (`ed_idash`, `ed_pgp`, `ed_openml`, `ed_valentine`) |
 | Experiments, data and figures | `scripts/edit-distance/` (one directory per figure; measurements in `scripts/edit-distance/data/`) |
 

@@ -3,8 +3,7 @@
 This file is for the artifact evaluation of **Medusa** (USENIX Security 2027): it covers
 the evaluation environment, its setup, a 5-minute example, and the command that reproduces
 each claim of the paper. The [README](./README.md) describes the codebase itself, including
-a [map from the paper's terms to the code](./README.md#repository-map), and the full
-security proofs are in [`proofs.pdf`](./proofs.pdf).
+a [map from the paper's terms to the code](./README.md#repository-map).
 
 - [Environment](#environment)
 - [Setup](#setup)
