@@ -102,7 +102,7 @@ MIN_FREE_GIB = float(os.environ.get("SED_MIN_FREE_GIB", 20))
 MODVAL = 48
 TAU_SS = 4
 GENOMES = (0, 1)
-REPEATS = 5
+REPEATS = int(os.environ.get("SED_REPEATS", 5))  # runs per configuration
 
 # Simulated networks: delay is one-way; loopback RTT = 2 * delay.
 NETWORKS = {

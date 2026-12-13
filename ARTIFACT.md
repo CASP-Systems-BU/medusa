@@ -33,7 +33,7 @@ for you.
 
 The two baselines are separate projects. `scripts/edit-distance/competitors/setup_secured.sh`
 (SecurED on MP-SPDZ, for C1) and `.../setup_oblivsm.sh` (Mondal et al.'s stable matching,
-for C4) clone them at the commits we measured, next to this repository, and build them.
+for C2) clone them at the commits we measured, next to this repository, and build them.
 
 ## 5-minute example
 
@@ -58,10 +58,11 @@ Medusa's components are `test_yao`, `test_levenshtein`, `test_imputation`,
 
 ## Claims and how to reproduce them
 
-Every claim has one command, run on `node0`:
+The artifact supports the paper's three main claims, C1-C3. Each has one command, run on
+`node0`:
 
 ```bash
-scripts/edit-distance/reproduce.sh <quick|full> [C1|C2|...|C7]   # no claim: all of them
+scripts/edit-distance/reproduce.sh <quick|full> [C1|C2|C3]   # no claim: C1-C3
 ```
 
 `full` uses the paper's grids and repetitions; `quick` uses a reduced grid and one
@@ -73,13 +74,28 @@ paper). `reproduce.sh <tier> plots` only redraws.
 
 | Claim | Paper | Statement | Full / quick runtime (paper's machines) |
 | --- | --- | --- | --- |
-| C1 | Fig. 5 | Medusa-Viper is faster than SecurED's garbled-circuit and secret-sharing variants at every input size, under semi-honest and malicious security, in LAN and WAN. | Medusa ~7 h, SecurED ~40 h / ~1.5 h (size 1000 only) |
-| C2 | Fig. 6 | Medusa's Myers variant beats the oblivious DP baseline and the unoptimized Myers baseline. | ~13 h / ~1 h (sizes 25, 50) |
-| C3 | Table 2 | Ablation: the contribution of each optimization (O1, O2, O3, Yao sharing, system optimizations) for both protocols, both security models, LAN and WAN. | ~20 h / ~1 h (LAN only, plus every step's round count) |
-| C4 | Fig. 7 | Schema matching needs 28-759x fewer rounds than Chothia et al. and Mondal et al. and is 11-19x faster with malicious security in WAN, at no cost in bandwidth. | Medusa ~4 h, Mondal et al. ~6 h / ~2 h |
-| C5 | Fig. 8 | Imputation's amortized cost per candidate record falls as the candidate set grows (5.9-9.7x over an 8x larger set). | ~5.5 h / ~1.5 h (125 and 1000 records) |
-| C6 | Fig. 9 | The Medusa-Viper/Medusa-Hydra crossover moves with input shape, threat model and network; the cost model picks the faster protocol in 125 of 140 configurations and generalizes to a held-out network. | ~26 h plus the network ladder / ~2 h (a 3x2 subgrid) |
-| C7 | Table 3 | End-to-end workloads finish in seconds to minutes with semi-honest security; malicious security costs more, most in WAN. | ~36 h / ~1 h (iDASH, Valentine) |
+| C1 | Fig. 5 | Medusa-Viper is faster than SecurED's garbled-circuit and secret-sharing variants at every input size, under semi-honest and malicious security, in LAN and WAN. | Medusa ~7 h, SecurED ~8 h / ~1.5 h (size 1000 only) |
+| C2 | Fig. 7 | Schema matching needs 28-759x fewer rounds than Chothia et al. and Mondal et al. and is 11-19x faster with malicious security in WAN, at no cost in bandwidth. | Medusa ~4 h, Mondal et al. ~6 h / ~2 h |
+| C3 | Fig. 8 | Imputation's amortized cost per candidate record falls as the candidate set grows (5.9-9.7x over an 8x larger set). | ~5.5 h / ~1.5 h (125 and 1000 records) |
+
+SecurED is measured once per configuration in both tiers, rather than the paper's five
+times: its runs are deterministic to within 0.1%, and its WAN runs take hours each.
+
+### Optional experiments
+
+The remaining experiments of the paper are microbenchmarks and appendix results. They are
+not needed to check C1-C3, and some take more than a day, but each still has one command:
+
+```bash
+scripts/edit-distance/reproduce.sh <quick|full> [S1|S2|S3|S4|optional]   # optional: S1-S4
+```
+
+| Experiment | Paper | What it shows | Full / quick runtime (paper's machines) |
+| --- | --- | --- | --- |
+| S1 | Fig. 6 | Medusa's Myers variant beats the oblivious DP baseline and the unoptimized Myers baseline. | ~13 h / ~1 h (sizes 25, 50) |
+| S2 | Table 2 | Ablation: the contribution of each optimization (O1, O2, O3, Yao sharing, system optimizations) for both protocols, both security models, LAN and WAN. | ~20 h / ~1 h (LAN only, plus every step's round count) |
+| S3 | Fig. 9 | The Medusa-Viper/Medusa-Hydra crossover moves with input shape, threat model and network; the cost model picks the faster protocol in 125 of 140 configurations and generalizes to a held-out network. | ~26 h plus the network ladder / ~2 h (a 3x2 subgrid) |
+| S4 | Table 3 | End-to-end workloads finish in seconds to minutes with semi-honest security; malicious security costs more, most in WAN. | ~36 h / ~1 h (iDASH, Valentine) |
 
 **What to compare, and tolerances.** The claims are about relative performance (which
 system wins, by roughly how much, and how that changes with size, threat model and
@@ -89,7 +105,7 @@ machines, while LAN runs are compute-bound and scale with the core count (the Cl
 have a third of the paper's cores, so expect LAN runtimes up to about 3x higher). Speedup
 factors can move by tens of percent between machines, and repeated WAN runs vary by a few
 percent. Bandwidth labels on the figures are deterministic and should match exactly, as
-should every round count. For C6, the exact cells the cost model gets wrong depend on the
+should every round count. For S3, the exact cells the cost model gets wrong depend on the
 hardware, since it is fitted to the paper's machines; a refit on new measurements
 (`cost-model/fit.py`) should again pick the faster protocol in most cells, with the errors
 near the break-even region.

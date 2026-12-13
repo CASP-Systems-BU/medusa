@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
 # One command per claim of the Medusa paper (USENIX Security '27).
 #
-#   scripts/edit-distance/reproduce.sh <quick|full> [C1..C7|all|plots]
+#   scripts/edit-distance/reproduce.sh <quick|full> [C1|C2|C3|all|S1..S4|optional|plots]
 #
-# Without a claim, every claim (C1-C7) runs, in order.
+# Without a claim, the paper's three main claims (C1-C3, same as "all") run, in order.
+# The optional experiments S1-S4 (microbenchmarks and appendix results) run only when
+# named, or all four with "optional".
 #
 # Run it on node0 of a two-node cluster (e.g. the CloudLab profile in cloudlab/), with
 # node1 reachable over ssh; it creates and uses build/ itself. Each claim runs its
@@ -18,18 +20,20 @@
 # (scripts/edit-distance/<dir>/<dir>.pdf are the committed versions).
 #
 # Tiers:
-#   full   the paper's grids and repetitions (5 per configuration; 3 for the ablation).
+#   full   the paper's grids and repetitions (5 per configuration; 3 for the ablation;
+#          1 for SecurED, whose runs are deterministic).
 #   quick  a reduced grid with one repetition per configuration, a few hours in total,
 #          which still shows every trend the claim states (see ARTIFACT.md for the grids).
 #
-# Claims (see ARTIFACT.md for expected runtimes and tolerances):
+# Main claims (see ARTIFACT.md for expected runtimes and tolerances):
 #   C1  Fig. 5   Medusa-Viper vs. SecurED (GC and SS), semi-honest and malicious, LAN/WAN
-#   C2  Fig. 6   Medusa vs. the DP and Myers baselines
-#   C3  Table 2  ablation (Appendix C): each optimization's contribution
-#   C4  Fig. 7   schema matching vs. Chothia et al. and Mondal et al.
-#   C5  Fig. 8   imputation: amortized cost falls as the candidate set grows
-#   C6  Fig. 9   Medusa-Viper/Medusa-Hydra trade-off and cost-model accuracy
-#   C7  Table 3  end-to-end workloads
+#   C2  Fig. 7   schema matching vs. Chothia et al. and Mondal et al.
+#   C3  Fig. 8   imputation: amortized cost falls as the candidate set grows
+# Optional experiments:
+#   S1  Fig. 6   Medusa vs. the DP and Myers baselines
+#   S2  Table 2  ablation (Appendix C): each optimization's contribution
+#   S3  Fig. 9   Medusa-Viper/Medusa-Hydra trade-off and cost-model accuracy
+#   S4  Table 3  end-to-end workloads
 #   plots        only redraw every figure from results/<tier>/data
 #
 # Environment: NODES (default "node0 node1"); SECURED_ROOT and OBLIVSM_ROOT locate the
@@ -82,10 +86,12 @@ claim_C1() {
     step "$BUILD" py "$ED/vector-comparison/run_malicious.py"
     step "$BUILD_COMM" py "$ED/vector-comparison/estimate.py"
     if [[ -d "$SECURED_ROOT/MP-SPDZ" ]]; then
+        # One run per configuration in both tiers: SecurED's runs are deterministic to
+        # within 0.1%, and its secret-sharing WAN runs take 35 min to 2.4 h each.
         local ns=(); [[ $TIER == quick ]] && ns=(--ns 1000)
-        step "$BUILD" env SECURED_ROOT="$SECURED_ROOT" \
+        step "$BUILD" env SECURED_ROOT="$SECURED_ROOT" SED_REPEATS=1 \
             py "$ED/competitors/run_secured.py" --security semihonest "${ns[@]}"
-        step "$BUILD" env SECURED_ROOT="$SECURED_ROOT" \
+        step "$BUILD" env SECURED_ROOT="$SECURED_ROOT" SED_REPEATS=1 \
             py "$ED/competitors/run_secured.py" --security malicious "${ns[@]}"
     else
         log "SecurED not set up at $SECURED_ROOT (competitors/setup_secured.sh);" \
@@ -96,26 +102,6 @@ claim_C1() {
 }
 
 claim_C2() {
-    if [[ $TIER == quick ]]; then export ED_SIZES=25,50 ED_COLS=1,2; fi
-    step "$BUILD" py "$ED/baseline-comparison/run_vector.py"
-    step "$BUILD" py "$ED/baseline-comparison/run_table.py"
-    step "$BUILD_COMM" py "$ED/baseline-comparison/estimate.py"
-    unset ED_SIZES ED_COLS
-    step "$REPO_ROOT" py "$ED/baseline-comparison/plot.py"
-}
-
-claim_C3() {
-    # The WAN rows of the Boolean baselines take hours each (one 13 ms round trip per
-    # round, 10^5 rounds); the quick tier measures LAN, plus every row's round count.
-    local args=(); [[ $TIER == quick ]] && args=(--networks lan --reps 1)
-    for kernel in viper hydra; do
-        step "$BUILD_COMM" py "$ED/ablation/measure_additive_comm.py" --kernel "$kernel"
-        step "$BUILD" py "$ED/ablation/run_additive.py" --kernel "$kernel" "${args[@]}"
-    done
-    step "$REPO_ROOT" py "$ED/ablation/table.py"
-}
-
-claim_C4() {
     step "$BUILD" py "$ED/schema-matching/run.py"
     step "$BUILD_COMM" py "$ED/schema-matching/estimate.py"
     if [[ -d "$OBLIVSM_ROOT" ]]; then
@@ -129,7 +115,7 @@ claim_C4() {
     step "$REPO_ROOT" py "$ED/schema-matching/plot.py"
 }
 
-claim_C5() {
+claim_C3() {
     if [[ $TIER == quick ]]; then export ED_RECORDS=125,1000; fi
     step "$BUILD" py "$ED/imputation/run.py"
     step "$BUILD_COMM" py "$ED/imputation/estimate.py"
@@ -137,7 +123,27 @@ claim_C5() {
     step "$REPO_ROOT" py "$ED/imputation/plot.py"
 }
 
-claim_C6() {
+claim_S1() {
+    if [[ $TIER == quick ]]; then export ED_SIZES=25,50 ED_COLS=1,2; fi
+    step "$BUILD" py "$ED/baseline-comparison/run_vector.py"
+    step "$BUILD" py "$ED/baseline-comparison/run_table.py"
+    step "$BUILD_COMM" py "$ED/baseline-comparison/estimate.py"
+    unset ED_SIZES ED_COLS
+    step "$REPO_ROOT" py "$ED/baseline-comparison/plot.py"
+}
+
+claim_S2() {
+    # The WAN rows of the Boolean baselines take hours each (one 13 ms round trip per
+    # round, 10^5 rounds); the quick tier measures LAN, plus every row's round count.
+    local args=(); [[ $TIER == quick ]] && args=(--networks lan --reps 1)
+    for kernel in viper hydra; do
+        step "$BUILD_COMM" py "$ED/ablation/measure_additive_comm.py" --kernel "$kernel"
+        step "$BUILD" py "$ED/ablation/run_additive.py" --kernel "$kernel" "${args[@]}"
+    done
+    step "$REPO_ROOT" py "$ED/ablation/table.py"
+}
+
+claim_S3() {
     local grid=()
     if [[ $TIER == quick ]]; then grid=(--rows 1 100 10000 --cols 8 64); fi
     step "$BUILD_COMM" py "$ED/size-comparison/run_comm.py" "${grid[@]}"
@@ -155,7 +161,7 @@ claim_C6() {
     step "$REPO_ROOT" py "$ED/size-comparison/plot.py"
 }
 
-claim_C7() {
+claim_S4() {
     local args=()
     [[ $TIER == quick ]] && args=(--dataset idash --dataset valentine)
     step "$BUILD" py "$ED/main/run.py" "${args[@]}"
@@ -175,7 +181,9 @@ run_claim() {
 }
 
 if [[ $CLAIM == all ]]; then
-    for c in C1 C2 C3 C4 C5 C6 C7; do run_claim "$c"; done
+    for c in C1 C2 C3; do run_claim "$c"; done
+elif [[ $CLAIM == optional ]]; then
+    for c in S1 S2 S3 S4; do run_claim "$c"; done
 else
     run_claim "$CLAIM"
 fi
